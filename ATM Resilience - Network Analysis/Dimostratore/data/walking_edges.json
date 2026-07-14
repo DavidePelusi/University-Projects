@@ -1,0 +1,422 @@
+[
+ {
+  "from": "c.so italia (missori m3)",
+  "to": "missori m3",
+  "from_lat": 45.4601811302992,
+  "from_lon": 9.1882455531077,
+  "to_lat": 45.460757289224176,
+  "to_lon": 9.190403498650744,
+  "distance_m": 180.1,
+  "walk_time_min": 2.5
+ },
+ {
+  "from": "c.so italia via lusardi",
+  "to": "v.le col di lana",
+  "from_lat": 45.45363489253454,
+  "from_lon": 9.187016852601635,
+  "to_lat": 45.45199723242266,
+  "to_lon": 9.183913410990664,
+  "distance_m": 302.9,
+  "walk_time_min": 4.2
+ },
+ {
+  "from": "c.so magenta via nirone",
+  "to": "cadorna m1 m2",
+  "from_lat": 45.46580781017129,
+  "from_lon": 9.178011436558664,
+  "to_lat": 45.46803057963247,
+  "to_lon": 9.17595425323818,
+  "distance_m": 294.7,
+  "walk_time_min": 4.1
+ },
+ {
+  "from": "c.so magenta via nirone",
+  "to": "foro buonaparte via ricasoli",
+  "from_lat": 45.46580781017129,
+  "from_lon": 9.178011436558664,
+  "to_lat": 45.467634018953824,
+  "to_lon": 9.179824306213852,
+  "distance_m": 247.4,
+  "walk_time_min": 3.4
+ },
+ {
+  "from": "c.so magenta via nirone",
+  "to": "via ricasoli",
+  "from_lat": 45.46580781017129,
+  "from_lon": 9.178011436558664,
+  "to_lat": 45.46812012099802,
+  "to_lon": 9.179438742802477,
+  "distance_m": 280.2,
+  "walk_time_min": 3.9
+ },
+ {
+  "from": "c.so p.ta vigentina",
+  "to": "v.le bligny",
+  "from_lat": 45.45352498699214,
+  "from_lon": 9.196210144233184,
+  "to_lat": 45.45090604545045,
+  "to_lon": 9.193742376802811,
+  "distance_m": 349.1,
+  "walk_time_min": 4.8
+ },
+ {
+  "from": "c.so sempione via e. filiberto",
+  "to": "p.za caneva",
+  "from_lat": 45.48568960857371,
+  "from_lon": 9.158814255518172,
+  "to_lat": 45.48771134468527,
+  "to_lon": 9.16130727954638,
+  "distance_m": 297.2,
+  "walk_time_min": 4.1
+ },
+ {
+  "from": "c.so vercelli l.go settimio severo",
+  "to": "conciliazione m1",
+  "from_lat": 45.46637712535076,
+  "from_lon": 9.16261047856906,
+  "to_lat": 45.46787195459962,
+  "to_lon": 9.16529153363377,
+  "distance_m": 267.1,
+  "walk_time_min": 3.7
+ },
+ {
+  "from": "c.so vercelli l.go settimio severo",
+  "to": "v.le s. michele del carso p.za de meis",
+  "from_lat": 45.46637712535076,
+  "from_lon": 9.16261047856906,
+  "to_lat": 45.4639229837198,
+  "to_lon": 9.164120715680388,
+  "distance_m": 297.2,
+  "walk_time_min": 4.1
+ },
+ {
+  "from": "cadorna m1 m2",
+  "to": "l.go d'ancona",
+  "from_lat": 45.46803057963247,
+  "from_lon": 9.17595425323818,
+  "to_lat": 45.465890626588845,
+  "to_lon": 9.174859913668788,
+  "distance_m": 252.8,
+  "walk_time_min": 3.5
+ },
+ {
+  "from": "cadorna m1 m2",
+  "to": "via monti p.za virgilio",
+  "from_lat": 45.46803057963247,
+  "from_lon": 9.17595425323818,
+  "to_lat": 45.46754449144249,
+  "to_lon": 9.17368380604883,
+  "distance_m": 185.1,
+  "walk_time_min": 2.6
+ },
+ {
+  "from": "cadorna m1 m2",
+  "to": "via ricasoli",
+  "from_lat": 45.46803057963247,
+  "from_lon": 9.17595425323818,
+  "to_lat": 45.46812012099802,
+  "to_lon": 9.179438742802477,
+  "distance_m": 271.9,
+  "walk_time_min": 3.8
+ },
+ {
+  "from": "cairoli m1",
+  "to": "via meravigli",
+  "from_lat": 45.46815957117155,
+  "from_lon": 9.181930875941704,
+  "to_lat": 45.465710377431165,
+  "to_lon": 9.1810446058365,
+  "distance_m": 281.0,
+  "walk_time_min": 3.9
+ },
+ {
+  "from": "certosa fs",
+  "to": "p.le cacciatori delle alpi",
+  "from_lat": 45.50697492272545,
+  "from_lon": 9.136058940109312,
+  "to_lat": 45.504359877914304,
+  "to_lon": 9.136924686914126,
+  "distance_m": 298.5,
+  "walk_time_min": 4.1
+ },
+ {
+  "from": "duomo m1 m3",
+  "to": "via grossi",
+  "from_lat": 45.46296868848586,
+  "from_lon": 9.188402243406154,
+  "to_lat": 45.46557791415665,
+  "to_lon": 9.187838159399533,
+  "distance_m": 293.4,
+  "walk_time_min": 4.1
+ },
+ {
+  "from": "foro buonaparte via ricasoli",
+  "to": "p.za castello (cairoli m1)",
+  "from_lat": 45.467634018953824,
+  "from_lon": 9.179824306213852,
+  "to_lat": 45.46937150544387,
+  "to_lon": 9.181748636314412,
+  "distance_m": 244.6,
+  "walk_time_min": 3.4
+ },
+ {
+  "from": "foro buonaparte via ricasoli",
+  "to": "via meravigli",
+  "from_lat": 45.467634018953824,
+  "from_lon": 9.179824306213852,
+  "to_lat": 45.465710377431165,
+  "to_lon": 9.1810446058365,
+  "distance_m": 234.1,
+  "walk_time_min": 3.3
+ },
+ {
+  "from": "foro buonaparte via ricasoli",
+  "to": "via ricasoli",
+  "from_lat": 45.467634018953824,
+  "from_lon": 9.179824306213852,
+  "to_lat": 45.46812012099802,
+  "to_lon": 9.179438742802477,
+  "distance_m": 61.9,
+  "walk_time_min": 0.9
+ },
+ {
+  "from": "medeghino",
+  "to": "via montegani via neera",
+  "from_lat": 45.43142424938511,
+  "from_lon": 9.18049458421704,
+  "to_lat": 45.4329067207521,
+  "to_lon": 9.177754999863987,
+  "distance_m": 269.9,
+  "walk_time_min": 3.7
+ },
+ {
+  "from": "monumentale m5",
+  "to": "p.le baiamonti",
+  "from_lat": 45.484585837924605,
+  "from_lon": 9.180422663315968,
+  "to_lat": 45.4831068841092,
+  "to_lon": 9.181527435465505,
+  "distance_m": 185.6,
+  "walk_time_min": 2.6
+ },
+ {
+  "from": "p.ta venezia m1",
+  "to": "p.ta venezia v.le tunisia",
+  "from_lat": 45.47444499613835,
+  "from_lon": 9.205625238634466,
+  "to_lat": 45.476473202372304,
+  "to_lon": 9.207390197643406,
+  "distance_m": 264.2,
+  "walk_time_min": 3.7
+ },
+ {
+  "from": "p.za caneva",
+  "to": "via mac mahon via p. eugenio",
+  "from_lat": 45.48771134468527,
+  "from_lon": 9.16130727954638,
+  "to_lat": 45.48941998543133,
+  "to_lon": 9.163727656976342,
+  "distance_m": 267.8,
+  "walk_time_min": 3.7
+ },
+ {
+  "from": "p.za castello (cairoli m1)",
+  "to": "via cusani",
+  "from_lat": 45.46937150544387,
+  "from_lon": 9.181748636314412,
+  "to_lat": 45.46886445187909,
+  "to_lon": 9.184554650682662,
+  "distance_m": 226.0,
+  "walk_time_min": 3.1
+ },
+ {
+  "from": "p.za otto novembre",
+  "to": "via bixio",
+  "from_lat": 45.47463232780918,
+  "from_lon": 9.211402232468105,
+  "to_lat": 45.47247228389951,
+  "to_lon": 9.2112950219205,
+  "distance_m": 240.3,
+  "walk_time_min": 3.3
+ },
+ {
+  "from": "p.za prealpi",
+  "to": "via mac mahon v.le m.te ceneri",
+  "from_lat": 45.49458537971538,
+  "from_lon": 9.15346074585456,
+  "to_lat": 45.49427457986053,
+  "to_lon": 9.15734345611059,
+  "distance_m": 304.6,
+  "walk_time_min": 4.2
+ },
+ {
+  "from": "stazione centrale p.za duca d'aosta m2 m3",
+  "to": "via filzi via adda",
+  "from_lat": 45.48463486810332,
+  "from_lon": 9.202595957089894,
+  "to_lat": 45.48311479542391,
+  "to_lon": 9.199410801098663,
+  "distance_m": 300.4,
+  "walk_time_min": 4.2
+ },
+ {
+  "from": "stazione centrale p.za duca d'aosta m2 m3",
+  "to": "via filzi via galvani",
+  "from_lat": 45.48463486810332,
+  "from_lon": 9.202595957089894,
+  "to_lat": 45.484813844515045,
+  "to_lon": 9.20063400723434,
+  "distance_m": 154.2,
+  "walk_time_min": 2.1
+ },
+ {
+  "from": "stazione centrale p.za duca d'aosta m2 m3",
+  "to": "via filzi via pirelli",
+  "from_lat": 45.48463486810332,
+  "from_lon": 9.202595957089894,
+  "to_lat": 45.48355060420022,
+  "to_lon": 9.199834595405816,
+  "distance_m": 246.7,
+  "walk_time_min": 3.4
+ },
+ {
+  "from": "v.le ca' granda v.le suzzani",
+  "to": "v.le testi via pianell",
+  "from_lat": 45.50703745334873,
+  "from_lon": 9.198310473477992,
+  "to_lat": 45.50878030460146,
+  "to_lon": 9.20164968507854,
+  "distance_m": 324.5,
+  "walk_time_min": 4.5
+ },
+ {
+  "from": "v.le certosa v.le serra",
+  "to": "via bartolini v.le m.te ceneri",
+  "from_lat": 45.489901761512726,
+  "from_lon": 9.15178274487719,
+  "to_lat": 45.49107480323232,
+  "to_lon": 9.153606401636702,
+  "distance_m": 192.9,
+  "walk_time_min": 2.7
+ },
+ {
+  "from": "v.le certosa via casella",
+  "to": "v.le espinasse p.le accursio",
+  "from_lat": 45.49438903812054,
+  "from_lon": 9.14168267685893,
+  "to_lat": 45.49413384309295,
+  "to_lon": 9.144484062115133,
+  "distance_m": 220.2,
+  "walk_time_min": 3.1
+ },
+ {
+  "from": "v.le certosa via casella",
+  "to": "v.le espinasse via casella",
+  "from_lat": 45.49438903812054,
+  "from_lon": 9.14168267685893,
+  "to_lat": 45.4956148414301,
+  "to_lon": 9.143420460958136,
+  "distance_m": 192.2,
+  "walk_time_min": 2.7
+ },
+ {
+  "from": "v.le certosa via grosotto",
+  "to": "via da panicale",
+  "from_lat": 45.49162709922448,
+  "from_lon": 9.14797855700613,
+  "to_lat": 45.4932469974406,
+  "to_lon": 9.151385453218817,
+  "distance_m": 320.9,
+  "walk_time_min": 4.5
+ },
+ {
+  "from": "v.le lunigiana via gioia",
+  "to": "via schiaparelli via p.te seveso",
+  "from_lat": 45.49241447173912,
+  "from_lon": 9.203580433705463,
+  "to_lat": 45.48970747526465,
+  "to_lon": 9.204763902267551,
+  "distance_m": 314.8,
+  "walk_time_min": 4.4
+ },
+ {
+  "from": "v.le monte nero via pier lombardo",
+  "to": "via lamarmora",
+  "from_lat": 45.45494993879496,
+  "from_lon": 9.204230738881323,
+  "to_lat": 45.45730191623963,
+  "to_lon": 9.202997837114411,
+  "distance_m": 278.6,
+  "walk_time_min": 3.9
+ },
+ {
+  "from": "v.le rodi (bicocca m5)",
+  "to": "v.le testi via la farina",
+  "from_lat": 45.51501712831899,
+  "from_lon": 9.206696535391169,
+  "to_lat": 45.51670546320756,
+  "to_lon": 9.20614699412662,
+  "distance_m": 192.6,
+  "walk_time_min": 2.7
+ },
+ {
+  "from": "v.le testi via la farina",
+  "to": "via pulci v.le sarca",
+  "from_lat": 45.51670546320756,
+  "from_lon": 9.20614699412662,
+  "to_lat": 45.51428623210236,
+  "to_lon": 9.207517910012951,
+  "distance_m": 289.4,
+  "walk_time_min": 4.0
+ },
+ {
+  "from": "via farini via alserio",
+  "to": "via ugo bassi",
+  "from_lat": 45.49160187419151,
+  "from_lon": 9.183988346859788,
+  "to_lat": 45.48880219246709,
+  "to_lon": 9.184026532980194,
+  "distance_m": 311.3,
+  "walk_time_min": 4.3
+ },
+ {
+  "from": "via farini via valtellina",
+  "to": "via porro lambertenghi",
+  "from_lat": 45.489054333796,
+  "from_lon": 9.182911289111962,
+  "to_lat": 45.48909443927795,
+  "to_lon": 9.186978789660248,
+  "distance_m": 317.1,
+  "walk_time_min": 4.4
+ },
+ {
+  "from": "via farini via valtellina",
+  "to": "via ugo bassi",
+  "from_lat": 45.489054333796,
+  "from_lon": 9.182911289111962,
+  "to_lat": 45.48880219246709,
+  "to_lon": 9.184026532980194,
+  "distance_m": 91.3,
+  "walk_time_min": 1.3
+ },
+ {
+  "from": "via grossi",
+  "to": "via orefici p.za cordusio",
+  "from_lat": 45.46557791415665,
+  "from_lon": 9.187838159399533,
+  "to_lat": 45.46456896535264,
+  "to_lon": 9.187226862890077,
+  "distance_m": 121.9,
+  "walk_time_min": 1.7
+ },
+ {
+  "from": "via meravigli",
+  "to": "via ricasoli",
+  "from_lat": 45.465710377431165,
+  "from_lon": 9.1810446058365,
+  "to_lat": 45.46812012099802,
+  "to_lon": 9.179438742802477,
+  "distance_m": 295.8,
+  "walk_time_min": 4.1
+ }
+]

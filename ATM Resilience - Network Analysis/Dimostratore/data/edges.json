@@ -1,0 +1,5987 @@
+[
+ {
+  "from": "greco rovereto",
+  "to": "p.za morbegno",
+  "from_lat": 45.494999,
+  "from_lon": 9.216242,
+  "to_lat": 45.493367,
+  "to_lon": 9.216122,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 78.6,
+  "edge_betweenness": 0.0272,
+  "is_bridge": true
+ },
+ {
+  "from": "p.za morbegno",
+  "to": "via venini via sauli",
+  "from_lat": 45.493367,
+  "from_lon": 9.216122,
+  "to_lat": 45.491334,
+  "to_lon": 9.215848,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 57.6,
+  "edge_betweenness": 0.0541,
+  "is_bridge": true
+ },
+ {
+  "from": "via venini via battaglia",
+  "to": "via venini via sauli",
+  "from_lat": 45.489758,
+  "from_lon": 9.214314,
+  "to_lat": 45.491334,
+  "to_lon": 9.215848,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 52.4,
+  "edge_betweenness": 0.081,
+  "is_bridge": true
+ },
+ {
+  "from": "v.le brianza",
+  "to": "via venini via battaglia",
+  "from_lat": 45.488181,
+  "from_lon": 9.212651,
+  "to_lat": 45.489758,
+  "to_lon": 9.214314,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 58.1,
+  "edge_betweenness": 0.1076,
+  "is_bridge": true
+ },
+ {
+  "from": "caiazzo m2",
+  "to": "v.le brianza",
+  "from_lat": 45.485154,
+  "from_lon": 9.209463,
+  "to_lat": 45.488181,
+  "to_lon": 9.212651,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 96.1,
+  "edge_betweenness": 0.1341,
+  "is_bridge": true
+ },
+ {
+  "from": "caiazzo m2",
+  "to": "via settembrini",
+  "from_lat": 45.485154,
+  "from_lon": 9.209463,
+  "to_lat": 45.48377,
+  "to_lon": 9.208033,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 78.0,
+  "edge_betweenness": 0.1605,
+  "is_bridge": true
+ },
+ {
+  "from": "via settembrini",
+  "to": "via vitruvio",
+  "from_lat": 45.48377,
+  "from_lon": 9.208033,
+  "to_lat": 45.482539,
+  "to_lon": 9.206704,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 59.1,
+  "edge_betweenness": 0.1867,
+  "is_bridge": true
+ },
+ {
+  "from": "p.za cincinnato",
+  "to": "via vitruvio",
+  "from_lat": 45.479902,
+  "from_lon": 9.20393,
+  "to_lat": 45.482539,
+  "to_lon": 9.206704,
+  "lines": [
+   "T1",
+   "T5"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 117.3,
+  "edge_betweenness": 0.2932,
+  "is_bridge": false
+ },
+ {
+  "from": "p.za cincinnato",
+  "to": "v.le tunisia",
+  "from_lat": 45.479902,
+  "from_lon": 9.20393,
+  "to_lat": 45.478851,
+  "to_lon": 9.202921,
+  "lines": [
+   "T1",
+   "T5"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 68.8,
+  "edge_betweenness": 0.3111,
+  "is_bridge": false
+ },
+ {
+  "from": "v.le tunisia",
+  "to": "v.le vittorio veneto",
+  "from_lat": 45.478851,
+  "from_lon": 9.202921,
+  "to_lat": 45.47691,
+  "to_lon": 9.201131,
+  "lines": [
+   "T1",
+   "T33"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 95.7,
+  "edge_betweenness": 0.3797,
+  "is_bridge": false
+ },
+ {
+  "from": "repubblica m3",
+  "to": "v.le vittorio veneto",
+  "from_lat": 45.478121,
+  "from_lon": 9.197442,
+  "to_lat": 45.47691,
+  "to_lon": 9.201131,
+  "lines": [
+   "T1",
+   "T9",
+   "T33"
+  ],
+  "n_lines": 3,
+  "travel_time_sec": 115.1,
+  "edge_betweenness": 0.6221,
+  "is_bridge": false
+ },
+ {
+  "from": "repubblica m3",
+  "to": "turati m3",
+  "from_lat": 45.478121,
+  "from_lon": 9.197442,
+  "to_lat": 45.476039,
+  "to_lon": 9.194703,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 138.8,
+  "edge_betweenness": 0.4411,
+  "is_bridge": false
+ },
+ {
+  "from": "p.za cavour",
+  "to": "turati m3",
+  "from_lat": 45.472627,
+  "from_lon": 9.195106,
+  "to_lat": 45.476039,
+  "to_lon": 9.194703,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 125.2,
+  "edge_betweenness": 0.4376,
+  "is_bridge": false
+ },
+ {
+  "from": "montenapoleone m3",
+  "to": "p.za cavour",
+  "from_lat": 45.470237,
+  "from_lon": 9.1929,
+  "to_lat": 45.472627,
+  "to_lon": 9.195106,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 128.0,
+  "edge_betweenness": 0.4294,
+  "is_bridge": false
+ },
+ {
+  "from": "montenapoleone m3",
+  "to": "teatro alla scala",
+  "from_lat": 45.470237,
+  "from_lon": 9.1929,
+  "to_lat": 45.467577,
+  "to_lon": 9.190047,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 151.6,
+  "edge_betweenness": 0.4556,
+  "is_bridge": false
+ },
+ {
+  "from": "cordusio m1",
+  "to": "teatro alla scala",
+  "from_lat": 45.46567,
+  "from_lon": 9.186818,
+  "to_lat": 45.467577,
+  "to_lon": 9.190047,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 145.0,
+  "edge_betweenness": 0.4687,
+  "is_bridge": false
+ },
+ {
+  "from": "cordusio m1",
+  "to": "via cusani",
+  "from_lat": 45.46567,
+  "from_lon": 9.186818,
+  "to_lat": 45.468864,
+  "to_lon": 9.184555,
+  "lines": [
+   "T1",
+   "T12"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 143.2,
+  "edge_betweenness": 0.6505,
+  "is_bridge": false
+ },
+ {
+  "from": "cairoli m1",
+  "to": "via cusani",
+  "from_lat": 45.46816,
+  "from_lon": 9.181931,
+  "to_lat": 45.468864,
+  "to_lon": 9.184555,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 79.8,
+  "edge_betweenness": 0.0519,
+  "is_bridge": false
+ },
+ {
+  "from": "cairoli m1",
+  "to": "foro buonaparte via ricasoli",
+  "from_lat": 45.46816,
+  "from_lon": 9.181931,
+  "to_lat": 45.467634,
+  "to_lon": 9.179824,
+  "lines": [
+   "T1",
+   "T2"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 91.9,
+  "edge_betweenness": 0.0576,
+  "is_bridge": false
+ },
+ {
+  "from": "cadorna m1 m2",
+  "to": "foro buonaparte via ricasoli",
+  "from_lat": 45.468031,
+  "from_lon": 9.175954,
+  "to_lat": 45.467634,
+  "to_lon": 9.179824,
+  "lines": [
+   "T1",
+   "T2"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 109.6,
+  "edge_betweenness": 0.0438,
+  "is_bridge": false
+ },
+ {
+  "from": "cadorna m1 m2",
+  "to": "p.za virgilio",
+  "from_lat": 45.468031,
+  "from_lon": 9.175954,
+  "to_lat": 45.468473,
+  "to_lon": 9.172465,
+  "lines": [
+   "T1",
+   "T2"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 89.7,
+  "edge_betweenness": 0.0432,
+  "is_bridge": false
+ },
+ {
+  "from": "p.za virgilio",
+  "to": "via venti settembre",
+  "from_lat": 45.468473,
+  "from_lon": 9.172465,
+  "to_lat": 45.469858,
+  "to_lon": 9.170649,
+  "lines": [
+   "T1",
+   "T2",
+   "T19"
+  ],
+  "n_lines": 3,
+  "travel_time_sec": 79.8,
+  "edge_betweenness": 0.1668,
+  "is_bridge": false
+ },
+ {
+  "from": "l.go quinto alpini",
+  "to": "via venti settembre",
+  "from_lat": 45.472094,
+  "from_lon": 9.167706,
+  "to_lat": 45.469858,
+  "to_lon": 9.170649,
+  "lines": [
+   "T1",
+   "T2",
+   "T19"
+  ],
+  "n_lines": 3,
+  "travel_time_sec": 108.2,
+  "edge_betweenness": 0.1532,
+  "is_bridge": false
+ },
+ {
+  "from": "l.go quinto alpini",
+  "to": "via pagano via canova",
+  "from_lat": 45.472094,
+  "from_lon": 9.167706,
+  "to_lat": 45.473612,
+  "to_lon": 9.169327,
+  "lines": [
+   "T1",
+   "T10"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 85.9,
+  "edge_betweenness": 0.0815,
+  "is_bridge": false
+ },
+ {
+  "from": "arco della pace",
+  "to": "via pagano via canova",
+  "from_lat": 45.477047,
+  "from_lon": 9.170698,
+  "to_lat": 45.473612,
+  "to_lon": 9.169327,
+  "lines": [
+   "T1",
+   "T10"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 134.1,
+  "edge_betweenness": 0.0684,
+  "is_bridge": false
+ },
+ {
+  "from": "arco della pace",
+  "to": "c.so sempione via canova",
+  "from_lat": 45.477047,
+  "from_lon": 9.170698,
+  "to_lat": 45.478341,
+  "to_lon": 9.168496,
+  "lines": [
+   "T1",
+   "T10"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 91.0,
+  "edge_betweenness": 0.0601,
+  "is_bridge": false
+ },
+ {
+  "from": "c.so sempione via canova",
+  "to": "c.so sempione via villasanta",
+  "from_lat": 45.478341,
+  "from_lon": 9.168496,
+  "to_lat": 45.479197,
+  "to_lon": 9.167359,
+  "lines": [
+   "T1",
+   "T10"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 63.4,
+  "edge_betweenness": 0.0565,
+  "is_bridge": false
+ },
+ {
+  "from": "c.so sempione via procaccini",
+  "to": "c.so sempione via villasanta",
+  "from_lat": 45.480211,
+  "from_lon": 9.166055,
+  "to_lat": 45.479197,
+  "to_lon": 9.167359,
+  "lines": [
+   "T1",
+   "T10"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 65.6,
+  "edge_betweenness": 0.0554,
+  "is_bridge": false
+ },
+ {
+  "from": "c.so sempione via procaccini",
+  "to": "domodossola fn m5",
+  "from_lat": 45.480211,
+  "from_lon": 9.166055,
+  "to_lat": 45.482132,
+  "to_lon": 9.163516,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 90.0,
+  "edge_betweenness": 0.0782,
+  "is_bridge": false
+ },
+ {
+  "from": "c.so sempione via arona",
+  "to": "domodossola fn m5",
+  "from_lat": 45.483981,
+  "from_lon": 9.161062,
+  "to_lat": 45.482132,
+  "to_lon": 9.163516,
+  "lines": [
+   "T1",
+   "T19"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 96.6,
+  "edge_betweenness": 0.2892,
+  "is_bridge": false
+ },
+ {
+  "from": "c.so sempione via arona",
+  "to": "c.so sempione via e. filiberto",
+  "from_lat": 45.483981,
+  "from_lon": 9.161062,
+  "to_lat": 45.48569,
+  "to_lon": 9.158814,
+  "lines": [
+   "T1",
+   "T19"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 90.9,
+  "edge_betweenness": 0.2689,
+  "is_bridge": false
+ },
+ {
+  "from": "c.so sempione via e. filiberto",
+  "to": "p.za firenze",
+  "from_lat": 45.48569,
+  "from_lon": 9.158814,
+  "to_lat": 45.487858,
+  "to_lon": 9.156195,
+  "lines": [
+   "T1",
+   "T19"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 117.3,
+  "edge_betweenness": 0.2666,
+  "is_bridge": false
+ },
+ {
+  "from": "p.za firenze",
+  "to": "v.le certosa v.le serra",
+  "from_lat": 45.487858,
+  "from_lon": 9.156195,
+  "to_lat": 45.489902,
+  "to_lon": 9.151783,
+  "lines": [
+   "T1",
+   "T14"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 132.5,
+  "edge_betweenness": 0.6122,
+  "is_bridge": false
+ },
+ {
+  "from": "v.le certosa v.le serra",
+  "to": "v.le certosa via grosotto",
+  "from_lat": 45.489902,
+  "from_lon": 9.151783,
+  "to_lat": 45.491627,
+  "to_lon": 9.147979,
+  "lines": [
+   "T1",
+   "T14"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 101.5,
+  "edge_betweenness": 0.5892,
+  "is_bridge": false
+ },
+ {
+  "from": "p.le accursio",
+  "to": "v.le certosa via grosotto",
+  "from_lat": 45.492826,
+  "from_lon": 9.145373,
+  "to_lat": 45.491627,
+  "to_lon": 9.147979,
+  "lines": [
+   "T1",
+   "T14"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 66.1,
+  "edge_betweenness": 0.2261,
+  "is_bridge": false
+ },
+ {
+  "from": "p.le accursio",
+  "to": "v.le espinasse p.le accursio",
+  "from_lat": 45.492826,
+  "from_lon": 9.145373,
+  "to_lat": 45.494134,
+  "to_lon": 9.144484,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 53.0,
+  "edge_betweenness": 0.0125,
+  "is_bridge": false
+ },
+ {
+  "from": "v.le espinasse p.le accursio",
+  "to": "v.le espinasse via casella",
+  "from_lat": 45.494134,
+  "from_lon": 9.144484,
+  "to_lat": 45.495615,
+  "to_lon": 9.14342,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 60.6,
+  "edge_betweenness": 0.3281,
+  "is_bridge": false
+ },
+ {
+  "from": "v.le espinasse via casella",
+  "to": "v.le espinasse via nuvolone",
+  "from_lat": 45.495615,
+  "from_lon": 9.14342,
+  "to_lat": 45.497859,
+  "to_lon": 9.141827,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 87.2,
+  "edge_betweenness": 0.3037,
+  "is_bridge": false
+ },
+ {
+  "from": "p.le santorre di santarosa",
+  "to": "v.le espinasse via nuvolone",
+  "from_lat": 45.500305,
+  "from_lon": 9.140117,
+  "to_lat": 45.497859,
+  "to_lon": 9.141827,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 97.2,
+  "edge_betweenness": 0.2795,
+  "is_bridge": false
+ },
+ {
+  "from": "p.le santorre di santarosa",
+  "to": "v.le espinasse via palizzi",
+  "from_lat": 45.500305,
+  "from_lon": 9.140117,
+  "to_lat": 45.502888,
+  "to_lon": 9.138904,
+  "lines": [
+   "T1",
+   "T12",
+   "T19"
+  ],
+  "n_lines": 3,
+  "travel_time_sec": 74.5,
+  "edge_betweenness": 0.2385,
+  "is_bridge": true
+ },
+ {
+  "from": "certosa",
+  "to": "v.le espinasse via palizzi",
+  "from_lat": 45.507971,
+  "from_lon": 9.137092,
+  "to_lat": 45.502888,
+  "to_lon": 9.138904,
+  "lines": [
+   "T1",
+   "T12"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 163.1,
+  "edge_betweenness": 0.16,
+  "is_bridge": false
+ },
+ {
+  "from": "certosa",
+  "to": "certosa fs",
+  "from_lat": 45.507971,
+  "from_lon": 9.137092,
+  "to_lat": 45.506975,
+  "to_lon": 9.136059,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 55.0,
+  "edge_betweenness": 0.0005,
+  "is_bridge": false
+ },
+ {
+  "from": "certosa",
+  "to": "via mambretti",
+  "from_lat": 45.507971,
+  "from_lon": 9.137092,
+  "to_lat": 45.509306,
+  "to_lon": 9.132039,
+  "lines": [
+   "T1",
+   "T12"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 100.0,
+  "edge_betweenness": 0.1073,
+  "is_bridge": false
+ },
+ {
+  "from": "l.go boccioni",
+  "to": "via mambretti",
+  "from_lat": 45.51157,
+  "from_lon": 9.128272,
+  "to_lat": 45.509306,
+  "to_lon": 9.132039,
+  "lines": [
+   "T1",
+   "T12"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 83.3,
+  "edge_betweenness": 0.081,
+  "is_bridge": true
+ },
+ {
+  "from": "l.go boccioni",
+  "to": "via grassi",
+  "from_lat": 45.51157,
+  "from_lon": 9.128272,
+  "to_lat": 45.513809,
+  "to_lon": 9.125705,
+  "lines": [
+   "T1",
+   "T12"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 71.4,
+  "edge_betweenness": 0.0541,
+  "is_bridge": true
+ },
+ {
+  "from": "roserio (ospedale sacco)",
+  "to": "via grassi",
+  "from_lat": 45.517672,
+  "from_lon": 9.119796,
+  "to_lat": 45.513809,
+  "to_lon": 9.125705,
+  "lines": [
+   "T1",
+   "T12"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 139.6,
+  "edge_betweenness": 0.0272,
+  "is_bridge": true
+ },
+ {
+  "from": "certosa fs",
+  "to": "v.le espinasse via palizzi",
+  "from_lat": 45.506975,
+  "from_lon": 9.136059,
+  "to_lat": 45.502888,
+  "to_lon": 9.138904,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 189.0,
+  "edge_betweenness": 0.0267,
+  "is_bridge": false
+ },
+ {
+  "from": "v.le certosa via grosotto",
+  "to": "v.le espinasse p.le accursio",
+  "from_lat": 45.491627,
+  "from_lon": 9.147979,
+  "to_lat": 45.494134,
+  "to_lon": 9.144484,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 84.0,
+  "edge_betweenness": 0.3401,
+  "is_bridge": false
+ },
+ {
+  "from": "cordusio m1",
+  "to": "via grossi",
+  "from_lat": 45.46567,
+  "from_lon": 9.186818,
+  "to_lat": 45.465578,
+  "to_lon": 9.187838,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 120.0,
+  "edge_betweenness": 0.0225,
+  "is_bridge": false
+ },
+ {
+  "from": "teatro alla scala",
+  "to": "via grossi",
+  "from_lat": 45.467577,
+  "from_lon": 9.190047,
+  "to_lat": 45.465578,
+  "to_lon": 9.187838,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 47.0,
+  "edge_betweenness": 0.0046,
+  "is_bridge": false
+ },
+ {
+  "from": "montenapoleone m3",
+  "to": "via manzoni via pisoni",
+  "from_lat": 45.470237,
+  "from_lon": 9.1929,
+  "to_lat": 45.471035,
+  "to_lon": 9.193787,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 91.3,
+  "edge_betweenness": 0.017,
+  "is_bridge": false
+ },
+ {
+  "from": "p.za cavour",
+  "to": "via manzoni via pisoni",
+  "from_lat": 45.472627,
+  "from_lon": 9.195106,
+  "to_lat": 45.471035,
+  "to_lon": 9.193787,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 87.0,
+  "edge_betweenness": 0.0101,
+  "is_bridge": false
+ },
+ {
+  "from": "via mambretti",
+  "to": "via palizzi via mambretti",
+  "from_lat": 45.509306,
+  "from_lon": 9.132039,
+  "to_lat": 45.508414,
+  "to_lon": 9.134942,
+  "lines": [
+   "T1",
+   "T12"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 68.0,
+  "edge_betweenness": 0.0003,
+  "is_bridge": false
+ },
+ {
+  "from": "certosa",
+  "to": "via palizzi via mambretti",
+  "from_lat": 45.507971,
+  "from_lon": 9.137092,
+  "to_lat": 45.508414,
+  "to_lon": 9.134942,
+  "lines": [
+   "T1",
+   "T12"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 43.4,
+  "edge_betweenness": 0.0268,
+  "is_bridge": false
+ },
+ {
+  "from": "p.ta genova m2",
+  "to": "via valenza alzaia nav. grande",
+  "from_lat": 45.452415,
+  "from_lon": 9.169855,
+  "to_lat": 45.450682,
+  "to_lon": 9.168099,
+  "lines": [
+   "T2"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 46.5,
+  "edge_betweenness": 0.2385,
+  "is_bridge": true
+ },
+ {
+  "from": "ripa di p.ta ticinese via lombardini",
+  "to": "via valenza alzaia nav. grande",
+  "from_lat": 45.449488,
+  "from_lon": 9.164253,
+  "to_lat": 45.450682,
+  "to_lon": 9.168099,
+  "lines": [
+   "T2"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 73.5,
+  "edge_betweenness": 0.2127,
+  "is_bridge": true
+ },
+ {
+  "from": "ripa di p.ta ticinese via d'adda",
+  "to": "ripa di p.ta ticinese via lombardini",
+  "from_lat": 45.448671,
+  "from_lon": 9.160379,
+  "to_lat": 45.449488,
+  "to_lon": 9.164253,
+  "lines": [
+   "T2"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 59.0,
+  "edge_betweenness": 0.0267,
+  "is_bridge": false
+ },
+ {
+  "from": "ponte guido crepax",
+  "to": "ripa di p.ta ticinese via d'adda",
+  "from_lat": 45.448158,
+  "from_lon": 9.15785,
+  "to_lat": 45.448671,
+  "to_lon": 9.160379,
+  "lines": [
+   "T2"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 38.7,
+  "edge_betweenness": 0.0005,
+  "is_bridge": false
+ },
+ {
+  "from": "ponte guido crepax",
+  "to": "via l. il moro via pestalozzi",
+  "from_lat": 45.448158,
+  "from_lon": 9.15785,
+  "to_lat": 45.447344,
+  "to_lon": 9.15414,
+  "lines": [
+   "T2"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 50.8,
+  "edge_betweenness": 0.1341,
+  "is_bridge": true
+ },
+ {
+  "from": "via l. il moro via pestalozzi",
+  "to": "via l. il moro, 25",
+  "from_lat": 45.447344,
+  "from_lon": 9.15414,
+  "to_lat": 45.446427,
+  "to_lon": 9.149708,
+  "lines": [
+   "T2"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 64.3,
+  "edge_betweenness": 0.1076,
+  "is_bridge": true
+ },
+ {
+  "from": "via l. il moro cavalcavia don milani",
+  "to": "via l. il moro, 25",
+  "from_lat": 45.445589,
+  "from_lon": 9.145871,
+  "to_lat": 45.446427,
+  "to_lon": 9.149708,
+  "lines": [
+   "T2"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 54.3,
+  "edge_betweenness": 0.081,
+  "is_bridge": true
+ },
+ {
+  "from": "via l. il moro cavalcavia don milani",
+  "to": "via l. il moro via guintellino",
+  "from_lat": 45.445589,
+  "from_lon": 9.145871,
+  "to_lat": 45.444905,
+  "to_lon": 9.142691,
+  "lines": [
+   "T2"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 52.3,
+  "edge_betweenness": 0.0541,
+  "is_bridge": true
+ },
+ {
+  "from": "p.le negrelli",
+  "to": "via l. il moro via guintellino",
+  "from_lat": 45.444221,
+  "from_lon": 9.139287,
+  "to_lat": 45.444905,
+  "to_lon": 9.142691,
+  "lines": [
+   "T2"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 47.0,
+  "edge_betweenness": 0.0272,
+  "is_bridge": true
+ },
+ {
+  "from": "arena",
+  "to": "lanza m2",
+  "from_lat": 45.475372,
+  "from_lon": 9.18139,
+  "to_lat": 45.471998,
+  "to_lon": 9.182049,
+  "lines": [
+   "T2",
+   "T4",
+   "T12",
+   "T14"
+  ],
+  "n_lines": 4,
+  "travel_time_sec": 120.8,
+  "edge_betweenness": 1.0,
+  "is_bridge": false
+ },
+ {
+  "from": "cairoli m1",
+  "to": "lanza m2",
+  "from_lat": 45.46816,
+  "from_lon": 9.181931,
+  "to_lat": 45.471998,
+  "to_lon": 9.182049,
+  "lines": [
+   "T2",
+   "T4"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 190.2,
+  "edge_betweenness": 0.0424,
+  "is_bridge": false
+ },
+ {
+  "from": "l.go quinto alpini",
+  "to": "via ariosto",
+  "from_lat": 45.472094,
+  "from_lon": 9.167706,
+  "to_lat": 45.469954,
+  "to_lon": 9.165919,
+  "lines": [
+   "T2",
+   "T10"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 103.6,
+  "edge_betweenness": 0.2932,
+  "is_bridge": false
+ },
+ {
+  "from": "conciliazione m1",
+  "to": "via ariosto",
+  "from_lat": 45.467872,
+  "from_lon": 9.165292,
+  "to_lat": 45.469954,
+  "to_lon": 9.165919,
+  "lines": [
+   "T2",
+   "T10"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 66.9,
+  "edge_betweenness": 0.2898,
+  "is_bridge": false
+ },
+ {
+  "from": "conciliazione m1",
+  "to": "p.le baracca",
+  "from_lat": 45.467872,
+  "from_lon": 9.165292,
+  "to_lat": 45.466356,
+  "to_lon": 9.164838,
+  "lines": [
+   "T2",
+   "T10"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 90.0,
+  "edge_betweenness": 0.3068,
+  "is_bridge": false
+ },
+ {
+  "from": "p.le baracca",
+  "to": "v.le s. michele del carso p.za de meis",
+  "from_lat": 45.466356,
+  "from_lon": 9.164838,
+  "to_lat": 45.463923,
+  "to_lon": 9.164121,
+  "lines": [
+   "T2",
+   "T10"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 72.3,
+  "edge_betweenness": 0.557,
+  "is_bridge": false
+ },
+ {
+  "from": "p.le aquileia",
+  "to": "v.le s. michele del carso p.za de meis",
+  "from_lat": 45.461055,
+  "from_lon": 9.163318,
+  "to_lat": 45.463923,
+  "to_lon": 9.164121,
+  "lines": [
+   "T2",
+   "T10"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 81.0,
+  "edge_betweenness": 0.5425,
+  "is_bridge": false
+ },
+ {
+  "from": "coni zugna m4",
+  "to": "p.le aquileia",
+  "from_lat": 45.459613,
+  "from_lon": 9.165509,
+  "to_lat": 45.461055,
+  "to_lon": 9.163318,
+  "lines": [
+   "T2",
+   "T10"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 75.0,
+  "edge_betweenness": 0.5293,
+  "is_bridge": false
+ },
+ {
+  "from": "coni zugna m4",
+  "to": "v.le coni zugna via solari",
+  "from_lat": 45.459613,
+  "from_lon": 9.165509,
+  "to_lat": 45.457212,
+  "to_lon": 9.169227,
+  "lines": [
+   "T2",
+   "T10"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 97.2,
+  "edge_betweenness": 0.5178,
+  "is_bridge": false
+ },
+ {
+  "from": "p.le cantore",
+  "to": "v.le coni zugna via solari",
+  "from_lat": 45.45531,
+  "from_lon": 9.17208,
+  "to_lat": 45.457212,
+  "to_lon": 9.169227,
+  "lines": [
+   "T2",
+   "T3",
+   "T10"
+  ],
+  "n_lines": 3,
+  "travel_time_sec": 103.7,
+  "edge_betweenness": 0.3312,
+  "is_bridge": false
+ },
+ {
+  "from": "p.le cantore",
+  "to": "p.ta genova m2",
+  "from_lat": 45.45531,
+  "from_lon": 9.17208,
+  "to_lat": 45.452415,
+  "to_lon": 9.169855,
+  "lines": [
+   "T2",
+   "T3",
+   "T9",
+   "T10"
+  ],
+  "n_lines": 4,
+  "travel_time_sec": 122.5,
+  "edge_betweenness": 0.1371,
+  "is_bridge": false
+ },
+ {
+  "from": "maciachini m3",
+  "to": "via farini v.le stelvio",
+  "from_lat": 45.497516,
+  "from_lon": 9.185687,
+  "to_lat": 45.494831,
+  "to_lon": 9.185363,
+  "lines": [
+   "T2",
+   "T4"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 164.5,
+  "edge_betweenness": 0.6614,
+  "is_bridge": false
+ },
+ {
+  "from": "via farini v.le stelvio",
+  "to": "via farini via alserio",
+  "from_lat": 45.494831,
+  "from_lon": 9.185363,
+  "to_lat": 45.491602,
+  "to_lon": 9.183988,
+  "lines": [
+   "T2",
+   "T4"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 132.0,
+  "edge_betweenness": 0.6823,
+  "is_bridge": false
+ },
+ {
+  "from": "via farini via alserio",
+  "to": "via farini via valtellina",
+  "from_lat": 45.491602,
+  "from_lon": 9.183988,
+  "to_lat": 45.489054,
+  "to_lon": 9.182911,
+  "lines": [
+   "T2",
+   "T4"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 82.9,
+  "edge_betweenness": 0.7033,
+  "is_bridge": false
+ },
+ {
+  "from": "via farini via ferrari",
+  "to": "via farini via valtellina",
+  "from_lat": 45.48515,
+  "from_lon": 9.181852,
+  "to_lat": 45.489054,
+  "to_lon": 9.182911,
+  "lines": [
+   "T2",
+   "T4"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 147.6,
+  "edge_betweenness": 0.7243,
+  "is_bridge": false
+ },
+ {
+  "from": "p.le baiamonti",
+  "to": "via farini via ferrari",
+  "from_lat": 45.483107,
+  "from_lon": 9.181527,
+  "to_lat": 45.48515,
+  "to_lon": 9.181852,
+  "lines": [
+   "T2",
+   "T4"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 100.6,
+  "edge_betweenness": 0.8238,
+  "is_bridge": false
+ },
+ {
+  "from": "p.le baiamonti",
+  "to": "v.le montello",
+  "from_lat": 45.483107,
+  "from_lon": 9.181527,
+  "to_lat": 45.480247,
+  "to_lon": 9.18104,
+  "lines": [
+   "T2",
+   "T4",
+   "T12",
+   "T14"
+  ],
+  "n_lines": 4,
+  "travel_time_sec": 113.4,
+  "edge_betweenness": 0.5847,
+  "is_bridge": false
+ },
+ {
+  "from": "p.za lega lombarda",
+  "to": "v.le montello",
+  "from_lat": 45.478722,
+  "from_lon": 9.180744,
+  "to_lat": 45.480247,
+  "to_lon": 9.18104,
+  "lines": [
+   "T2",
+   "T4",
+   "T12",
+   "T14"
+  ],
+  "n_lines": 4,
+  "travel_time_sec": 83.0,
+  "edge_betweenness": 0.9906,
+  "is_bridge": false
+ },
+ {
+  "from": "arena",
+  "to": "p.za lega lombarda",
+  "from_lat": 45.475372,
+  "from_lon": 9.18139,
+  "to_lat": 45.478722,
+  "to_lon": 9.180744,
+  "lines": [
+   "T2",
+   "T4",
+   "T12",
+   "T14"
+  ],
+  "n_lines": 4,
+  "travel_time_sec": 168.0,
+  "edge_betweenness": 0.9923,
+  "is_bridge": false
+ },
+ {
+  "from": "ponte guido crepax",
+  "to": "ripa di p.ta ticinese via lombardini",
+  "from_lat": 45.448158,
+  "from_lon": 9.15785,
+  "to_lat": 45.449488,
+  "to_lon": 9.164253,
+  "lines": [
+   "T2"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 66.0,
+  "edge_betweenness": 0.16,
+  "is_bridge": false
+ },
+ {
+  "from": "c.so colombo p.le cantore",
+  "to": "p.ta genova m2",
+  "from_lat": 45.454927,
+  "from_lon": 9.17225,
+  "to_lat": 45.452415,
+  "to_lon": 9.169855,
+  "lines": [
+   "T2",
+   "T3",
+   "T10"
+  ],
+  "n_lines": 3,
+  "travel_time_sec": 83.3,
+  "edge_betweenness": 0.0647,
+  "is_bridge": false
+ },
+ {
+  "from": "c.so colombo p.le cantore",
+  "to": "v.le coni zugna via solari",
+  "from_lat": 45.454927,
+  "from_lon": 9.17225,
+  "to_lat": 45.457212,
+  "to_lon": 9.169227,
+  "lines": [
+   "T2",
+   "T3",
+   "T10"
+  ],
+  "n_lines": 3,
+  "travel_time_sec": 153.5,
+  "edge_betweenness": 0.0789,
+  "is_bridge": false
+ },
+ {
+  "from": "gratosoglio",
+  "to": "via dei missaglia via baroni",
+  "from_lat": 45.403685,
+  "from_lon": 9.173936,
+  "to_lat": 45.40384,
+  "to_lon": 9.174638,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 60.0,
+  "edge_betweenness": 0.0001,
+  "is_bridge": false
+ },
+ {
+  "from": "via dei missaglia (scuola santarosa)",
+  "to": "via dei missaglia via baroni",
+  "from_lat": 45.406603,
+  "from_lon": 9.17477,
+  "to_lat": 45.40384,
+  "to_lon": 9.174638,
+  "lines": [
+   "T3",
+   "T15"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 66.2,
+  "edge_betweenness": 0.1576,
+  "is_bridge": false
+ },
+ {
+  "from": "via dei missaglia (scuola santarosa)",
+  "to": "via dei missaglia via saponaro",
+  "from_lat": 45.406603,
+  "from_lon": 9.17477,
+  "to_lat": 45.410191,
+  "to_lon": 9.174412,
+  "lines": [
+   "T3",
+   "T15"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 87.4,
+  "edge_betweenness": 0.3403,
+  "is_bridge": true
+ },
+ {
+  "from": "via dei missaglia via feraboli",
+  "to": "via dei missaglia via saponaro",
+  "from_lat": 45.414192,
+  "from_lon": 9.174866,
+  "to_lat": 45.410191,
+  "to_lon": 9.174412,
+  "lines": [
+   "T3",
+   "T15"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 92.6,
+  "edge_betweenness": 0.3653,
+  "is_bridge": true
+ },
+ {
+  "from": "via dei missaglia via de ruggiero",
+  "to": "via dei missaglia via feraboli",
+  "from_lat": 45.41825,
+  "from_lon": 9.175478,
+  "to_lat": 45.414192,
+  "to_lon": 9.174866,
+  "lines": [
+   "T3",
+   "T15"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 95.9,
+  "edge_betweenness": 0.3902,
+  "is_bridge": true
+ },
+ {
+  "from": "via dei missaglia (isola anita)",
+  "to": "via dei missaglia via de ruggiero",
+  "from_lat": 45.422777,
+  "from_lon": 9.176948,
+  "to_lat": 45.41825,
+  "to_lon": 9.175478,
+  "lines": [
+   "T3",
+   "T15"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 109.3,
+  "edge_betweenness": 0.4149,
+  "is_bridge": true
+ },
+ {
+  "from": "via dei missaglia (isola anita)",
+  "to": "via dei missaglia via s. abbondio",
+  "from_lat": 45.422777,
+  "from_lon": 9.176948,
+  "to_lat": 45.424496,
+  "to_lon": 9.177092,
+  "lines": [
+   "T3",
+   "T15"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 39.3,
+  "edge_betweenness": 0.4395,
+  "is_bridge": true
+ },
+ {
+  "from": "via dei missaglia via boifava",
+  "to": "via dei missaglia via s. abbondio",
+  "from_lat": 45.426654,
+  "from_lon": 9.177286,
+  "to_lat": 45.424496,
+  "to_lon": 9.177092,
+  "lines": [
+   "T3",
+   "T15"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 52.4,
+  "edge_betweenness": 0.4639,
+  "is_bridge": true
+ },
+ {
+  "from": "p.za abbiategrasso m2",
+  "to": "via dei missaglia via boifava",
+  "from_lat": 45.429426,
+  "from_lon": 9.177601,
+  "to_lat": 45.426654,
+  "to_lon": 9.177286,
+  "lines": [
+   "T3",
+   "T15"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 59.6,
+  "edge_betweenness": 0.4881,
+  "is_bridge": true
+ },
+ {
+  "from": "p.za abbiategrasso m2",
+  "to": "via montegani via neera",
+  "from_lat": 45.429426,
+  "from_lon": 9.177601,
+  "to_lat": 45.432907,
+  "to_lon": 9.177755,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 117.5,
+  "edge_betweenness": 0.138,
+  "is_bridge": false
+ },
+ {
+  "from": "via montegani via neera",
+  "to": "via montegani via palmieri",
+  "from_lat": 45.432907,
+  "from_lon": 9.177755,
+  "to_lat": 45.434833,
+  "to_lon": 9.178009,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 60.2,
+  "edge_betweenness": 0.1606,
+  "is_bridge": false
+ },
+ {
+  "from": "via montegani v.le da cermenate",
+  "to": "via montegani via palmieri",
+  "from_lat": 45.437249,
+  "from_lon": 9.178304,
+  "to_lat": 45.434833,
+  "to_lon": 9.178009,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 85.8,
+  "edge_betweenness": 0.1832,
+  "is_bridge": false
+ },
+ {
+  "from": "via meda via spaventa",
+  "to": "via montegani v.le da cermenate",
+  "from_lat": 45.440133,
+  "from_lon": 9.178618,
+  "to_lat": 45.437249,
+  "to_lon": 9.178304,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 95.8,
+  "edge_betweenness": 0.2058,
+  "is_bridge": false
+ },
+ {
+  "from": "v.le tibaldi via meda",
+  "to": "via meda via spaventa",
+  "from_lat": 45.443296,
+  "from_lon": 9.179039,
+  "to_lat": 45.440133,
+  "to_lon": 9.178618,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 90.8,
+  "edge_betweenness": 0.2283,
+  "is_bridge": false
+ },
+ {
+  "from": "l.go mahler",
+  "to": "v.le tibaldi via meda",
+  "from_lat": 45.446109,
+  "from_lon": 9.179443,
+  "to_lat": 45.443296,
+  "to_lon": 9.179039,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 89.0,
+  "edge_betweenness": 0.2509,
+  "is_bridge": false
+ },
+ {
+  "from": "c.so s. gottardo via lagrange",
+  "to": "l.go mahler",
+  "from_lat": 45.448665,
+  "from_lon": 9.179724,
+  "to_lat": 45.446109,
+  "to_lon": 9.179443,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 104.0,
+  "edge_betweenness": 0.2735,
+  "is_bridge": false
+ },
+ {
+  "from": "c.so s. gottardo via lagrange",
+  "to": "p.za ventiquattro maggio",
+  "from_lat": 45.448665,
+  "from_lon": 9.179724,
+  "to_lat": 45.451873,
+  "to_lon": 9.180139,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 152.0,
+  "edge_betweenness": 0.2961,
+  "is_bridge": false
+ },
+ {
+  "from": "p.za ventiquattro maggio",
+  "to": "via vigevano v.le gorizia",
+  "from_lat": 45.451873,
+  "from_lon": 9.180139,
+  "to_lat": 45.452751,
+  "to_lon": 9.176249,
+  "lines": [
+   "T3",
+   "T9",
+   "T10"
+  ],
+  "n_lines": 3,
+  "travel_time_sec": 96.8,
+  "edge_betweenness": 0.4591,
+  "is_bridge": false
+ },
+ {
+  "from": "via vigevano v.le gorizia",
+  "to": "via vigevano via corsico",
+  "from_lat": 45.452751,
+  "from_lon": 9.176249,
+  "to_lat": 45.453062,
+  "to_lon": 9.173441,
+  "lines": [
+   "T3",
+   "T9",
+   "T10"
+  ],
+  "n_lines": 3,
+  "travel_time_sec": 74.2,
+  "edge_betweenness": 0.0992,
+  "is_bridge": false
+ },
+ {
+  "from": "p.ta genova m2",
+  "to": "via vigevano via corsico",
+  "from_lat": 45.452415,
+  "from_lon": 9.169855,
+  "to_lat": 45.453062,
+  "to_lon": 9.173441,
+  "lines": [
+   "T3",
+   "T9",
+   "T10"
+  ],
+  "n_lines": 3,
+  "travel_time_sec": 77.8,
+  "edge_betweenness": 0.0839,
+  "is_bridge": false
+ },
+ {
+  "from": "v.le coni zugna via solari",
+  "to": "via montevideo",
+  "from_lat": 45.457212,
+  "from_lon": 9.169227,
+  "to_lat": 45.456255,
+  "to_lon": 9.165811,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 44.7,
+  "edge_betweenness": 0.3653,
+  "is_bridge": true
+ },
+ {
+  "from": "p.za del rosario",
+  "to": "via montevideo",
+  "from_lat": 45.455207,
+  "from_lon": 9.162554,
+  "to_lat": 45.456255,
+  "to_lon": 9.165811,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 52.7,
+  "edge_betweenness": 0.3403,
+  "is_bridge": true
+ },
+ {
+  "from": "p.za del rosario",
+  "to": "via solari via stendhal",
+  "from_lat": 45.455207,
+  "from_lon": 9.162554,
+  "to_lat": 45.454073,
+  "to_lon": 9.159071,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 63.3,
+  "edge_betweenness": 0.3151,
+  "is_bridge": true
+ },
+ {
+  "from": "p.za napoli",
+  "to": "via solari via stendhal",
+  "from_lat": 45.45216,
+  "from_lon": 9.153159,
+  "to_lat": 45.454073,
+  "to_lon": 9.159071,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 89.3,
+  "edge_betweenness": 0.2897,
+  "is_bridge": true
+ },
+ {
+  "from": "p.za napoli",
+  "to": "via giambellino via tolstoj",
+  "from_lat": 45.45216,
+  "from_lon": 9.153159,
+  "to_lat": 45.451469,
+  "to_lon": 9.151034,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 57.2,
+  "edge_betweenness": 0.2642,
+  "is_bridge": true
+ },
+ {
+  "from": "via giambellino via tolstoj",
+  "to": "via giambellino via vignoli",
+  "from_lat": 45.451469,
+  "from_lon": 9.151034,
+  "to_lat": 45.450497,
+  "to_lon": 9.147983,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 57.3,
+  "edge_betweenness": 0.2385,
+  "is_bridge": true
+ },
+ {
+  "from": "via brunelleschi",
+  "to": "via giambellino via vignoli",
+  "from_lat": 45.449337,
+  "from_lon": 9.144383,
+  "to_lat": 45.450497,
+  "to_lon": 9.147983,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 90.3,
+  "edge_betweenness": 0.2127,
+  "is_bridge": true
+ },
+ {
+  "from": "via brunelleschi",
+  "to": "via giambellino via curio dentato",
+  "from_lat": 45.449337,
+  "from_lon": 9.144383,
+  "to_lat": 45.448699,
+  "to_lon": 9.142379,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 43.7,
+  "edge_betweenness": 0.0267,
+  "is_bridge": false
+ },
+ {
+  "from": "l.go gelsomini l.go giambellino",
+  "to": "via giambellino via curio dentato",
+  "from_lat": 45.447611,
+  "from_lon": 9.139101,
+  "to_lat": 45.448699,
+  "to_lon": 9.142379,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 71.7,
+  "edge_betweenness": 0.0005,
+  "is_bridge": false
+ },
+ {
+  "from": "l.go gelsomini l.go giambellino",
+  "to": "via giambellino via odazio",
+  "from_lat": 45.447611,
+  "from_lon": 9.139101,
+  "to_lat": 45.446345,
+  "to_lon": 9.135142,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 93.7,
+  "edge_betweenness": 0.1341,
+  "is_bridge": true
+ },
+ {
+  "from": "s.cristoforo m4",
+  "to": "via giambellino via odazio",
+  "from_lat": 45.444699,
+  "from_lon": 9.130039,
+  "to_lat": 45.446345,
+  "to_lon": 9.135142,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 100.2,
+  "edge_betweenness": 0.1076,
+  "is_bridge": true
+ },
+ {
+  "from": "s.cristoforo m4",
+  "to": "via gonin via giordani",
+  "from_lat": 45.444699,
+  "from_lon": 9.130039,
+  "to_lat": 45.44269,
+  "to_lon": 9.123835,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 98.0,
+  "edge_betweenness": 0.081,
+  "is_bridge": true
+ },
+ {
+  "from": "via gonin via giordani",
+  "to": "via gonin via m di lorenteggio",
+  "from_lat": 45.44269,
+  "from_lon": 9.123835,
+  "to_lat": 45.441064,
+  "to_lon": 9.118842,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 72.7,
+  "edge_betweenness": 0.0541,
+  "is_bridge": true
+ },
+ {
+  "from": "lorenteggio",
+  "to": "via gonin via m di lorenteggio",
+  "from_lat": 45.441747,
+  "from_lon": 9.116992,
+  "to_lat": 45.441064,
+  "to_lon": 9.118842,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 59.3,
+  "edge_betweenness": 0.0272,
+  "is_bridge": true
+ },
+ {
+  "from": "l.go gelsomini l.go giambellino",
+  "to": "via brunelleschi",
+  "from_lat": 45.447611,
+  "from_lon": 9.139101,
+  "to_lat": 45.449337,
+  "to_lon": 9.144383,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 87.3,
+  "edge_betweenness": 0.16,
+  "is_bridge": false
+ },
+ {
+  "from": "gratosoglio",
+  "to": "via dei missaglia (scuola santarosa)",
+  "from_lat": 45.403685,
+  "from_lon": 9.173936,
+  "to_lat": 45.406603,
+  "to_lon": 9.17477,
+  "lines": [
+   "T3",
+   "T15"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 96.0,
+  "edge_betweenness": 0.1576,
+  "is_bridge": false
+ },
+ {
+  "from": "niguarda (ospedale)",
+  "to": "nizza",
+  "from_lat": 45.508583,
+  "from_lon": 9.189416,
+  "to_lat": 45.503033,
+  "to_lon": 9.188963,
+  "lines": [
+   "T4"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 177.0,
+  "edge_betweenness": 0.6034,
+  "is_bridge": false
+ },
+ {
+  "from": "nizza",
+  "to": "valassina",
+  "from_lat": 45.503033,
+  "from_lon": 9.188963,
+  "to_lat": 45.501038,
+  "to_lon": 9.188105,
+  "lines": [
+   "T4"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 66.5,
+  "edge_betweenness": 0.6216,
+  "is_bridge": false
+ },
+ {
+  "from": "maciachini m3",
+  "to": "valassina",
+  "from_lat": 45.497516,
+  "from_lon": 9.185687,
+  "to_lat": 45.501038,
+  "to_lon": 9.188105,
+  "lines": [
+   "T4"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 116.5,
+  "edge_betweenness": 0.6412,
+  "is_bridge": false
+ },
+ {
+  "from": "lanza m2",
+  "to": "p.za castello (cairoli m1)",
+  "from_lat": 45.471998,
+  "from_lon": 9.182049,
+  "to_lat": 45.469372,
+  "to_lon": 9.181749,
+  "lines": [
+   "T4"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 279.5,
+  "edge_betweenness": 0.0308,
+  "is_bridge": false
+ },
+ {
+  "from": "p.za castello (cairoli m1)",
+  "to": "via ricasoli",
+  "from_lat": 45.469372,
+  "from_lon": 9.181749,
+  "to_lat": 45.46812,
+  "to_lon": 9.179439,
+  "lines": [
+   "T4"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 170.5,
+  "edge_betweenness": 0.005,
+  "is_bridge": false
+ },
+ {
+  "from": "bignami m5",
+  "to": "ponale m5",
+  "from_lat": 45.525694,
+  "from_lon": 9.211245,
+  "to_lat": 45.522033,
+  "to_lon": 9.209168,
+  "lines": [
+   "T4",
+   "T31"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 106.2,
+  "edge_betweenness": 0.2897,
+  "is_bridge": true
+ },
+ {
+  "from": "ponale m5",
+  "to": "v.le testi via s. glicerio",
+  "from_lat": 45.522033,
+  "from_lon": 9.209168,
+  "to_lat": 45.518766,
+  "to_lon": 9.207305,
+  "lines": [
+   "T4",
+   "T31"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 97.6,
+  "edge_betweenness": 0.3151,
+  "is_bridge": true
+ },
+ {
+  "from": "v.le testi via la farina",
+  "to": "v.le testi via s. glicerio",
+  "from_lat": 45.516705,
+  "from_lon": 9.206147,
+  "to_lat": 45.518766,
+  "to_lon": 9.207305,
+  "lines": [
+   "T4",
+   "T31"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 63.1,
+  "edge_betweenness": 0.3403,
+  "is_bridge": true
+ },
+ {
+  "from": "bicocca m5",
+  "to": "v.le testi via la farina",
+  "from_lat": 45.514922,
+  "from_lon": 9.205121,
+  "to_lat": 45.516705,
+  "to_lon": 9.206147,
+  "lines": [
+   "T4",
+   "T31"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 45.1,
+  "edge_betweenness": 0.3653,
+  "is_bridge": true
+ },
+ {
+  "from": "bicocca m5",
+  "to": "v.le testi via s. marcellina",
+  "from_lat": 45.514922,
+  "from_lon": 9.205121,
+  "to_lat": 45.511638,
+  "to_lon": 9.203263,
+  "lines": [
+   "T4",
+   "T7",
+   "T31"
+  ],
+  "n_lines": 3,
+  "travel_time_sec": 123.4,
+  "edge_betweenness": 0.4044,
+  "is_bridge": false
+ },
+ {
+  "from": "v.le testi via pianell",
+  "to": "v.le testi via s. marcellina",
+  "from_lat": 45.50878,
+  "from_lon": 9.20165,
+  "to_lat": 45.511638,
+  "to_lon": 9.203263,
+  "lines": [
+   "T4",
+   "T7",
+   "T31"
+  ],
+  "n_lines": 3,
+  "travel_time_sec": 100.0,
+  "edge_betweenness": 0.6531,
+  "is_bridge": true
+ },
+ {
+  "from": "ca' granda m5",
+  "to": "v.le testi via pianell",
+  "from_lat": 45.506766,
+  "from_lon": 9.20051,
+  "to_lat": 45.50878,
+  "to_lon": 9.20165,
+  "lines": [
+   "T4",
+   "T7",
+   "T31"
+  ],
+  "n_lines": 3,
+  "travel_time_sec": 53.8,
+  "edge_betweenness": 0.676,
+  "is_bridge": true
+ },
+ {
+  "from": "ca' granda m5",
+  "to": "niguarda (ospedale)",
+  "from_lat": 45.506766,
+  "from_lon": 9.20051,
+  "to_lat": 45.508583,
+  "to_lon": 9.189416,
+  "lines": [
+   "T4"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 235.0,
+  "edge_betweenness": 0.5492,
+  "is_bridge": false
+ },
+ {
+  "from": "cairoli m1",
+  "to": "via ricasoli",
+  "from_lat": 45.46816,
+  "from_lon": 9.181931,
+  "to_lat": 45.46812,
+  "to_lon": 9.179439,
+  "lines": [
+   "T4"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 109.5,
+  "edge_betweenness": 0.0234,
+  "is_bridge": false
+ },
+ {
+  "from": "ortica",
+  "to": "via amadeo via s. benigno",
+  "from_lat": 45.471408,
+  "from_lon": 9.237825,
+  "to_lat": 45.47114,
+  "to_lon": 9.236612,
+  "lines": [
+   "T5"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 53.5,
+  "edge_betweenness": 0.0272,
+  "is_bridge": true
+ },
+ {
+  "from": "via amadeo via paladini",
+  "to": "via amadeo via s. benigno",
+  "from_lat": 45.471011,
+  "from_lon": 9.233669,
+  "to_lat": 45.47114,
+  "to_lon": 9.236612,
+  "lines": [
+   "T5"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 70.0,
+  "edge_betweenness": 0.0541,
+  "is_bridge": true
+ },
+ {
+  "from": "via amadeo via paladini",
+  "to": "via b. angelico via aselli",
+  "from_lat": 45.471011,
+  "from_lon": 9.233669,
+  "to_lat": 45.470981,
+  "to_lon": 9.23068,
+  "lines": [
+   "T5"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 73.5,
+  "edge_betweenness": 0.081,
+  "is_bridge": true
+ },
+ {
+  "from": "via b. angelico via aselli",
+  "to": "via b. angelico via colombo",
+  "from_lat": 45.470981,
+  "from_lon": 9.23068,
+  "to_lat": 45.470957,
+  "to_lon": 9.226847,
+  "lines": [
+   "T5"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 82.8,
+  "edge_betweenness": 0.1076,
+  "is_bridge": true
+ },
+ {
+  "from": "p.za ferravilla",
+  "to": "via b. angelico via colombo",
+  "from_lat": 45.47094,
+  "from_lon": 9.224281,
+  "to_lat": 45.470957,
+  "to_lon": 9.226847,
+  "lines": [
+   "T5"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 65.2,
+  "edge_betweenness": 0.1341,
+  "is_bridge": true
+ },
+ {
+  "from": "p.za aspari",
+  "to": "p.za ferravilla",
+  "from_lat": 45.471681,
+  "from_lon": 9.221845,
+  "to_lat": 45.47094,
+  "to_lon": 9.224281,
+  "lines": [
+   "T5"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 68.5,
+  "edge_betweenness": 0.1605,
+  "is_bridge": true
+ },
+ {
+  "from": "p.za ascoli",
+  "to": "p.za aspari",
+  "from_lat": 45.473027,
+  "from_lon": 9.218065,
+  "to_lat": 45.471681,
+  "to_lon": 9.221845,
+  "lines": [
+   "T5"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 112.5,
+  "edge_betweenness": 0.1867,
+  "is_bridge": true
+ },
+ {
+  "from": "p.za adelaide di savoia",
+  "to": "p.za ascoli",
+  "from_lat": 45.473032,
+  "from_lon": 9.215314,
+  "to_lat": 45.473027,
+  "to_lon": 9.218065,
+  "lines": [
+   "T5",
+   "T19",
+   "T33"
+  ],
+  "n_lines": 3,
+  "travel_time_sec": 67.7,
+  "edge_betweenness": 0.4395,
+  "is_bridge": true
+ },
+ {
+  "from": "p.za adelaide di savoia",
+  "to": "p.za otto novembre",
+  "from_lat": 45.473032,
+  "from_lon": 9.215314,
+  "to_lat": 45.474632,
+  "to_lon": 9.211402,
+  "lines": [
+   "T5",
+   "T33"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 114.8,
+  "edge_betweenness": 0.1961,
+  "is_bridge": false
+ },
+ {
+  "from": "p.ta venezia v.le tunisia",
+  "to": "p.za otto novembre",
+  "from_lat": 45.476473,
+  "from_lon": 9.20739,
+  "to_lat": 45.474632,
+  "to_lon": 9.211402,
+  "lines": [
+   "T5",
+   "T33"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 126.0,
+  "edge_betweenness": 0.21,
+  "is_bridge": false
+ },
+ {
+  "from": "p.ta venezia v.le tunisia",
+  "to": "v.le tunisia",
+  "from_lat": 45.476473,
+  "from_lon": 9.20739,
+  "to_lat": 45.478851,
+  "to_lon": 9.202921,
+  "lines": [
+   "T5",
+   "T33"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 155.4,
+  "edge_betweenness": 0.2291,
+  "is_bridge": false
+ },
+ {
+  "from": "stazione centrale p.za duca d'aosta m2 m3",
+  "to": "via vitruvio",
+  "from_lat": 45.484635,
+  "from_lon": 9.202596,
+  "to_lat": 45.482539,
+  "to_lon": 9.206704,
+  "lines": [
+   "T5"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 129.0,
+  "edge_betweenness": 0.1914,
+  "is_bridge": false
+ },
+ {
+  "from": "stazione centrale m2 m3",
+  "to": "stazione centrale p.za duca d'aosta m2 m3",
+  "from_lat": 45.486869,
+  "from_lon": 9.202076,
+  "to_lat": 45.484635,
+  "to_lon": 9.202596,
+  "lines": [
+   "T5"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 128.5,
+  "edge_betweenness": 0.1938,
+  "is_bridge": false
+ },
+ {
+  "from": "stazione centrale m2 m3",
+  "to": "stazione centrale via tonale",
+  "from_lat": 45.486869,
+  "from_lon": 9.202076,
+  "to_lat": 45.488202,
+  "to_lon": 9.203479,
+  "lines": [
+   "T5",
+   "T10"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 69.0,
+  "edge_betweenness": 0.2793,
+  "is_bridge": false
+ },
+ {
+  "from": "stazione centrale via tonale",
+  "to": "v.le lunigiana",
+  "from_lat": 45.488202,
+  "from_lon": 9.203479,
+  "to_lat": 45.491448,
+  "to_lon": 9.205534,
+  "lines": [
+   "T5",
+   "T10"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 142.2,
+  "edge_betweenness": 0.2389,
+  "is_bridge": false
+ },
+ {
+  "from": "v.le lunigiana",
+  "to": "v.le lunigiana via gioia",
+  "from_lat": 45.491448,
+  "from_lon": 9.205534,
+  "to_lat": 45.492414,
+  "to_lon": 9.20358,
+  "lines": [
+   "T5"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 65.5,
+  "edge_betweenness": 0.236,
+  "is_bridge": false
+ },
+ {
+  "from": "p.za carbonari",
+  "to": "v.le lunigiana via gioia",
+  "from_lat": 45.494815,
+  "from_lon": 9.197476,
+  "to_lat": 45.492414,
+  "to_lon": 9.20358,
+  "lines": [
+   "T5"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 179.0,
+  "edge_betweenness": 0.228,
+  "is_bridge": false
+ },
+ {
+  "from": "marche m5",
+  "to": "p.za carbonari",
+  "from_lat": 45.49592,
+  "from_lon": 9.195016,
+  "to_lat": 45.494815,
+  "to_lon": 9.197476,
+  "lines": [
+   "T5"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 89.5,
+  "edge_betweenness": 0.2324,
+  "is_bridge": false
+ },
+ {
+  "from": "marche m5",
+  "to": "v.le zara via laurana",
+  "from_lat": 45.49592,
+  "from_lon": 9.195016,
+  "to_lat": 45.498943,
+  "to_lon": 9.196755,
+  "lines": [
+   "T5",
+   "T7",
+   "T31"
+  ],
+  "n_lines": 3,
+  "travel_time_sec": 114.2,
+  "edge_betweenness": 0.2559,
+  "is_bridge": false
+ },
+ {
+  "from": "istria m5",
+  "to": "v.le zara via laurana",
+  "from_lat": 45.50185,
+  "from_lon": 9.198388,
+  "to_lat": 45.498943,
+  "to_lon": 9.196755,
+  "lines": [
+   "T5",
+   "T7",
+   "T31"
+  ],
+  "n_lines": 3,
+  "travel_time_sec": 115.2,
+  "edge_betweenness": 0.2349,
+  "is_bridge": false
+ },
+ {
+  "from": "istria m5",
+  "to": "v.le testi via dolcebuono",
+  "from_lat": 45.50185,
+  "from_lon": 9.198388,
+  "to_lat": 45.504041,
+  "to_lon": 9.199609,
+  "lines": [
+   "T5",
+   "T7",
+   "T31"
+  ],
+  "n_lines": 3,
+  "travel_time_sec": 105.0,
+  "edge_betweenness": 0.214,
+  "is_bridge": false
+ },
+ {
+  "from": "ca' granda m5",
+  "to": "v.le testi via dolcebuono",
+  "from_lat": 45.506766,
+  "from_lon": 9.20051,
+  "to_lat": 45.504041,
+  "to_lon": 9.199609,
+  "lines": [
+   "T5",
+   "T7",
+   "T31"
+  ],
+  "n_lines": 3,
+  "travel_time_sec": 75.8,
+  "edge_betweenness": 0.193,
+  "is_bridge": false
+ },
+ {
+  "from": "ca' granda m5",
+  "to": "v.le ca' granda v.le suzzani",
+  "from_lat": 45.506766,
+  "from_lon": 9.20051,
+  "to_lat": 45.507037,
+  "to_lon": 9.19831,
+  "lines": [
+   "T5"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 37.0,
+  "edge_betweenness": 0.0332,
+  "is_bridge": false
+ },
+ {
+  "from": "v.le ca' granda v.le suzzani",
+  "to": "v.le ca' granda via val furva",
+  "from_lat": 45.507037,
+  "from_lon": 9.19831,
+  "to_lat": 45.507749,
+  "to_lon": 9.195426,
+  "lines": [
+   "T5"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 57.5,
+  "edge_betweenness": 0.0064,
+  "is_bridge": false
+ },
+ {
+  "from": "v.le ca' granda via cherasco",
+  "to": "v.le ca' granda via val furva",
+  "from_lat": 45.508485,
+  "from_lon": 9.192262,
+  "to_lat": 45.507749,
+  "to_lon": 9.195426,
+  "lines": [
+   "T5"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 57.0,
+  "edge_betweenness": 0.0209,
+  "is_bridge": false
+ },
+ {
+  "from": "niguarda (ospedale)",
+  "to": "v.le ca' granda via cherasco",
+  "from_lat": 45.508583,
+  "from_lon": 9.189416,
+  "to_lat": 45.508485,
+  "to_lon": 9.192262,
+  "lines": [
+   "T5"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 46.5,
+  "edge_betweenness": 0.0477,
+  "is_bridge": false
+ },
+ {
+  "from": "precotto (interno deposito)",
+  "to": "tremelloni",
+  "from_lat": 45.517863,
+  "from_lon": 9.232902,
+  "to_lat": 45.513947,
+  "to_lon": 9.227522,
+  "lines": [
+   "T7"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 244.0,
+  "edge_betweenness": 0.0271,
+  "is_bridge": false
+ },
+ {
+  "from": "precotto m1",
+  "to": "tremelloni",
+  "from_lat": 45.513608,
+  "from_lon": 9.224656,
+  "to_lat": 45.513947,
+  "to_lon": 9.227522,
+  "lines": [
+   "T7"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 57.2,
+  "edge_betweenness": 0.081,
+  "is_bridge": true
+ },
+ {
+  "from": "l.go mattei",
+  "to": "precotto m1",
+  "from_lat": 45.514047,
+  "from_lon": 9.221084,
+  "to_lat": 45.513608,
+  "to_lon": 9.224656,
+  "lines": [
+   "T7"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 62.5,
+  "edge_betweenness": 0.1076,
+  "is_bridge": true
+ },
+ {
+  "from": "arcimboldi ateneo nuovo",
+  "to": "l.go mattei",
+  "from_lat": 45.515718,
+  "from_lon": 9.213727,
+  "to_lat": 45.514047,
+  "to_lon": 9.221084,
+  "lines": [
+   "T7"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 175.5,
+  "edge_betweenness": 0.1341,
+  "is_bridge": true
+ },
+ {
+  "from": "arcimboldi ateneo nuovo",
+  "to": "stazione greco pirelli",
+  "from_lat": 45.515718,
+  "from_lon": 9.213727,
+  "to_lat": 45.513368,
+  "to_lon": 9.213885,
+  "lines": [
+   "T7"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 62.0,
+  "edge_betweenness": 0.1605,
+  "is_bridge": true
+ },
+ {
+  "from": "stazione greco pirelli",
+  "to": "universitÃ  bicocca scienza",
+  "from_lat": 45.513368,
+  "from_lon": 9.213885,
+  "to_lat": 45.513733,
+  "to_lon": 9.211276,
+  "lines": [
+   "T7"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 89.5,
+  "edge_betweenness": 0.1867,
+  "is_bridge": true
+ },
+ {
+  "from": "universitÃ  bicocca scienza",
+  "to": "v.le rodi (bicocca m5)",
+  "from_lat": 45.513733,
+  "from_lon": 9.211276,
+  "to_lat": 45.515017,
+  "to_lon": 9.206697,
+  "lines": [
+   "T7"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 141.0,
+  "edge_betweenness": 0.0105,
+  "is_bridge": false
+ },
+ {
+  "from": "bicocca m5",
+  "to": "v.le rodi (bicocca m5)",
+  "from_lat": 45.514922,
+  "from_lon": 9.205121,
+  "to_lat": 45.515017,
+  "to_lon": 9.206697,
+  "lines": [
+   "T7"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 49.0,
+  "edge_betweenness": 0.0362,
+  "is_bridge": false
+ },
+ {
+  "from": "marche m5",
+  "to": "zara m3 m5",
+  "from_lat": 45.49592,
+  "from_lon": 9.195016,
+  "to_lat": 45.492033,
+  "to_lon": 9.192173,
+  "lines": [
+   "T7",
+   "T31"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 109.0,
+  "edge_betweenness": 0.1097,
+  "is_bridge": false
+ },
+ {
+  "from": "p.le lagosta",
+  "to": "zara m3 m5",
+  "from_lat": 45.489639,
+  "from_lon": 9.190827,
+  "to_lat": 45.492033,
+  "to_lon": 9.192173,
+  "lines": [
+   "T7",
+   "T31"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 99.5,
+  "edge_betweenness": 0.124,
+  "is_bridge": false
+ },
+ {
+  "from": "v.le testi via s. marcellina",
+  "to": "via pulci v.le sarca",
+  "from_lat": 45.511638,
+  "from_lon": 9.203263,
+  "to_lat": 45.514286,
+  "to_lon": 9.207518,
+  "lines": [
+   "T7"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 176.5,
+  "edge_betweenness": 0.228,
+  "is_bridge": false
+ },
+ {
+  "from": "universitÃ  bicocca scienza",
+  "to": "via pulci v.le sarca",
+  "from_lat": 45.513733,
+  "from_lon": 9.211276,
+  "to_lat": 45.514286,
+  "to_lon": 9.207518,
+  "lines": [
+   "T7"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 120.5,
+  "edge_betweenness": 0.2023,
+  "is_bridge": false
+ },
+ {
+  "from": "tremelloni",
+  "to": "via tremelloni via anassagora",
+  "from_lat": 45.513947,
+  "from_lon": 9.227522,
+  "to_lat": 45.514298,
+  "to_lon": 9.231083,
+  "lines": [
+   "T7"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 71.0,
+  "edge_betweenness": 0.0271,
+  "is_bridge": false
+ },
+ {
+  "from": "precotto (interno deposito)",
+  "to": "via tremelloni via anassagora",
+  "from_lat": 45.517863,
+  "from_lon": 9.232902,
+  "to_lat": 45.514298,
+  "to_lon": 9.231083,
+  "lines": [
+   "T7"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 320.5,
+  "edge_betweenness": 0.0001,
+  "is_bridge": false
+ },
+ {
+  "from": "p.za ventiquattro maggio",
+  "to": "v.le col di lana",
+  "from_lat": 45.451873,
+  "from_lon": 9.180139,
+  "to_lat": 45.451997,
+  "to_lon": 9.183913,
+  "lines": [
+   "T9"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 152.0,
+  "edge_betweenness": 0.4146,
+  "is_bridge": false
+ },
+ {
+  "from": "p.ta lodovica",
+  "to": "v.le col di lana",
+  "from_lat": 45.451591,
+  "from_lon": 9.187489,
+  "to_lat": 45.451997,
+  "to_lon": 9.183913,
+  "lines": [
+   "T9"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 110.8,
+  "edge_betweenness": 0.4282,
+  "is_bridge": false
+ },
+ {
+  "from": "p.ta lodovica",
+  "to": "via bocconi",
+  "from_lat": 45.451591,
+  "from_lon": 9.187489,
+  "to_lat": 45.450943,
+  "to_lon": 9.190078,
+  "lines": [
+   "T9"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 85.8,
+  "edge_betweenness": 0.4107,
+  "is_bridge": false
+ },
+ {
+  "from": "v.le bligny",
+  "to": "via bocconi",
+  "from_lat": 45.450906,
+  "from_lon": 9.193742,
+  "to_lat": 45.450943,
+  "to_lon": 9.190078,
+  "lines": [
+   "T9"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 100.2,
+  "edge_betweenness": 0.3965,
+  "is_bridge": false
+ },
+ {
+  "from": "v.le bligny",
+  "to": "via ripamonti v.le sabotino",
+  "from_lat": 45.450906,
+  "from_lon": 9.193742,
+  "to_lat": 45.450901,
+  "to_lon": 9.196299,
+  "lines": [
+   "T9"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 70.5,
+  "edge_betweenness": 0.3977,
+  "is_bridge": false
+ },
+ {
+  "from": "v.le sabotino",
+  "to": "via ripamonti v.le sabotino",
+  "from_lat": 45.450885,
+  "from_lon": 9.200341,
+  "to_lat": 45.450901,
+  "to_lon": 9.196299,
+  "lines": [
+   "T9"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 101.0,
+  "edge_betweenness": 0.2108,
+  "is_bridge": false
+ },
+ {
+  "from": "p.ta romana m3",
+  "to": "v.le sabotino",
+  "from_lat": 45.451684,
+  "from_lon": 9.202599,
+  "to_lat": 45.450885,
+  "to_lon": 9.200341,
+  "lines": [
+   "T9"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 69.8,
+  "edge_betweenness": 0.1983,
+  "is_bridge": false
+ },
+ {
+  "from": "p.ta romana m3",
+  "to": "v.le monte nero via pier lombardo",
+  "from_lat": 45.451684,
+  "from_lon": 9.202599,
+  "to_lat": 45.45495,
+  "to_lon": 9.204231,
+  "lines": [
+   "T9"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 132.8,
+  "edge_betweenness": 0.2003,
+  "is_bridge": false
+ },
+ {
+  "from": "v.le monte nero via bergamo",
+  "to": "v.le monte nero via pier lombardo",
+  "from_lat": 45.457509,
+  "from_lon": 9.205608,
+  "to_lat": 45.45495,
+  "to_lon": 9.204231,
+  "lines": [
+   "T9"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 90.0,
+  "edge_betweenness": 0.2135,
+  "is_bridge": false
+ },
+ {
+  "from": "v.le monte nero via bergamo",
+  "to": "v.le monte nero via spartaco",
+  "from_lat": 45.457509,
+  "from_lon": 9.205608,
+  "to_lat": 45.459597,
+  "to_lon": 9.207113,
+  "lines": [
+   "T9"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 91.5,
+  "edge_betweenness": 0.4207,
+  "is_bridge": false
+ },
+ {
+  "from": "p.za 5 giornate",
+  "to": "v.le monte nero via spartaco",
+  "from_lat": 45.461786,
+  "from_lon": 9.207715,
+  "to_lat": 45.459597,
+  "to_lon": 9.207113,
+  "lines": [
+   "T9"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 90.8,
+  "edge_betweenness": 0.4145,
+  "is_bridge": false
+ },
+ {
+  "from": "p.za 5 giornate",
+  "to": "v.le premuda",
+  "from_lat": 45.461786,
+  "from_lon": 9.207715,
+  "to_lat": 45.465328,
+  "to_lon": 9.207314,
+  "lines": [
+   "T9",
+   "T19"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 112.1,
+  "edge_betweenness": 0.4762,
+  "is_bridge": false
+ },
+ {
+  "from": "tricolore m4",
+  "to": "v.le premuda",
+  "from_lat": 45.467508,
+  "from_lon": 9.207124,
+  "to_lat": 45.465328,
+  "to_lon": 9.207314,
+  "lines": [
+   "T9",
+   "T19"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 79.4,
+  "edge_betweenness": 0.4743,
+  "is_bridge": false
+ },
+ {
+  "from": "tricolore m4",
+  "to": "v.le piave",
+  "from_lat": 45.467508,
+  "from_lon": 9.207124,
+  "to_lat": 45.471688,
+  "to_lon": 9.206719,
+  "lines": [
+   "T9",
+   "T19"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 138.5,
+  "edge_betweenness": 0.4752,
+  "is_bridge": false
+ },
+ {
+  "from": "p.ta venezia m1",
+  "to": "v.le piave",
+  "from_lat": 45.474445,
+  "from_lon": 9.205625,
+  "to_lat": 45.471688,
+  "to_lon": 9.206719,
+  "lines": [
+   "T9"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 105.0,
+  "edge_betweenness": 0.4192,
+  "is_bridge": false
+ },
+ {
+  "from": "p.ta venezia m1",
+  "to": "v.le vittorio veneto",
+  "from_lat": 45.474445,
+  "from_lon": 9.205625,
+  "to_lat": 45.47691,
+  "to_lon": 9.201131,
+  "lines": [
+   "T9"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 186.5,
+  "edge_betweenness": 0.4331,
+  "is_bridge": false
+ },
+ {
+  "from": "repubblica m3",
+  "to": "v.le monte santo",
+  "from_lat": 45.478121,
+  "from_lon": 9.197442,
+  "to_lat": 45.479347,
+  "to_lon": 9.194915,
+  "lines": [
+   "T9",
+   "T33"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 121.7,
+  "edge_betweenness": 0.5297,
+  "is_bridge": false
+ },
+ {
+  "from": "p.za s. gioachimo",
+  "to": "v.le monte santo",
+  "from_lat": 45.480823,
+  "from_lon": 9.197296,
+  "to_lat": 45.479347,
+  "to_lon": 9.194915,
+  "lines": [
+   "T9",
+   "T10"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 121.5,
+  "edge_betweenness": 0.2495,
+  "is_bridge": false
+ },
+ {
+  "from": "p.za s. gioachimo",
+  "to": "via filzi via pirelli",
+  "from_lat": 45.480823,
+  "from_lon": 9.197296,
+  "to_lat": 45.483551,
+  "to_lon": 9.199835,
+  "lines": [
+   "T9",
+   "T10"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 148.8,
+  "edge_betweenness": 0.2086,
+  "is_bridge": false
+ },
+ {
+  "from": "via filzi via galvani",
+  "to": "via filzi via pirelli",
+  "from_lat": 45.484814,
+  "from_lon": 9.200634,
+  "to_lat": 45.483551,
+  "to_lon": 9.199835,
+  "lines": [
+   "T9",
+   "T10"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 56.2,
+  "edge_betweenness": 0.0209,
+  "is_bridge": false
+ },
+ {
+  "from": "stazione centrale m2 m3",
+  "to": "via filzi via galvani",
+  "from_lat": 45.486869,
+  "from_lon": 9.202076,
+  "to_lat": 45.484814,
+  "to_lon": 9.200634,
+  "lines": [
+   "T9",
+   "T10"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 110.5,
+  "edge_betweenness": 0.0062,
+  "is_bridge": false
+ },
+ {
+  "from": "stazione centrale m2 m3",
+  "to": "via filzi via pirelli",
+  "from_lat": 45.486869,
+  "from_lon": 9.202076,
+  "to_lat": 45.483551,
+  "to_lon": 9.199835,
+  "lines": [
+   "T9",
+   "T10"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 126.8,
+  "edge_betweenness": 0.1753,
+  "is_bridge": false
+ },
+ {
+  "from": "via filzi via adda",
+  "to": "via filzi via pirelli",
+  "from_lat": 45.483115,
+  "from_lon": 9.199411,
+  "to_lat": 45.483551,
+  "to_lon": 9.199835,
+  "lines": [
+   "T9",
+   "T10"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 51.2,
+  "edge_betweenness": 0.0045,
+  "is_bridge": false
+ },
+ {
+  "from": "p.za s. gioachimo",
+  "to": "via filzi via adda",
+  "from_lat": 45.480823,
+  "from_lon": 9.197296,
+  "to_lat": 45.483115,
+  "to_lon": 9.199411,
+  "lines": [
+   "T9",
+   "T10"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 86.0,
+  "edge_betweenness": 0.0226,
+  "is_bridge": false
+ },
+ {
+  "from": "p.le cantore",
+  "to": "via vigevano v.le gorizia",
+  "from_lat": 45.45531,
+  "from_lon": 9.17208,
+  "to_lat": 45.452751,
+  "to_lon": 9.176249,
+  "lines": [
+   "T9"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 120.0,
+  "edge_betweenness": 0.3549,
+  "is_bridge": false
+ },
+ {
+  "from": "v.le lunigiana",
+  "to": "via schiaparelli via p.te seveso",
+  "from_lat": 45.491448,
+  "from_lon": 9.205534,
+  "to_lat": 45.489707,
+  "to_lon": 9.204764,
+  "lines": [
+   "T10"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 91.0,
+  "edge_betweenness": 0.0063,
+  "is_bridge": false
+ },
+ {
+  "from": "stazione centrale via tonale",
+  "to": "via schiaparelli via p.te seveso",
+  "from_lat": 45.488202,
+  "from_lon": 9.203479,
+  "to_lat": 45.489707,
+  "to_lon": 9.204764,
+  "lines": [
+   "T10"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 46.5,
+  "edge_betweenness": 0.0209,
+  "is_bridge": false
+ },
+ {
+  "from": "p.le principessa clotilde (osp. fatebenefratelli)",
+  "to": "v.le monte santo",
+  "from_lat": 45.48035,
+  "from_lon": 9.192565,
+  "to_lat": 45.479347,
+  "to_lon": 9.194915,
+  "lines": [
+   "T10",
+   "T33"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 66.8,
+  "edge_betweenness": 0.4034,
+  "is_bridge": false
+ },
+ {
+  "from": "p.le principessa clotilde (osp. fatebenefratelli)",
+  "to": "v.le m.te grappa via gioia",
+  "from_lat": 45.48035,
+  "from_lon": 9.192565,
+  "to_lat": 45.480846,
+  "to_lon": 9.188484,
+  "lines": [
+   "T10",
+   "T33"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 100.3,
+  "edge_betweenness": 0.3951,
+  "is_bridge": false
+ },
+ {
+  "from": "stazione garibaldi m2 m5",
+  "to": "v.le m.te grappa via gioia",
+  "from_lat": 45.483914,
+  "from_lon": 9.18625,
+  "to_lat": 45.480846,
+  "to_lon": 9.188484,
+  "lines": [
+   "T10",
+   "T33"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 167.5,
+  "edge_betweenness": 0.3764,
+  "is_bridge": false
+ },
+ {
+  "from": "stazione garibaldi m2 m5",
+  "to": "via farini via ferrari",
+  "from_lat": 45.483914,
+  "from_lon": 9.18625,
+  "to_lat": 45.48515,
+  "to_lon": 9.181852,
+  "lines": [
+   "T10",
+   "T33"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 129.0,
+  "edge_betweenness": 0.4041,
+  "is_bridge": false
+ },
+ {
+  "from": "monumentale m5",
+  "to": "via farini via ferrari",
+  "from_lat": 45.484586,
+  "from_lon": 9.180423,
+  "to_lat": 45.48515,
+  "to_lon": 9.181852,
+  "lines": [
+   "T10"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 84.5,
+  "edge_betweenness": 0.2515,
+  "is_bridge": false
+ },
+ {
+  "from": "monumentale m5",
+  "to": "p.le cim.monumentale via bramante",
+  "from_lat": 45.484586,
+  "from_lon": 9.180423,
+  "to_lat": 45.484317,
+  "to_lon": 9.178039,
+  "lines": [
+   "T10"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 69.5,
+  "edge_betweenness": 0.2582,
+  "is_bridge": false
+ },
+ {
+  "from": "p.le cim.monumentale via bramante",
+  "to": "via procaccini via nono",
+  "from_lat": 45.484317,
+  "from_lon": 9.178039,
+  "to_lat": 45.484032,
+  "to_lon": 9.175677,
+  "lines": [
+   "T10"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 65.5,
+  "edge_betweenness": 0.1487,
+  "is_bridge": false
+ },
+ {
+  "from": "via procaccini via lomazzo",
+  "to": "via procaccini via nono",
+  "from_lat": 45.483723,
+  "from_lon": 9.171043,
+  "to_lat": 45.484032,
+  "to_lon": 9.175677,
+  "lines": [
+   "T10"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 174.5,
+  "edge_betweenness": 0.1287,
+  "is_bridge": false
+ },
+ {
+  "from": "p.za gramsci",
+  "to": "via procaccini via lomazzo",
+  "from_lat": 45.482031,
+  "from_lon": 9.168023,
+  "to_lat": 45.483723,
+  "to_lon": 9.171043,
+  "lines": [
+   "T10"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 113.3,
+  "edge_betweenness": 0.117,
+  "is_bridge": false
+ },
+ {
+  "from": "c.so sempione via procaccini",
+  "to": "p.za gramsci",
+  "from_lat": 45.480211,
+  "from_lon": 9.166055,
+  "to_lat": 45.482031,
+  "to_lon": 9.168023,
+  "lines": [
+   "T10"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 75.7,
+  "edge_betweenness": 0.1074,
+  "is_bridge": false
+ },
+ {
+  "from": "stazione garibaldi m2 m5",
+  "to": "via rosales",
+  "from_lat": 45.483914,
+  "from_lon": 9.18625,
+  "to_lat": 45.481261,
+  "to_lon": 9.188255,
+  "lines": [
+   "T10",
+   "T33"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 135.3,
+  "edge_betweenness": 0.0157,
+  "is_bridge": false
+ },
+ {
+  "from": "v.le m.te grappa via gioia",
+  "to": "via rosales",
+  "from_lat": 45.480846,
+  "from_lon": 9.188484,
+  "to_lat": 45.481261,
+  "to_lon": 9.188255,
+  "lines": [
+   "T10",
+   "T33"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 53.7,
+  "edge_betweenness": 0.0114,
+  "is_bridge": false
+ },
+ {
+  "from": "p.le santorre di santarosa",
+  "to": "via c. marcello via m.te altissimo",
+  "from_lat": 45.500305,
+  "from_lon": 9.140117,
+  "to_lat": 45.502,
+  "to_lon": 9.142692,
+  "lines": [
+   "T12",
+   "T19"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 105.0,
+  "edge_betweenness": 0.0316,
+  "is_bridge": false
+ },
+ {
+  "from": "via c. marcello (villapizzone)",
+  "to": "via c. marcello via m.te altissimo",
+  "from_lat": 45.500914,
+  "from_lon": 9.145953,
+  "to_lat": 45.502,
+  "to_lon": 9.142692,
+  "lines": [
+   "T12",
+   "T19"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 74.5,
+  "edge_betweenness": 0.0235,
+  "is_bridge": false
+ },
+ {
+  "from": "via c. marcello (villapizzone)",
+  "to": "via c. marcello via ferrario",
+  "from_lat": 45.500914,
+  "from_lon": 9.145953,
+  "to_lat": 45.500071,
+  "to_lon": 9.147677,
+  "lines": [
+   "T12",
+   "T19"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 47.2,
+  "edge_betweenness": 0.0409,
+  "is_bridge": false
+ },
+ {
+  "from": "p.za castelli",
+  "to": "via c. marcello via ferrario",
+  "from_lat": 45.498978,
+  "from_lon": 9.150042,
+  "to_lat": 45.500071,
+  "to_lon": 9.147677,
+  "lines": [
+   "T12",
+   "T19"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 52.2,
+  "edge_betweenness": 0.0639,
+  "is_bridge": false
+ },
+ {
+  "from": "p.za castelli",
+  "to": "via mac mahon via bramantino",
+  "from_lat": 45.498978,
+  "from_lon": 9.150042,
+  "to_lat": 45.497822,
+  "to_lon": 9.152679,
+  "lines": [
+   "T12",
+   "T19"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 72.2,
+  "edge_betweenness": 0.0869,
+  "is_bridge": false
+ },
+ {
+  "from": "via mac mahon via artieri",
+  "to": "via mac mahon via bramantino",
+  "from_lat": 45.496297,
+  "from_lon": 9.1547,
+  "to_lat": 45.497822,
+  "to_lon": 9.152679,
+  "lines": [
+   "T12",
+   "T19"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 66.2,
+  "edge_betweenness": 0.1113,
+  "is_bridge": false
+ },
+ {
+  "from": "via mac mahon v.le m.te ceneri",
+  "to": "via mac mahon via artieri",
+  "from_lat": 45.494275,
+  "from_lon": 9.157343,
+  "to_lat": 45.496297,
+  "to_lon": 9.1547,
+  "lines": [
+   "T12"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 82.8,
+  "edge_betweenness": 0.1178,
+  "is_bridge": false
+ },
+ {
+  "from": "via mac mahon v.le m.te ceneri",
+  "to": "via mac mahon via caracciolo",
+  "from_lat": 45.494275,
+  "from_lon": 9.157343,
+  "to_lat": 45.491105,
+  "to_lon": 9.16148,
+  "lines": [
+   "T12"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 124.2,
+  "edge_betweenness": 0.1355,
+  "is_bridge": false
+ },
+ {
+  "from": "via mac mahon via caracciolo",
+  "to": "via mac mahon via p. eugenio",
+  "from_lat": 45.491105,
+  "from_lon": 9.16148,
+  "to_lat": 45.48942,
+  "to_lon": 9.163728,
+  "lines": [
+   "T12"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 74.8,
+  "edge_betweenness": 0.1594,
+  "is_bridge": false
+ },
+ {
+  "from": "p.za diocleziano",
+  "to": "via mac mahon via p. eugenio",
+  "from_lat": 45.488035,
+  "from_lon": 9.165525,
+  "to_lat": 45.48942,
+  "to_lon": 9.163728,
+  "lines": [
+   "T12"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 51.6,
+  "edge_betweenness": 0.1842,
+  "is_bridge": false
+ },
+ {
+  "from": "p.za diocleziano",
+  "to": "via cenisio via induno",
+  "from_lat": 45.488035,
+  "from_lon": 9.165525,
+  "to_lat": 45.487521,
+  "to_lon": 9.168322,
+  "lines": [
+   "T12",
+   "T14"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 67.5,
+  "edge_betweenness": 0.6919,
+  "is_bridge": false
+ },
+ {
+  "from": "missori m3",
+  "to": "via larga",
+  "from_lat": 45.460757,
+  "from_lon": 9.190403,
+  "to_lat": 45.462373,
+  "to_lon": 9.193723,
+  "lines": [
+   "T12",
+   "T19",
+   "T24"
+  ],
+  "n_lines": 3,
+  "travel_time_sec": 126.5,
+  "edge_betweenness": 0.128,
+  "is_bridge": false
+ },
+ {
+  "from": "l.go augusto",
+  "to": "via larga",
+  "from_lat": 45.462537,
+  "from_lon": 9.197855,
+  "to_lat": 45.462373,
+  "to_lon": 9.193723,
+  "lines": [
+   "T12",
+   "T19"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 113.8,
+  "edge_betweenness": 0.1099,
+  "is_bridge": false
+ },
+ {
+  "from": "l.go augusto",
+  "to": "palazzo di giustizia",
+  "from_lat": 45.462537,
+  "from_lon": 9.197855,
+  "to_lat": 45.462301,
+  "to_lon": 9.200777,
+  "lines": [
+   "T12",
+   "T19",
+   "T27"
+  ],
+  "n_lines": 3,
+  "travel_time_sec": 74.3,
+  "edge_betweenness": 0.2054,
+  "is_bridge": false
+ },
+ {
+  "from": "c.so p.ta vittoria (camera del lavoro)",
+  "to": "palazzo di giustizia",
+  "from_lat": 45.462275,
+  "from_lon": 9.203827,
+  "to_lat": 45.462301,
+  "to_lon": 9.200777,
+  "lines": [
+   "T12",
+   "T19",
+   "T27"
+  ],
+  "n_lines": 3,
+  "travel_time_sec": 83.2,
+  "edge_betweenness": 0.1934,
+  "is_bridge": false
+ },
+ {
+  "from": "c.so p.ta vittoria (camera del lavoro)",
+  "to": "p.za 5 giornate",
+  "from_lat": 45.462275,
+  "from_lon": 9.203827,
+  "to_lat": 45.461786,
+  "to_lon": 9.207715,
+  "lines": [
+   "T12",
+   "T19",
+   "T27"
+  ],
+  "n_lines": 3,
+  "travel_time_sec": 154.3,
+  "edge_betweenness": 0.1913,
+  "is_bridge": false
+ },
+ {
+  "from": "p.za 5 giornate",
+  "to": "p.za s.maria del suffragio",
+  "from_lat": 45.461786,
+  "from_lon": 9.207715,
+  "to_lat": 45.46219,
+  "to_lon": 9.211042,
+  "lines": [
+   "T12",
+   "T27"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 73.4,
+  "edge_betweenness": 0.4881,
+  "is_bridge": true
+ },
+ {
+  "from": "p.za s.maria del suffragio",
+  "to": "via cadore c.so ventidue marzo",
+  "from_lat": 45.46219,
+  "from_lon": 9.211042,
+  "to_lat": 45.462188,
+  "to_lon": 9.214277,
+  "lines": [
+   "T12",
+   "T27"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 82.6,
+  "edge_betweenness": 0.4639,
+  "is_bridge": true
+ },
+ {
+  "from": "p.za emilia",
+  "to": "via cadore c.so ventidue marzo",
+  "from_lat": 45.462162,
+  "from_lon": 9.218543,
+  "to_lat": 45.462188,
+  "to_lon": 9.214277,
+  "lines": [
+   "T12",
+   "T27"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 83.9,
+  "edge_betweenness": 0.4395,
+  "is_bridge": true
+ },
+ {
+  "from": "p.za emilia",
+  "to": "p.za grandi",
+  "from_lat": 45.462162,
+  "from_lon": 9.218543,
+  "to_lat": 45.462166,
+  "to_lon": 9.221065,
+  "lines": [
+   "T12",
+   "T27"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 57.3,
+  "edge_betweenness": 0.4149,
+  "is_bridge": true
+ },
+ {
+  "from": "p.za grandi",
+  "to": "v.le campania v.le corsica",
+  "from_lat": 45.462166,
+  "from_lon": 9.221065,
+  "to_lat": 45.462135,
+  "to_lon": 9.223465,
+  "lines": [
+   "T12",
+   "T27"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 74.8,
+  "edge_betweenness": 0.3902,
+  "is_bridge": true
+ },
+ {
+  "from": "v.le campania v.le corsica",
+  "to": "v.le corsica via lomellina",
+  "from_lat": 45.462135,
+  "from_lon": 9.223465,
+  "to_lat": 45.462235,
+  "to_lon": 9.229487,
+  "lines": [
+   "T12",
+   "T27"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 123.0,
+  "edge_betweenness": 0.3392,
+  "is_bridge": false
+ },
+ {
+  "from": "v.le corsica via lomellina",
+  "to": "v.le corsica via negroli",
+  "from_lat": 45.462235,
+  "from_lon": 9.229487,
+  "to_lat": 45.462183,
+  "to_lon": 9.231963,
+  "lines": [
+   "T12",
+   "T27"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 50.4,
+  "edge_betweenness": 0.0263,
+  "is_bridge": false
+ },
+ {
+  "from": "stazione forlanini m4",
+  "to": "v.le corsica via negroli",
+  "from_lat": 45.46201,
+  "from_lon": 9.236149,
+  "to_lat": 45.462183,
+  "to_lon": 9.231963,
+  "lines": [
+   "T12",
+   "T27"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 85.6,
+  "edge_betweenness": 0.0009,
+  "is_bridge": false
+ },
+ {
+  "from": "repetti m4",
+  "to": "stazione forlanini m4",
+  "from_lat": 45.46151,
+  "from_lon": 9.238068,
+  "to_lat": 45.46201,
+  "to_lon": 9.236149,
+  "lines": [
+   "T12",
+   "T27"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 58.3,
+  "edge_betweenness": 0.2642,
+  "is_bridge": true
+ },
+ {
+  "from": "p.za ovidio",
+  "to": "repetti m4",
+  "from_lat": 45.458146,
+  "from_lon": 9.240865,
+  "to_lat": 45.46151,
+  "to_lon": 9.238068,
+  "lines": [
+   "T12",
+   "T27"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 106.3,
+  "edge_betweenness": 0.2385,
+  "is_bridge": true
+ },
+ {
+  "from": "cenisio m5",
+  "to": "via cenisio via induno",
+  "from_lat": 45.487403,
+  "from_lon": 9.173055,
+  "to_lat": 45.487521,
+  "to_lon": 9.168322,
+  "lines": [
+   "T12",
+   "T14"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 92.3,
+  "edge_betweenness": 0.711,
+  "is_bridge": false
+ },
+ {
+  "from": "cenisio m5",
+  "to": "p.le cim.monumentale via bramante",
+  "from_lat": 45.487403,
+  "from_lon": 9.173055,
+  "to_lat": 45.484317,
+  "to_lon": 9.178039,
+  "lines": [
+   "T12",
+   "T14"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 177.7,
+  "edge_betweenness": 0.7313,
+  "is_bridge": false
+ },
+ {
+  "from": "p.le cim.monumentale via bramante",
+  "to": "v.le montello",
+  "from_lat": 45.484317,
+  "from_lon": 9.178039,
+  "to_lat": 45.480247,
+  "to_lon": 9.18104,
+  "lines": [
+   "T12",
+   "T14"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 205.8,
+  "edge_betweenness": 0.4048,
+  "is_bridge": false
+ },
+ {
+  "from": "lanza m2",
+  "to": "via cusani",
+  "from_lat": 45.471998,
+  "from_lon": 9.182049,
+  "to_lat": 45.468864,
+  "to_lon": 9.184555,
+  "lines": [
+   "T12",
+   "T14"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 185.2,
+  "edge_betweenness": 0.9714,
+  "is_bridge": false
+ },
+ {
+  "from": "cordusio m1",
+  "to": "duomo m1 m3",
+  "from_lat": 45.46567,
+  "from_lon": 9.186818,
+  "to_lat": 45.462969,
+  "to_lon": 9.188402,
+  "lines": [
+   "T12",
+   "T16",
+   "T19"
+  ],
+  "n_lines": 3,
+  "travel_time_sec": 195.5,
+  "edge_betweenness": 0.8098,
+  "is_bridge": false
+ },
+ {
+  "from": "duomo m1 m3",
+  "to": "missori m3",
+  "from_lat": 45.462969,
+  "from_lon": 9.188402,
+  "to_lat": 45.460757,
+  "to_lon": 9.190403,
+  "lines": [
+   "T12",
+   "T16",
+   "T19"
+  ],
+  "n_lines": 3,
+  "travel_time_sec": 142.9,
+  "edge_betweenness": 0.6457,
+  "is_bridge": false
+ },
+ {
+  "from": "duomo m1 m3",
+  "to": "via orefici p.za cordusio",
+  "from_lat": 45.462969,
+  "from_lon": 9.188402,
+  "to_lat": 45.464569,
+  "to_lon": 9.187227,
+  "lines": [
+   "T12",
+   "T16",
+   "T19"
+  ],
+  "n_lines": 3,
+  "travel_time_sec": 78.1,
+  "edge_betweenness": 0.3814,
+  "is_bridge": false
+ },
+ {
+  "from": "via cusani",
+  "to": "via orefici p.za cordusio",
+  "from_lat": 45.468864,
+  "from_lon": 9.184555,
+  "to_lat": 45.464569,
+  "to_lon": 9.187227,
+  "lines": [
+   "T12"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 223.7,
+  "edge_betweenness": 0.3808,
+  "is_bridge": false
+ },
+ {
+  "from": "p.le baiamonti",
+  "to": "p.le cim.monumentale via bramante",
+  "from_lat": 45.483107,
+  "from_lon": 9.181527,
+  "to_lat": 45.484317,
+  "to_lon": 9.178039,
+  "lines": [
+   "T12",
+   "T14"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 150.0,
+  "edge_betweenness": 0.2461,
+  "is_bridge": false
+ },
+ {
+  "from": "stazione forlanini m4",
+  "to": "v.le corsica via lomellina",
+  "from_lat": 45.46201,
+  "from_lon": 9.236149,
+  "to_lat": 45.462235,
+  "to_lon": 9.229487,
+  "lines": [
+   "T12",
+   "T27"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 129.0,
+  "edge_betweenness": 0.2888,
+  "is_bridge": false
+ },
+ {
+  "from": "v.le corsica via battistotti sassi",
+  "to": "v.le corsica via lomellina",
+  "from_lat": 45.462319,
+  "from_lon": 9.22826,
+  "to_lat": 45.462235,
+  "to_lon": 9.229487,
+  "lines": [
+   "T12",
+   "T27"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 68.8,
+  "edge_betweenness": 0.0011,
+  "is_bridge": false
+ },
+ {
+  "from": "v.le campania v.le corsica",
+  "to": "v.le corsica via battistotti sassi",
+  "from_lat": 45.462135,
+  "from_lon": 9.223465,
+  "to_lat": 45.462319,
+  "to_lon": 9.22826,
+  "lines": [
+   "T12",
+   "T27"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 98.6,
+  "edge_betweenness": 0.0261,
+  "is_bridge": false
+ },
+ {
+  "from": "p.le cimitero maggiore",
+  "to": "v.le certosa via giorgini",
+  "from_lat": 45.502928,
+  "from_lon": 9.121393,
+  "to_lat": 45.502384,
+  "to_lon": 9.124067,
+  "lines": [
+   "T14"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 66.0,
+  "edge_betweenness": 0.0271,
+  "is_bridge": false
+ },
+ {
+  "from": "v.le certosa via cormons",
+  "to": "v.le certosa via giorgini",
+  "from_lat": 45.501356,
+  "from_lon": 9.126304,
+  "to_lat": 45.502384,
+  "to_lon": 9.124067,
+  "lines": [
+   "T14"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 43.0,
+  "edge_betweenness": 0.081,
+  "is_bridge": true
+ },
+ {
+  "from": "v.le certosa via cormons",
+  "to": "v.le certosa via gradisca",
+  "from_lat": 45.501356,
+  "from_lon": 9.126304,
+  "to_lat": 45.499677,
+  "to_lon": 9.130052,
+  "lines": [
+   "T14"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 63.5,
+  "edge_betweenness": 0.1076,
+  "is_bridge": true
+ },
+ {
+  "from": "v.le certosa via gradisca",
+  "to": "v.le certosa via tibullo",
+  "from_lat": 45.499677,
+  "from_lon": 9.130052,
+  "to_lat": 45.497972,
+  "to_lon": 9.133787,
+  "lines": [
+   "T14"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 79.5,
+  "edge_betweenness": 0.1341,
+  "is_bridge": true
+ },
+ {
+  "from": "v.le certosa via giannini",
+  "to": "v.le certosa via tibullo",
+  "from_lat": 45.496293,
+  "from_lon": 9.137517,
+  "to_lat": 45.497972,
+  "to_lon": 9.133787,
+  "lines": [
+   "T14"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 79.0,
+  "edge_betweenness": 0.1605,
+  "is_bridge": true
+ },
+ {
+  "from": "v.le certosa via casella",
+  "to": "v.le certosa via giannini",
+  "from_lat": 45.494389,
+  "from_lon": 9.141683,
+  "to_lat": 45.496293,
+  "to_lon": 9.137517,
+  "lines": [
+   "T14"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 77.0,
+  "edge_betweenness": 0.1867,
+  "is_bridge": true
+ },
+ {
+  "from": "p.le accursio",
+  "to": "v.le certosa via casella",
+  "from_lat": 45.492826,
+  "from_lon": 9.145373,
+  "to_lat": 45.494389,
+  "to_lon": 9.141683,
+  "lines": [
+   "T14"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 63.5,
+  "edge_betweenness": 0.2127,
+  "is_bridge": true
+ },
+ {
+  "from": "p.za caneva",
+  "to": "p.za firenze",
+  "from_lat": 45.487711,
+  "from_lon": 9.161307,
+  "to_lat": 45.487858,
+  "to_lon": 9.156195,
+  "lines": [
+   "T14"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 70.3,
+  "edge_betweenness": 0.5185,
+  "is_bridge": false
+ },
+ {
+  "from": "p.za caneva",
+  "to": "p.za diocleziano",
+  "from_lat": 45.487711,
+  "from_lon": 9.161307,
+  "to_lat": 45.488035,
+  "to_lon": 9.165525,
+  "lines": [
+   "T14"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 68.7,
+  "edge_betweenness": 0.5294,
+  "is_bridge": false
+ },
+ {
+  "from": "v.le certosa (cimitero  maggiore)",
+  "to": "v.le certosa via giorgini",
+  "from_lat": 45.503368,
+  "from_lon": 9.122135,
+  "to_lat": 45.502384,
+  "to_lon": 9.124067,
+  "lines": [
+   "T14"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 42.0,
+  "edge_betweenness": 0.0271,
+  "is_bridge": false
+ },
+ {
+  "from": "p.le cimitero maggiore",
+  "to": "v.le certosa (cimitero  maggiore)",
+  "from_lat": 45.502928,
+  "from_lon": 9.121393,
+  "to_lat": 45.503368,
+  "to_lon": 9.122135,
+  "lines": [
+   "T14"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 23.0,
+  "edge_betweenness": 0.0001,
+  "is_bridge": false
+ },
+ {
+  "from": "rozzano (via g.rossa)",
+  "to": "v.le liguria via g.rossa (rozzano)",
+  "from_lat": 45.376938,
+  "from_lon": 9.150015,
+  "to_lat": 45.378599,
+  "to_lon": 9.149241,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 84.0,
+  "edge_betweenness": 0.0272,
+  "is_bridge": true
+ },
+ {
+  "from": "v.le liguria via delle mimose (rozzano)",
+  "to": "v.le liguria via g.rossa (rozzano)",
+  "from_lat": 45.380621,
+  "from_lon": 9.155162,
+  "to_lat": 45.378599,
+  "to_lon": 9.149241,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 104.8,
+  "edge_betweenness": 0.0541,
+  "is_bridge": true
+ },
+ {
+  "from": "v.le don lonni (rozzano)",
+  "to": "v.le liguria via delle mimose (rozzano)",
+  "from_lat": 45.381862,
+  "from_lon": 9.159105,
+  "to_lat": 45.380621,
+  "to_lon": 9.155162,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 68.5,
+  "edge_betweenness": 0.081,
+  "is_bridge": true
+ },
+ {
+  "from": "rozzano (via cabrini)",
+  "to": "v.le don lonni (rozzano)",
+  "from_lat": 45.382814,
+  "from_lon": 9.162014,
+  "to_lat": 45.381862,
+  "to_lon": 9.159105,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 51.0,
+  "edge_betweenness": 0.1076,
+  "is_bridge": true
+ },
+ {
+  "from": "rozzano (via cabrini)",
+  "to": "v.le romagna (rozzano)",
+  "from_lat": 45.382814,
+  "from_lon": 9.162014,
+  "to_lat": 45.38345,
+  "to_lon": 9.167271,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 87.0,
+  "edge_betweenness": 0.1341,
+  "is_bridge": true
+ },
+ {
+  "from": "v.le romagna (rozzano)",
+  "to": "via grandi via buozzi (rozzano)",
+  "from_lat": 45.38345,
+  "from_lon": 9.167271,
+  "to_lat": 45.383937,
+  "to_lon": 9.17061,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 65.5,
+  "edge_betweenness": 0.1605,
+  "is_bridge": true
+ },
+ {
+  "from": "via curiel viale isonzo (rozzano)",
+  "to": "via grandi via buozzi (rozzano)",
+  "from_lat": 45.389107,
+  "from_lon": 9.17209,
+  "to_lat": 45.383937,
+  "to_lon": 9.17061,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 122.0,
+  "edge_betweenness": 0.1867,
+  "is_bridge": true
+ },
+ {
+  "from": "via curiel via lambro (rozzano)",
+  "to": "via curiel viale isonzo (rozzano)",
+  "from_lat": 45.394261,
+  "from_lon": 9.173022,
+  "to_lat": 45.389107,
+  "to_lon": 9.17209,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 112.5,
+  "edge_betweenness": 0.2127,
+  "is_bridge": true
+ },
+ {
+  "from": "via curiel via lambro (rozzano)",
+  "to": "via curiel via maggi (rozzano)",
+  "from_lat": 45.394261,
+  "from_lon": 9.173022,
+  "to_lat": 45.398221,
+  "to_lon": 9.173456,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 88.8,
+  "edge_betweenness": 0.2385,
+  "is_bridge": true
+ },
+ {
+  "from": "via curiel via maggi (rozzano)",
+  "to": "via dei missaglia via baroni",
+  "from_lat": 45.398221,
+  "from_lon": 9.173456,
+  "to_lat": 45.40384,
+  "to_lon": 9.174638,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 127.0,
+  "edge_betweenness": 0.1321,
+  "is_bridge": false
+ },
+ {
+  "from": "medeghino",
+  "to": "p.za abbiategrasso m2",
+  "from_lat": 45.431424,
+  "from_lon": 9.180495,
+  "to_lat": 45.429426,
+  "to_lon": 9.177601,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 101.5,
+  "edge_betweenness": 0.3879,
+  "is_bridge": false
+ },
+ {
+  "from": "agrippa",
+  "to": "medeghino",
+  "from_lat": 45.432738,
+  "from_lon": 9.18306,
+  "to_lat": 45.431424,
+  "to_lon": 9.180495,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 74.2,
+  "edge_betweenness": 0.4026,
+  "is_bridge": false
+ },
+ {
+  "from": "agrippa",
+  "to": "volvinio",
+  "from_lat": 45.432738,
+  "from_lon": 9.18306,
+  "to_lat": 45.434626,
+  "to_lon": 9.18371,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 64.0,
+  "edge_betweenness": 0.4252,
+  "is_bridge": false
+ },
+ {
+  "from": "g. da cermenate",
+  "to": "volvinio",
+  "from_lat": 45.437727,
+  "from_lon": 9.183452,
+  "to_lat": 45.434626,
+  "to_lon": 9.18371,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 105.2,
+  "edge_betweenness": 0.4478,
+  "is_bridge": false
+ },
+ {
+  "from": "g. da cermenate",
+  "to": "pezzotti",
+  "from_lat": 45.437727,
+  "from_lon": 9.183452,
+  "to_lat": 45.44122,
+  "to_lon": 9.18318,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 119.0,
+  "edge_betweenness": 0.4704,
+  "is_bridge": false
+ },
+ {
+  "from": "pezzotti",
+  "to": "tibaldi",
+  "from_lat": 45.44122,
+  "from_lon": 9.18318,
+  "to_lat": 45.444415,
+  "to_lon": 9.183424,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 136.0,
+  "edge_betweenness": 0.493,
+  "is_bridge": false
+ },
+ {
+  "from": "giambologna",
+  "to": "tibaldi",
+  "from_lat": 45.445679,
+  "from_lon": 9.184663,
+  "to_lat": 45.444415,
+  "to_lon": 9.183424,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 69.8,
+  "edge_betweenness": 0.5156,
+  "is_bridge": false
+ },
+ {
+  "from": "castelbarco",
+  "to": "giambologna",
+  "from_lat": 45.44876,
+  "from_lon": 9.18562,
+  "to_lat": 45.445679,
+  "to_lon": 9.184663,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 134.8,
+  "edge_betweenness": 0.5381,
+  "is_bridge": false
+ },
+ {
+  "from": "castelbarco",
+  "to": "p.ta lodovica",
+  "from_lat": 45.44876,
+  "from_lon": 9.18562,
+  "to_lat": 45.451591,
+  "to_lon": 9.187489,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 127.3,
+  "edge_betweenness": 0.5607,
+  "is_bridge": false
+ },
+ {
+  "from": "c.so italia via lusardi",
+  "to": "p.ta lodovica",
+  "from_lat": 45.453635,
+  "from_lon": 9.187017,
+  "to_lat": 45.451591,
+  "to_lon": 9.187489,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 141.3,
+  "edge_betweenness": 0.591,
+  "is_bridge": false
+ },
+ {
+  "from": "c.so italia via lusardi",
+  "to": "s.sofia m4",
+  "from_lat": 45.453635,
+  "from_lon": 9.187017,
+  "to_lat": 45.455911,
+  "to_lon": 9.187459,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 97.3,
+  "edge_betweenness": 0.6025,
+  "is_bridge": false
+ },
+ {
+  "from": "c.so italia (missori m3)",
+  "to": "s.sofia m4",
+  "from_lat": 45.460181,
+  "from_lon": 9.188246,
+  "to_lat": 45.455911,
+  "to_lon": 9.187459,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 121.3,
+  "edge_betweenness": 0.6157,
+  "is_bridge": false
+ },
+ {
+  "from": "c.so italia (missori m3)",
+  "to": "duomo m1 m3",
+  "from_lat": 45.460181,
+  "from_lon": 9.188246,
+  "to_lat": 45.462969,
+  "to_lon": 9.188402,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 200.0,
+  "edge_betweenness": 0.6302,
+  "is_bridge": false
+ },
+ {
+  "from": "gratosoglio",
+  "to": "via curiel via maggi (rozzano)",
+  "from_lat": 45.403685,
+  "from_lon": 9.173936,
+  "to_lat": 45.398221,
+  "to_lon": 9.173456,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 123.0,
+  "edge_betweenness": 0.1321,
+  "is_bridge": false
+ },
+ {
+  "from": "via del turchino via maspero",
+  "to": "via monte velino",
+  "from_lat": 45.451879,
+  "from_lon": 9.227249,
+  "to_lat": 45.453063,
+  "to_lon": 9.228924,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 63.0,
+  "edge_betweenness": 0.0271,
+  "is_bridge": false
+ },
+ {
+  "from": "p.le cuoco",
+  "to": "via del turchino via maspero",
+  "from_lat": 45.451209,
+  "from_lon": 9.224645,
+  "to_lat": 45.451879,
+  "to_lon": 9.227249,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 60.7,
+  "edge_betweenness": 0.081,
+  "is_bridge": true
+ },
+ {
+  "from": "p.le cuoco",
+  "to": "p.za salgari",
+  "from_lat": 45.451209,
+  "from_lon": 9.224645,
+  "to_lat": 45.45048,
+  "to_lon": 9.219959,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 121.6,
+  "edge_betweenness": 0.1076,
+  "is_bridge": true
+ },
+ {
+  "from": "p.za salgari",
+  "to": "via tito livio",
+  "from_lat": 45.45048,
+  "from_lon": 9.219959,
+  "to_lat": 45.4519,
+  "to_lon": 9.216449,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 100.1,
+  "edge_betweenness": 0.1341,
+  "is_bridge": true
+ },
+ {
+  "from": "v.le umbria via comelico",
+  "to": "via tito livio",
+  "from_lat": 45.453718,
+  "from_lon": 9.215353,
+  "to_lat": 45.4519,
+  "to_lon": 9.216449,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 79.9,
+  "edge_betweenness": 0.1605,
+  "is_bridge": true
+ },
+ {
+  "from": "v.le umbria via comelico",
+  "to": "via comelico",
+  "from_lat": 45.453718,
+  "from_lon": 9.215353,
+  "to_lat": 45.4546,
+  "to_lon": 9.213802,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 62.7,
+  "edge_betweenness": 0.1867,
+  "is_bridge": true
+ },
+ {
+  "from": "via cadore via bergamo",
+  "to": "via comelico",
+  "from_lat": 45.455514,
+  "from_lon": 9.211505,
+  "to_lat": 45.4546,
+  "to_lon": 9.213802,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 69.4,
+  "edge_betweenness": 0.2127,
+  "is_bridge": true
+ },
+ {
+  "from": "via bergamo",
+  "to": "via cadore via bergamo",
+  "from_lat": 45.456405,
+  "from_lon": 9.209272,
+  "to_lat": 45.455514,
+  "to_lon": 9.211505,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 58.4,
+  "edge_betweenness": 0.2385,
+  "is_bridge": true
+ },
+ {
+  "from": "v.le monte nero via bergamo",
+  "to": "via bergamo",
+  "from_lat": 45.457509,
+  "from_lon": 9.205608,
+  "to_lat": 45.456405,
+  "to_lon": 9.209272,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 75.1,
+  "edge_betweenness": 0.2642,
+  "is_bridge": true
+ },
+ {
+  "from": "v.le monte nero via bergamo",
+  "to": "via lamarmora",
+  "from_lat": 45.457509,
+  "from_lon": 9.205608,
+  "to_lat": 45.457302,
+  "to_lon": 9.202998,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 91.7,
+  "edge_betweenness": 0.0076,
+  "is_bridge": false
+ },
+ {
+  "from": "via lamarmora",
+  "to": "via lamarmora via commenda",
+  "from_lat": 45.457302,
+  "from_lon": 9.202998,
+  "to_lat": 45.456698,
+  "to_lon": 9.199343,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 99.3,
+  "edge_betweenness": 0.0196,
+  "is_bridge": false
+ },
+ {
+  "from": "crocetta m3",
+  "to": "via lamarmora via commenda",
+  "from_lat": 45.456171,
+  "from_lon": 9.196096,
+  "to_lat": 45.456698,
+  "to_lon": 9.199343,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 90.1,
+  "edge_betweenness": 0.3679,
+  "is_bridge": false
+ },
+ {
+  "from": "crocetta m3",
+  "to": "sforza - policlinico m4",
+  "from_lat": 45.456171,
+  "from_lon": 9.196096,
+  "to_lat": 45.458208,
+  "to_lon": 9.192461,
+  "lines": [
+   "T16",
+   "T24"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 109.7,
+  "edge_betweenness": 0.3818,
+  "is_bridge": false
+ },
+ {
+  "from": "missori m3",
+  "to": "sforza - policlinico m4",
+  "from_lat": 45.460757,
+  "from_lon": 9.190403,
+  "to_lat": 45.458208,
+  "to_lon": 9.192461,
+  "lines": [
+   "T16",
+   "T24"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 129.1,
+  "edge_betweenness": 0.3916,
+  "is_bridge": false
+ },
+ {
+  "from": "cordusio m1",
+  "to": "via orefici p.za cordusio",
+  "from_lat": 45.46567,
+  "from_lon": 9.186818,
+  "to_lat": 45.464569,
+  "to_lon": 9.187227,
+  "lines": [
+   "T16",
+   "T19"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 75.2,
+  "edge_betweenness": 0.0088,
+  "is_bridge": false
+ },
+ {
+  "from": "cordusio m1",
+  "to": "via meravigli",
+  "from_lat": 45.46567,
+  "from_lon": 9.186818,
+  "to_lat": 45.46571,
+  "to_lon": 9.181045,
+  "lines": [
+   "T16",
+   "T19"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 128.2,
+  "edge_betweenness": 0.6962,
+  "is_bridge": false
+ },
+ {
+  "from": "l.go d'ancona",
+  "to": "via meravigli",
+  "from_lat": 45.465891,
+  "from_lon": 9.17486,
+  "to_lat": 45.46571,
+  "to_lon": 9.181045,
+  "lines": [
+   "T16",
+   "T19"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 158.0,
+  "edge_betweenness": 0.666,
+  "is_bridge": false
+ },
+ {
+  "from": "l.go d'ancona",
+  "to": "s. maria delle grazie (cenacolo vinciano)",
+  "from_lat": 45.465891,
+  "from_lon": 9.17486,
+  "to_lat": 45.465737,
+  "to_lon": 9.169801,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 119.1,
+  "edge_betweenness": 0.5192,
+  "is_bridge": false
+ },
+ {
+  "from": "p.le baracca",
+  "to": "s. maria delle grazie (cenacolo vinciano)",
+  "from_lat": 45.466356,
+  "from_lon": 9.164838,
+  "to_lat": 45.465737,
+  "to_lon": 9.169801,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 121.7,
+  "edge_betweenness": 0.5086,
+  "is_bridge": false
+ },
+ {
+  "from": "c.so vercelli l.go settimio severo",
+  "to": "p.le baracca",
+  "from_lat": 45.466377,
+  "from_lon": 9.16261,
+  "to_lat": 45.466356,
+  "to_lon": 9.164838,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 63.3,
+  "edge_betweenness": 0.3403,
+  "is_bridge": true
+ },
+ {
+  "from": "c.so vercelli l.go settimio severo",
+  "to": "c.so vercelli via cherubini",
+  "from_lat": 45.466377,
+  "from_lon": 9.16261,
+  "to_lat": 45.466717,
+  "to_lon": 9.158086,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 100.3,
+  "edge_betweenness": 0.3151,
+  "is_bridge": true
+ },
+ {
+  "from": "c.so vercelli via cherubini",
+  "to": "p.za piemonte",
+  "from_lat": 45.466717,
+  "from_lon": 9.158086,
+  "to_lat": 45.467066,
+  "to_lon": 9.153567,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 120.9,
+  "edge_betweenness": 0.2897,
+  "is_bridge": true
+ },
+ {
+  "from": "de angeli m1",
+  "to": "p.za piemonte",
+  "from_lat": 45.46711,
+  "from_lon": 9.149725,
+  "to_lat": 45.467066,
+  "to_lon": 9.153567,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 168.2,
+  "edge_betweenness": 0.2642,
+  "is_bridge": true
+ },
+ {
+  "from": "de angeli m1",
+  "to": "via faruffini via correggio",
+  "from_lat": 45.46711,
+  "from_lon": 9.149725,
+  "to_lat": 45.468197,
+  "to_lon": 9.148316,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 51.2,
+  "edge_betweenness": 0.2385,
+  "is_bridge": true
+ },
+ {
+  "from": "p.le brescia (osp. san luca)",
+  "to": "via faruffini via correggio",
+  "from_lat": 45.470041,
+  "from_lon": 9.145883,
+  "to_lat": 45.468197,
+  "to_lon": 9.148316,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 68.8,
+  "edge_betweenness": 0.2127,
+  "is_bridge": true
+ },
+ {
+  "from": "p.le brescia (osp. san luca)",
+  "to": "via dolci via ricciarelli",
+  "from_lat": 45.470041,
+  "from_lon": 9.145883,
+  "to_lat": 45.472254,
+  "to_lon": 9.142964,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 97.3,
+  "edge_betweenness": 0.1867,
+  "is_bridge": true
+ },
+ {
+  "from": "p.za m.te falterona",
+  "to": "via dolci via ricciarelli",
+  "from_lat": 45.473674,
+  "from_lon": 9.141084,
+  "to_lat": 45.472254,
+  "to_lon": 9.142964,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 70.4,
+  "edge_betweenness": 0.1605,
+  "is_bridge": true
+ },
+ {
+  "from": "p.za m.te falterona",
+  "to": "segesta m5",
+  "from_lat": 45.473674,
+  "from_lon": 9.141084,
+  "to_lat": 45.475522,
+  "to_lon": 9.138659,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 61.7,
+  "edge_betweenness": 0.1341,
+  "is_bridge": true
+ },
+ {
+  "from": "p.za esquilino",
+  "to": "segesta m5",
+  "from_lat": 45.476092,
+  "from_lon": 9.132414,
+  "to_lat": 45.475522,
+  "to_lon": 9.138659,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 126.2,
+  "edge_betweenness": 0.1076,
+  "is_bridge": true
+ },
+ {
+  "from": "p.za esquilino",
+  "to": "san siro ippodromo m5",
+  "from_lat": 45.476092,
+  "from_lon": 9.132414,
+  "to_lat": 45.476128,
+  "to_lon": 9.128411,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 69.8,
+  "edge_betweenness": 0.081,
+  "is_bridge": true
+ },
+ {
+  "from": "p.za axum (stadio meazza)",
+  "to": "san siro ippodromo m5",
+  "from_lat": 45.476168,
+  "from_lon": 9.124527,
+  "to_lat": 45.476128,
+  "to_lon": 9.128411,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 84.0,
+  "edge_betweenness": 0.0271,
+  "is_bridge": false
+ },
+ {
+  "from": "p.za axum (stadio meazza)",
+  "to": "san siro stadio m5",
+  "from_lat": 45.476168,
+  "from_lon": 9.124527,
+  "to_lat": 45.476752,
+  "to_lon": 9.122095,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 58.0,
+  "edge_betweenness": 0.0001,
+  "is_bridge": false
+ },
+ {
+  "from": "c.so magenta via nirone",
+  "to": "l.go d'ancona",
+  "from_lat": 45.465808,
+  "from_lon": 9.178011,
+  "to_lat": 45.465891,
+  "to_lon": 9.17486,
+  "lines": [
+   "T16",
+   "T19"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 65.0,
+  "edge_betweenness": 0.0083,
+  "is_bridge": false
+ },
+ {
+  "from": "c.so magenta via nirone",
+  "to": "via meravigli",
+  "from_lat": 45.465808,
+  "from_lon": 9.178011,
+  "to_lat": 45.46571,
+  "to_lon": 9.181045,
+  "lines": [
+   "T16",
+   "T19"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 112.2,
+  "edge_betweenness": 0.0189,
+  "is_bridge": false
+ },
+ {
+  "from": "v.le monte nero via bergamo",
+  "to": "via lamarmora via commenda",
+  "from_lat": 45.457509,
+  "from_lon": 9.205608,
+  "to_lat": 45.456698,
+  "to_lon": 9.199343,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 132.5,
+  "edge_betweenness": 0.3358,
+  "is_bridge": false
+ },
+ {
+  "from": "via del turchino via maspero",
+  "to": "via varsavia via m.te velino",
+  "from_lat": 45.451879,
+  "from_lon": 9.227249,
+  "to_lat": 45.452605,
+  "to_lon": 9.229216,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 60.2,
+  "edge_betweenness": 0.0271,
+  "is_bridge": false
+ },
+ {
+  "from": "via monte velino",
+  "to": "via varsavia via m.te velino",
+  "from_lat": 45.453063,
+  "from_lon": 9.228924,
+  "to_lat": 45.452605,
+  "to_lon": 9.229216,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 68.5,
+  "edge_betweenness": 0.0001,
+  "is_bridge": false
+ },
+ {
+  "from": "san siro ippodromo m5",
+  "to": "san siro stadio m5",
+  "from_lat": 45.476128,
+  "from_lon": 9.128411,
+  "to_lat": 45.476752,
+  "to_lon": 9.122095,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 91.3,
+  "edge_betweenness": 0.0271,
+  "is_bridge": false
+ },
+ {
+  "from": "stazione lambrate m2",
+  "to": "via valvassori peroni",
+  "from_lat": 45.484567,
+  "from_lon": 9.235869,
+  "to_lat": 45.481459,
+  "to_lon": 9.236783,
+  "lines": [
+   "T19"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 130.0,
+  "edge_betweenness": 0.0272,
+  "is_bridge": true
+ },
+ {
+  "from": "via bassini via golgi",
+  "to": "via valvassori peroni",
+  "from_lat": 45.480553,
+  "from_lon": 9.234519,
+  "to_lat": 45.481459,
+  "to_lon": 9.236783,
+  "lines": [
+   "T19",
+   "T33"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 52.0,
+  "edge_betweenness": 0.081,
+  "is_bridge": true
+ },
+ {
+  "from": "via bassini via golgi",
+  "to": "via bassini via ponzio",
+  "from_lat": 45.480553,
+  "from_lon": 9.234519,
+  "to_lat": 45.479369,
+  "to_lon": 9.23027,
+  "lines": [
+   "T19",
+   "T33"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 89.0,
+  "edge_betweenness": 0.1076,
+  "is_bridge": true
+ },
+ {
+  "from": "p.za leonardo da vinci (politecnico)",
+  "to": "via bassini via ponzio",
+  "from_lat": 45.479342,
+  "from_lon": 9.226743,
+  "to_lat": 45.479369,
+  "to_lon": 9.23027,
+  "lines": [
+   "T19",
+   "T33"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 76.5,
+  "edge_betweenness": 0.1341,
+  "is_bridge": true
+ },
+ {
+  "from": "p.za leonardo da vinci (politecnico)",
+  "to": "via pascoli p.za l. da vinci",
+  "from_lat": 45.479342,
+  "from_lon": 9.226743,
+  "to_lat": 45.477126,
+  "to_lon": 9.225596,
+  "lines": [
+   "T19",
+   "T33"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 105.0,
+  "edge_betweenness": 0.1605,
+  "is_bridge": true
+ },
+ {
+  "from": "v.le romagna via pascoli",
+  "to": "via pascoli p.za l. da vinci",
+  "from_lat": 45.476359,
+  "from_lon": 9.224206,
+  "to_lat": 45.477126,
+  "to_lon": 9.225596,
+  "lines": [
+   "T19",
+   "T33"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 55.5,
+  "edge_betweenness": 0.1867,
+  "is_bridge": true
+ },
+ {
+  "from": "p.za carlo erba",
+  "to": "v.le romagna via pascoli",
+  "from_lat": 45.475311,
+  "from_lon": 9.221646,
+  "to_lat": 45.476359,
+  "to_lon": 9.224206,
+  "lines": [
+   "T19",
+   "T33"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 65.0,
+  "edge_betweenness": 0.2127,
+  "is_bridge": true
+ },
+ {
+  "from": "p.za ascoli",
+  "to": "p.za carlo erba",
+  "from_lat": 45.473027,
+  "from_lon": 9.218065,
+  "to_lat": 45.475311,
+  "to_lon": 9.221646,
+  "lines": [
+   "T19",
+   "T33"
+  ],
+  "n_lines": 2,
+  "travel_time_sec": 105.0,
+  "edge_betweenness": 0.2385,
+  "is_bridge": true
+ },
+ {
+  "from": "p.za adelaide di savoia",
+  "to": "via bixio",
+  "from_lat": 45.473032,
+  "from_lon": 9.215314,
+  "to_lat": 45.472472,
+  "to_lon": 9.211295,
+  "lines": [
+   "T19"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 76.0,
+  "edge_betweenness": 0.2856,
+  "is_bridge": false
+ },
+ {
+  "from": "v.le piave",
+  "to": "via bixio",
+  "from_lat": 45.471688,
+  "from_lon": 9.206719,
+  "to_lat": 45.472472,
+  "to_lon": 9.211295,
+  "lines": [
+   "T19"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 106.5,
+  "edge_betweenness": 0.3069,
+  "is_bridge": false
+ },
+ {
+  "from": "l.go d'ancona",
+  "to": "via monti p.za virgilio",
+  "from_lat": 45.465891,
+  "from_lon": 9.17486,
+  "to_lat": 45.467544,
+  "to_lon": 9.173684,
+  "lines": [
+   "T19"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 64.0,
+  "edge_betweenness": 0.0198,
+  "is_bridge": false
+ },
+ {
+  "from": "p.za virgilio",
+  "to": "via monti p.za virgilio",
+  "from_lat": 45.468473,
+  "from_lon": 9.172465,
+  "to_lat": 45.467544,
+  "to_lon": 9.173684,
+  "lines": [
+   "T19"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 60.0,
+  "edge_betweenness": 0.0073,
+  "is_bridge": false
+ },
+ {
+  "from": "l.go quinto alpini",
+  "to": "via monti via savoia cavalleria",
+  "from_lat": 45.472094,
+  "from_lon": 9.167706,
+  "to_lat": 45.474358,
+  "to_lon": 9.1647,
+  "lines": [
+   "T19"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 91.5,
+  "edge_betweenness": 0.3402,
+  "is_bridge": false
+ },
+ {
+  "from": "via monti via comerio",
+  "to": "via monti via savoia cavalleria",
+  "from_lat": 45.476189,
+  "from_lon": 9.162317,
+  "to_lat": 45.474358,
+  "to_lon": 9.1647,
+  "lines": [
+   "T19"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 102.0,
+  "edge_betweenness": 0.0183,
+  "is_bridge": false
+ },
+ {
+  "from": "p.za sei febbraio",
+  "to": "via monti via comerio",
+  "from_lat": 45.477721,
+  "from_lon": 9.160596,
+  "to_lat": 45.476189,
+  "to_lon": 9.162317,
+  "lines": [
+   "T19"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 84.0,
+  "edge_betweenness": 0.0089,
+  "is_bridge": false
+ },
+ {
+  "from": "p.za sei febbraio",
+  "to": "v.le boezio",
+  "from_lat": 45.477721,
+  "from_lon": 9.160596,
+  "to_lat": 45.480041,
+  "to_lon": 9.160296,
+  "lines": [
+   "T19"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 86.5,
+  "edge_betweenness": 0.313,
+  "is_bridge": false
+ },
+ {
+  "from": "domodossola fn m5",
+  "to": "v.le boezio",
+  "from_lat": 45.482132,
+  "from_lon": 9.163516,
+  "to_lat": 45.480041,
+  "to_lon": 9.160296,
+  "lines": [
+   "T19"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 84.2,
+  "edge_betweenness": 0.3094,
+  "is_bridge": false
+ },
+ {
+  "from": "p.za firenze",
+  "to": "via bartolini v.le m.te ceneri",
+  "from_lat": 45.487858,
+  "from_lon": 9.156195,
+  "to_lat": 45.491075,
+  "to_lon": 9.153606,
+  "lines": [
+   "T19"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 110.0,
+  "edge_betweenness": 0.0997,
+  "is_bridge": false
+ },
+ {
+  "from": "via bartolini v.le m.te ceneri",
+  "to": "via da panicale",
+  "from_lat": 45.491075,
+  "from_lon": 9.153606,
+  "to_lat": 45.493247,
+  "to_lon": 9.151385,
+  "lines": [
+   "T19"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 77.1,
+  "edge_betweenness": 0.0741,
+  "is_bridge": false
+ },
+ {
+  "from": "p.za prealpi",
+  "to": "via da panicale",
+  "from_lat": 45.494585,
+  "from_lon": 9.153461,
+  "to_lat": 45.493247,
+  "to_lon": 9.151385,
+  "lines": [
+   "T19"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 61.3,
+  "edge_betweenness": 0.0493,
+  "is_bridge": false
+ },
+ {
+  "from": "p.za prealpi",
+  "to": "via mac mahon via artieri",
+  "from_lat": 45.494585,
+  "from_lon": 9.153461,
+  "to_lat": 45.496297,
+  "to_lon": 9.1547,
+  "lines": [
+   "T19"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 62.0,
+  "edge_betweenness": 0.0426,
+  "is_bridge": false
+ },
+ {
+  "from": "p.za sei febbraio",
+  "to": "via monti via savoia cavalleria",
+  "from_lat": 45.477721,
+  "from_lon": 9.160596,
+  "to_lat": 45.474358,
+  "to_lon": 9.1647,
+  "lines": [
+   "T19"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 97.2,
+  "edge_betweenness": 0.3124,
+  "is_bridge": false
+ },
+ {
+  "from": "l.go d'ancona",
+  "to": "p.za virgilio",
+  "from_lat": 45.465891,
+  "from_lon": 9.17486,
+  "to_lat": 45.468473,
+  "to_lon": 9.172465,
+  "lines": [
+   "T19"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 106.8,
+  "edge_betweenness": 0.1733,
+  "is_bridge": false
+ },
+ {
+  "from": "p.le cacciatori delle alpi",
+  "to": "v.le espinasse via palizzi",
+  "from_lat": 45.50436,
+  "from_lon": 9.136925,
+  "to_lat": 45.502888,
+  "to_lon": 9.138904,
+  "lines": [
+   "T19"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 42.0,
+  "edge_betweenness": 0.0272,
+  "is_bridge": true
+ },
+ {
+  "from": "via ripamonti via chopin",
+  "to": "vigentino",
+  "from_lat": 45.425522,
+  "from_lon": 9.203409,
+  "to_lat": 45.421887,
+  "to_lon": 9.203394,
+  "lines": [
+   "T24"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 99.3,
+  "edge_betweenness": 0.0272,
+  "is_bridge": true
+ },
+ {
+  "from": "via ripamonti via chopin",
+  "to": "via ripamonti via val di sole",
+  "from_lat": 45.425522,
+  "from_lon": 9.203409,
+  "to_lat": 45.429144,
+  "to_lon": 9.202439,
+  "lines": [
+   "T24"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 80.7,
+  "edge_betweenness": 0.0541,
+  "is_bridge": true
+ },
+ {
+  "from": "via ripamonti via noto",
+  "to": "via ripamonti via val di sole",
+  "from_lat": 45.431436,
+  "from_lon": 9.201783,
+  "to_lat": 45.429144,
+  "to_lon": 9.202439,
+  "lines": [
+   "T24"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 102.0,
+  "edge_betweenness": 0.081,
+  "is_bridge": true
+ },
+ {
+  "from": "via ripamonti via dell'assunta",
+  "to": "via ripamonti via noto",
+  "from_lat": 45.433802,
+  "from_lon": 9.201088,
+  "to_lat": 45.431436,
+  "to_lon": 9.201783,
+  "lines": [
+   "T24"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 63.3,
+  "edge_betweenness": 0.1076,
+  "is_bridge": true
+ },
+ {
+  "from": "via ripamonti via dell'assunta",
+  "to": "via ripamonti via quaranta",
+  "from_lat": 45.433802,
+  "from_lon": 9.201088,
+  "to_lat": 45.436146,
+  "to_lon": 9.200649,
+  "lines": [
+   "T24"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 105.7,
+  "edge_betweenness": 0.1341,
+  "is_bridge": true
+ },
+ {
+  "from": "via ripamonti via quaranta",
+  "to": "via ripamonti via rutilia",
+  "from_lat": 45.436146,
+  "from_lon": 9.200649,
+  "to_lat": 45.440287,
+  "to_lon": 9.199824,
+  "lines": [
+   "T24"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 149.0,
+  "edge_betweenness": 0.1605,
+  "is_bridge": true
+ },
+ {
+  "from": "via ripamonti via lorenzini",
+  "to": "via ripamonti via rutilia",
+  "from_lat": 45.44348,
+  "from_lon": 9.198896,
+  "to_lat": 45.440287,
+  "to_lon": 9.199824,
+  "lines": [
+   "T24"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 69.3,
+  "edge_betweenness": 0.1867,
+  "is_bridge": true
+ },
+ {
+  "from": "v.le isonzo via ripamonti",
+  "to": "via ripamonti via lorenzini",
+  "from_lat": 45.446745,
+  "from_lon": 9.197977,
+  "to_lat": 45.44348,
+  "to_lon": 9.198896,
+  "lines": [
+   "T24"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 70.7,
+  "edge_betweenness": 0.2127,
+  "is_bridge": true
+ },
+ {
+  "from": "v.le isonzo via ripamonti",
+  "to": "via ripamonti via bellezza",
+  "from_lat": 45.446745,
+  "from_lon": 9.197977,
+  "to_lat": 45.448311,
+  "to_lon": 9.197564,
+  "lines": [
+   "T24"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 91.7,
+  "edge_betweenness": 0.2385,
+  "is_bridge": true
+ },
+ {
+  "from": "via ripamonti v.le sabotino",
+  "to": "via ripamonti via bellezza",
+  "from_lat": 45.450901,
+  "from_lon": 9.196299,
+  "to_lat": 45.448311,
+  "to_lon": 9.197564,
+  "lines": [
+   "T24"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 132.5,
+  "edge_betweenness": 0.2642,
+  "is_bridge": true
+ },
+ {
+  "from": "c.so p.ta vigentina",
+  "to": "via ripamonti v.le sabotino",
+  "from_lat": 45.453525,
+  "from_lon": 9.19621,
+  "to_lat": 45.450901,
+  "to_lon": 9.196299,
+  "lines": [
+   "T24"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 107.0,
+  "edge_betweenness": 0.3809,
+  "is_bridge": false
+ },
+ {
+  "from": "c.so p.ta vigentina",
+  "to": "crocetta m3",
+  "from_lat": 45.453525,
+  "from_lon": 9.19621,
+  "to_lat": 45.456171,
+  "to_lon": 9.196096,
+  "lines": [
+   "T24"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 81.5,
+  "edge_betweenness": 0.3941,
+  "is_bridge": false
+ },
+ {
+  "from": "p.za fontana",
+  "to": "via larga",
+  "from_lat": 45.463327,
+  "from_lon": 9.194029,
+  "to_lat": 45.462373,
+  "to_lon": 9.193723,
+  "lines": [
+   "T24"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 110.0,
+  "edge_betweenness": 0.0001,
+  "is_bridge": false
+ },
+ {
+  "from": "missori m3",
+  "to": "p.za fontana",
+  "from_lat": 45.460757,
+  "from_lon": 9.190403,
+  "to_lat": 45.463327,
+  "to_lon": 9.194029,
+  "lines": [
+   "T24"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 270.0,
+  "edge_betweenness": 0.128,
+  "is_bridge": false
+ },
+ {
+  "from": "l.go augusto",
+  "to": "p.za fontana",
+  "from_lat": 45.462537,
+  "from_lon": 9.197855,
+  "to_lat": 45.463327,
+  "to_lon": 9.194029,
+  "lines": [
+   "T27"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 240.0,
+  "edge_betweenness": 0.1099,
+  "is_bridge": false
+ },
+ {
+  "from": "p.za ovidio",
+  "to": "via mecenate via maderna",
+  "from_lat": 45.458146,
+  "from_lon": 9.240865,
+  "to_lat": 45.455646,
+  "to_lon": 9.244273,
+  "lines": [
+   "T27"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 89.7,
+  "edge_betweenness": 0.2127,
+  "is_bridge": true
+ },
+ {
+  "from": "via mecenate via maderna",
+  "to": "via mecenate via zante",
+  "from_lat": 45.455646,
+  "from_lon": 9.244273,
+  "to_lat": 45.454198,
+  "to_lon": 9.246253,
+  "lines": [
+   "T27"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 47.3,
+  "edge_betweenness": 0.1867,
+  "is_bridge": true
+ },
+ {
+  "from": "via mecenate via fantoli",
+  "to": "via mecenate via zante",
+  "from_lat": 45.451088,
+  "from_lon": 9.250476,
+  "to_lat": 45.454198,
+  "to_lon": 9.246253,
+  "lines": [
+   "T27"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 110.0,
+  "edge_betweenness": 0.1605,
+  "is_bridge": true
+ },
+ {
+  "from": "via mecenate via fantoli",
+  "to": "via mecenate via quintiliano",
+  "from_lat": 45.451088,
+  "from_lon": 9.250476,
+  "to_lat": 45.44935,
+  "to_lon": 9.252842,
+  "lines": [
+   "T27"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 53.0,
+  "edge_betweenness": 0.1341,
+  "is_bridge": true
+ },
+ {
+  "from": "v.le ungheria via mecenate",
+  "to": "via mecenate via quintiliano",
+  "from_lat": 45.446818,
+  "from_lon": 9.254698,
+  "to_lat": 45.44935,
+  "to_lon": 9.252842,
+  "lines": [
+   "T27"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 77.0,
+  "edge_betweenness": 0.1076,
+  "is_bridge": true
+ },
+ {
+  "from": "v.le ungheria l.go gonzaga ice hockey arena",
+  "to": "v.le ungheria via mecenate",
+  "from_lat": 45.446071,
+  "from_lon": 9.250716,
+  "to_lat": 45.446818,
+  "to_lon": 9.254698,
+  "lines": [
+   "T27"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 77.3,
+  "edge_betweenness": 0.081,
+  "is_bridge": true
+ },
+ {
+  "from": "v.le ungheria",
+  "to": "v.le ungheria l.go gonzaga ice hockey arena",
+  "from_lat": 45.445815,
+  "from_lon": 9.245317,
+  "to_lat": 45.446071,
+  "to_lon": 9.250716,
+  "lines": [
+   "T27"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 88.0,
+  "edge_betweenness": 0.0271,
+  "is_bridge": false
+ },
+ {
+  "from": "v.le ungheria",
+  "to": "v.le ungheria, 20",
+  "from_lat": 45.445815,
+  "from_lon": 9.245317,
+  "to_lat": 45.445808,
+  "to_lon": 9.246283,
+  "lines": [
+   "T27"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 30.0,
+  "edge_betweenness": 0.0001,
+  "is_bridge": false
+ },
+ {
+  "from": "v.le ungheria l.go gonzaga ice hockey arena",
+  "to": "v.le ungheria, 20",
+  "from_lat": 45.446071,
+  "from_lon": 9.250716,
+  "to_lat": 45.445808,
+  "to_lon": 9.246283,
+  "lines": [
+   "T27"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 99.5,
+  "edge_betweenness": 0.0271,
+  "is_bridge": false
+ },
+ {
+  "from": "cinisello (primo maggio)",
+  "to": "monte ortigara (cinisello b.)",
+  "from_lat": 45.559903,
+  "from_lon": 9.211074,
+  "to_lat": 45.559814,
+  "to_lon": 9.21339,
+  "lines": [
+   "T31"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 98.3,
+  "edge_betweenness": 0.0272,
+  "is_bridge": true
+ },
+ {
+  "from": "monte ortigara (cinisello b.)",
+  "to": "villa ghirlanda (cinisello b.)",
+  "from_lat": 45.559814,
+  "from_lon": 9.21339,
+  "to_lat": 45.557912,
+  "to_lon": 9.214617,
+  "lines": [
+   "T31"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 72.5,
+  "edge_betweenness": 0.0541,
+  "is_bridge": true
+ },
+ {
+  "from": "gramsci (cinisello b.)",
+  "to": "villa ghirlanda (cinisello b.)",
+  "from_lat": 45.555639,
+  "from_lon": 9.215507,
+  "to_lat": 45.557912,
+  "to_lon": 9.214617,
+  "lines": [
+   "T31"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 82.0,
+  "edge_betweenness": 0.081,
+  "is_bridge": true
+ },
+ {
+  "from": "gramsci (cinisello b.)",
+  "to": "liberta' (cinisello b.)",
+  "from_lat": 45.555639,
+  "from_lon": 9.215507,
+  "to_lat": 45.553273,
+  "to_lon": 9.21664,
+  "lines": [
+   "T31"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 86.3,
+  "edge_betweenness": 0.1076,
+  "is_bridge": true
+ },
+ {
+  "from": "gorky monfalcone (cinisello b.)",
+  "to": "liberta' (cinisello b.)",
+  "from_lat": 45.55107,
+  "from_lon": 9.217592,
+  "to_lat": 45.553273,
+  "to_lon": 9.21664,
+  "lines": [
+   "T31"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 80.8,
+  "edge_betweenness": 0.1341,
+  "is_bridge": true
+ },
+ {
+  "from": "gorky monfalcone (cinisello b.)",
+  "to": "parco nord (osp.bassini)(cinisello b.)",
+  "from_lat": 45.55107,
+  "from_lon": 9.217592,
+  "to_lat": 45.545637,
+  "to_lon": 9.218007,
+  "lines": [
+   "T31"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 190.0,
+  "edge_betweenness": 0.1605,
+  "is_bridge": true
+ },
+ {
+  "from": "parco nord (ist. tecnico)(cinisello b.)",
+  "to": "parco nord (osp.bassini)(cinisello b.)",
+  "from_lat": 45.53736,
+  "from_lon": 9.217607,
+  "to_lat": 45.545637,
+  "to_lon": 9.218007,
+  "lines": [
+   "T31"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 168.0,
+  "edge_betweenness": 0.1867,
+  "is_bridge": true
+ },
+ {
+  "from": "parco nord (ist. tecnico)(cinisello b.)",
+  "to": "parco nord clerici (sesto s.g.)",
+  "from_lat": 45.53736,
+  "from_lon": 9.217607,
+  "to_lat": 45.533697,
+  "to_lon": 9.21538,
+  "lines": [
+   "T31"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 81.0,
+  "edge_betweenness": 0.2127,
+  "is_bridge": true
+ },
+ {
+  "from": "parco nord (torretta)",
+  "to": "parco nord clerici (sesto s.g.)",
+  "from_lat": 45.529804,
+  "from_lon": 9.213351,
+  "to_lat": 45.533697,
+  "to_lon": 9.21538,
+  "lines": [
+   "T31"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 85.0,
+  "edge_betweenness": 0.2385,
+  "is_bridge": true
+ },
+ {
+  "from": "bignami m5",
+  "to": "parco nord (torretta)",
+  "from_lat": 45.525694,
+  "from_lon": 9.211245,
+  "to_lat": 45.529804,
+  "to_lon": 9.213351,
+  "lines": [
+   "T31"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 86.0,
+  "edge_betweenness": 0.2642,
+  "is_bridge": true
+ },
+ {
+  "from": "rimembranze di lambrate",
+  "to": "via valvassori peroni",
+  "from_lat": 45.482685,
+  "from_lon": 9.241403,
+  "to_lat": 45.481459,
+  "to_lon": 9.236783,
+  "lines": [
+   "T33"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 120.0,
+  "edge_betweenness": 0.0272,
+  "is_bridge": true
+ },
+ {
+  "from": "via farini via ferrari",
+  "to": "via ugo bassi",
+  "from_lat": 45.48515,
+  "from_lon": 9.181852,
+  "to_lat": 45.488802,
+  "to_lon": 9.184027,
+  "lines": [
+   "T33"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 153.7,
+  "edge_betweenness": 0.1807,
+  "is_bridge": false
+ },
+ {
+  "from": "via porro lambertenghi",
+  "to": "via ugo bassi",
+  "from_lat": 45.489094,
+  "from_lon": 9.186979,
+  "to_lat": 45.488802,
+  "to_lon": 9.184027,
+  "lines": [
+   "T33"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 81.7,
+  "edge_betweenness": 0.1604,
+  "is_bridge": false
+ },
+ {
+  "from": "p.le lagosta",
+  "to": "via porro lambertenghi",
+  "from_lat": 45.489639,
+  "from_lon": 9.190827,
+  "to_lat": 45.489094,
+  "to_lon": 9.186979,
+  "lines": [
+   "T33"
+  ],
+  "n_lines": 1,
+  "travel_time_sec": 132.3,
+  "edge_betweenness": 0.1419,
+  "is_bridge": false
+ }
+]

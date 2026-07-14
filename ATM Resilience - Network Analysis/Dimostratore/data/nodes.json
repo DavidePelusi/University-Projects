@@ -1,0 +1,6221 @@
+[
+ {
+  "name": "agrippa",
+  "lat": 45.432738,
+  "lon": 9.18306,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.3045,
+  "closeness": 0.049,
+  "eigenvector": 0.0,
+  "pagerank": 0.002893,
+  "community": 0,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "arcimboldi ateneo nuovo",
+  "lat": 45.515718,
+  "lon": 9.213727,
+  "lines": [
+   "T7"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1017,
+  "closeness": 0.0397,
+  "eigenvector": 0.0,
+  "pagerank": 0.002793,
+  "community": 1,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "arco della pace",
+  "lat": 45.477047,
+  "lon": 9.170698,
+  "lines": [
+   "T1",
+   "T10"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.0386,
+  "closeness": 0.0636,
+  "eigenvector": 0.0028,
+  "pagerank": 0.002696,
+  "community": 2,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "arena",
+  "lat": 45.475372,
+  "lon": 9.18139,
+  "lines": [
+   "T2",
+   "T4",
+   "T12",
+   "T14"
+  ],
+  "n_lines": 4,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.7474,
+  "closeness": 0.0745,
+  "eigenvector": 0.1424,
+  "pagerank": 0.002313,
+  "community": 3,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "bicocca m5",
+  "lat": 45.514922,
+  "lon": 9.205121,
+  "lines": [
+   "T4",
+   "T7",
+   "T31"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.2962,
+  "closeness": 0.0448,
+  "eigenvector": 0.0,
+  "pagerank": 0.003736,
+  "community": 1,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "bignami m5",
+  "lat": 45.525694,
+  "lon": 9.211245,
+  "lines": [
+   "T4",
+   "T31"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.2004,
+  "closeness": 0.0384,
+  "eigenvector": 0.0,
+  "pagerank": 0.002948,
+  "community": 4,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "c.so colombo p.le cantore",
+  "lat": 45.454927,
+  "lon": 9.17225,
+  "lines": [
+   "T2",
+   "T3",
+   "T10"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.0443,
+  "closeness": 0.0588,
+  "eigenvector": 0.0003,
+  "pagerank": 0.002359,
+  "community": 5,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "c.so italia (missori m3)",
+  "lat": 45.460181,
+  "lon": 9.188246,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.4635,
+  "closeness": 0.075,
+  "eigenvector": 0.2076,
+  "pagerank": 0.002346,
+  "community": 0,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "c.so italia via lusardi",
+  "lat": 45.453635,
+  "lon": 9.187017,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.4436,
+  "closeness": 0.0699,
+  "eigenvector": 0.0221,
+  "pagerank": 0.002545,
+  "community": 0,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "c.so magenta via nirone",
+  "lat": 45.465808,
+  "lon": 9.178011,
+  "lines": [
+   "T16",
+   "T19"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.0,
+  "closeness": 0.0731,
+  "eigenvector": 0.2247,
+  "pagerank": 0.002146,
+  "community": 6,
+  "walkability_score": 3,
+  "is_articulation_point": false
+ },
+ {
+  "name": "c.so p.ta vigentina",
+  "lat": 45.453525,
+  "lon": 9.19621,
+  "lines": [
+   "T24"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.2845,
+  "closeness": 0.0687,
+  "eigenvector": 0.0131,
+  "pagerank": 0.002428,
+  "community": 7,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "c.so p.ta vittoria (camera del lavoro)",
+  "lat": 45.462275,
+  "lon": 9.203827,
+  "lines": [
+   "T12",
+   "T19",
+   "T27"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.136,
+  "closeness": 0.0653,
+  "eigenvector": 0.0126,
+  "pagerank": 0.002473,
+  "community": 7,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "c.so s. gottardo via lagrange",
+  "lat": 45.448665,
+  "lon": 9.179724,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.2063,
+  "closeness": 0.061,
+  "eigenvector": 0.0004,
+  "pagerank": 0.002663,
+  "community": 0,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "c.so sempione via arona",
+  "lat": 45.483981,
+  "lon": 9.161062,
+  "lines": [
+   "T1",
+   "T19"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.2019,
+  "closeness": 0.0604,
+  "eigenvector": 0.0002,
+  "pagerank": 0.002566,
+  "community": 8,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "c.so sempione via canova",
+  "lat": 45.478341,
+  "lon": 9.168496,
+  "lines": [
+   "T1",
+   "T10"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.034,
+  "closeness": 0.0625,
+  "eigenvector": 0.0009,
+  "pagerank": 0.002727,
+  "community": 2,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "c.so sempione via e. filiberto",
+  "lat": 45.48569,
+  "lon": 9.158814,
+  "lines": [
+   "T1",
+   "T19"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.1933,
+  "closeness": 0.0589,
+  "eigenvector": 0.0001,
+  "pagerank": 0.002551,
+  "community": 8,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "c.so sempione via procaccini",
+  "lat": 45.480211,
+  "lon": 9.166055,
+  "lines": [
+   "T1",
+   "T10"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.0813,
+  "closeness": 0.0622,
+  "eigenvector": 0.0005,
+  "pagerank": 0.003724,
+  "community": 2,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "c.so sempione via villasanta",
+  "lat": 45.479197,
+  "lon": 9.167359,
+  "lines": [
+   "T1",
+   "T10"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.0322,
+  "closeness": 0.0623,
+  "eigenvector": 0.0004,
+  "pagerank": 0.002663,
+  "community": 2,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "c.so vercelli l.go settimio severo",
+  "lat": 45.466377,
+  "lon": 9.16261,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.2389,
+  "closeness": 0.0661,
+  "eigenvector": 0.0141,
+  "pagerank": 0.002633,
+  "community": 9,
+  "walkability_score": 2,
+  "is_articulation_point": true
+ },
+ {
+  "name": "c.so vercelli via cherubini",
+  "lat": 45.466717,
+  "lon": 9.158086,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.2197,
+  "closeness": 0.0623,
+  "eigenvector": 0.0045,
+  "pagerank": 0.002792,
+  "community": 9,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "ca' granda m5",
+  "lat": 45.506766,
+  "lon": 9.20051,
+  "lines": [
+   "T4",
+   "T5",
+   "T7",
+   "T31"
+  ],
+  "n_lines": 4,
+  "is_interchange": true,
+  "degree": 4,
+  "betweenness": 0.5417,
+  "closeness": 0.0507,
+  "eigenvector": 0.0,
+  "pagerank": 0.004795,
+  "community": 10,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "cadorna m1 m2",
+  "lat": 45.468031,
+  "lon": 9.175954,
+  "lines": [
+   "T1",
+   "T2"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.0228,
+  "closeness": 0.0694,
+  "eigenvector": 0.0994,
+  "pagerank": 0.002316,
+  "community": 6,
+  "walkability_score": 4,
+  "is_articulation_point": false
+ },
+ {
+  "name": "caiazzo m2",
+  "lat": 45.485154,
+  "lon": 9.209463,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1017,
+  "closeness": 0.0556,
+  "eigenvector": 0.0,
+  "pagerank": 0.00287,
+  "community": 11,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "cairoli m1",
+  "lat": 45.46816,
+  "lon": 9.181931,
+  "lines": [
+   "T1",
+   "T2",
+   "T4"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 4,
+  "betweenness": 0.0563,
+  "closeness": 0.0747,
+  "eigenvector": 0.446,
+  "pagerank": 0.004054,
+  "community": 6,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "castelbarco",
+  "lat": 45.44876,
+  "lon": 9.18562,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.4076,
+  "closeness": 0.0649,
+  "eigenvector": 0.0029,
+  "pagerank": 0.002664,
+  "community": 0,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "cenisio m5",
+  "lat": 45.487403,
+  "lon": 9.173055,
+  "lines": [
+   "T12",
+   "T14"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.5382,
+  "closeness": 0.0678,
+  "eigenvector": 0.0048,
+  "pagerank": 0.002435,
+  "community": 8,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "certosa",
+  "lat": 45.507971,
+  "lon": 9.137092,
+  "lines": [
+   "T1",
+   "T12"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 4,
+  "betweenness": 0.1017,
+  "closeness": 0.0417,
+  "eigenvector": 0.0,
+  "pagerank": 0.004579,
+  "community": 12,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "certosa fs",
+  "lat": 45.506975,
+  "lon": 9.136059,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0,
+  "closeness": 0.0417,
+  "eigenvector": 0.0,
+  "pagerank": 0.002429,
+  "community": 12,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "cinisello (primo maggio)",
+  "lat": 45.559903,
+  "lon": 9.211074,
+  "lines": [
+   "T31"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 1,
+  "betweenness": 0.0,
+  "closeness": 0.028,
+  "eigenvector": 0.0,
+  "pagerank": 0.001923,
+  "community": 4,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "conciliazione m1",
+  "lat": 45.467872,
+  "lon": 9.165292,
+  "lines": [
+   "T2",
+   "T10"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.2166,
+  "closeness": 0.0673,
+  "eigenvector": 0.0165,
+  "pagerank": 0.002499,
+  "community": 9,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "coni zugna m4",
+  "lat": 45.459613,
+  "lon": 9.165509,
+  "lines": [
+   "T2",
+   "T10"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.3879,
+  "closeness": 0.0635,
+  "eigenvector": 0.0015,
+  "pagerank": 0.00253,
+  "community": 9,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "cordusio m1",
+  "lat": 45.46567,
+  "lon": 9.186818,
+  "lines": [
+   "T1",
+   "T12",
+   "T16",
+   "T19"
+  ],
+  "n_lines": 4,
+  "is_interchange": true,
+  "degree": 6,
+  "betweenness": 1.0,
+  "closeness": 0.0802,
+  "eigenvector": 1.0,
+  "pagerank": 0.005461,
+  "community": 6,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "crocetta m3",
+  "lat": 45.456171,
+  "lon": 9.196096,
+  "lines": [
+   "T16",
+   "T24"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.4247,
+  "closeness": 0.0711,
+  "eigenvector": 0.0394,
+  "pagerank": 0.003388,
+  "community": 7,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "de angeli m1",
+  "lat": 45.46711,
+  "lon": 9.149725,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1809,
+  "closeness": 0.0558,
+  "eigenvector": 0.0005,
+  "pagerank": 0.002926,
+  "community": 9,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "domodossola fn m5",
+  "lat": 45.482132,
+  "lon": 9.163516,
+  "lines": [
+   "T1",
+   "T19"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.247,
+  "closeness": 0.0633,
+  "eigenvector": 0.0007,
+  "pagerank": 0.003646,
+  "community": 2,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "duomo m1 m3",
+  "lat": 45.462969,
+  "lon": 9.188402,
+  "lines": [
+   "T12",
+   "T15",
+   "T16",
+   "T19"
+  ],
+  "n_lines": 4,
+  "is_interchange": true,
+  "degree": 4,
+  "betweenness": 0.928,
+  "closeness": 0.0783,
+  "eigenvector": 0.6476,
+  "pagerank": 0.003869,
+  "community": 6,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "foro buonaparte via ricasoli",
+  "lat": 45.467634,
+  "lon": 9.179824,
+  "lines": [
+   "T1",
+   "T2"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.0282,
+  "closeness": 0.0715,
+  "eigenvector": 0.1585,
+  "pagerank": 0.002295,
+  "community": 6,
+  "walkability_score": 4,
+  "is_articulation_point": false
+ },
+ {
+  "name": "g. da cermenate",
+  "lat": 45.437727,
+  "lon": 9.183452,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.3389,
+  "closeness": 0.0534,
+  "eigenvector": 0.0,
+  "pagerank": 0.002934,
+  "community": 0,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "giambologna",
+  "lat": 45.445679,
+  "lon": 9.184663,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.3904,
+  "closeness": 0.0616,
+  "eigenvector": 0.0009,
+  "pagerank": 0.002807,
+  "community": 0,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "gorky monfalcone (cinisello b.)",
+  "lat": 45.55107,
+  "lon": 9.217592,
+  "lines": [
+   "T31"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1017,
+  "closeness": 0.0325,
+  "eigenvector": 0.0,
+  "pagerank": 0.003037,
+  "community": 4,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "gramsci (cinisello b.)",
+  "lat": 45.555639,
+  "lon": 9.215507,
+  "lines": [
+   "T31"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0614,
+  "closeness": 0.0305,
+  "eigenvector": 0.0,
+  "pagerank": 0.00314,
+  "community": 4,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "gratosoglio",
+  "lat": 45.403685,
+  "lon": 9.173936,
+  "lines": [
+   "T3",
+   "T15"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.0999,
+  "closeness": 0.0346,
+  "eigenvector": 0.0,
+  "pagerank": 0.003371,
+  "community": 13,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "greco rovereto",
+  "lat": 45.494999,
+  "lon": 9.216242,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 1,
+  "betweenness": 0.0,
+  "closeness": 0.0436,
+  "eigenvector": 0.0,
+  "pagerank": 0.001914,
+  "community": 11,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "istria m5",
+  "lat": 45.50185,
+  "lon": 9.198388,
+  "lines": [
+   "T5",
+   "T7",
+   "T31"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.1604,
+  "closeness": 0.0532,
+  "eigenvector": 0.0,
+  "pagerank": 0.002707,
+  "community": 10,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "l.go augusto",
+  "lat": 45.462537,
+  "lon": 9.197855,
+  "lines": [
+   "T12",
+   "T19",
+   "T27"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.1514,
+  "closeness": 0.0685,
+  "eigenvector": 0.1153,
+  "pagerank": 0.003217,
+  "community": 7,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "l.go boccioni",
+  "lat": 45.51157,
+  "lon": 9.128272,
+  "lines": [
+   "T1",
+   "T12"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.0411,
+  "closeness": 0.0386,
+  "eigenvector": 0.0,
+  "pagerank": 0.002851,
+  "community": 12,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "l.go d'ancona",
+  "lat": 45.465891,
+  "lon": 9.17486,
+  "lines": [
+   "T16",
+   "T19"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 5,
+  "betweenness": 0.517,
+  "closeness": 0.0748,
+  "eigenvector": 0.3232,
+  "pagerank": 0.005007,
+  "community": 6,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "l.go gelsomini l.go giambellino",
+  "lat": 45.447611,
+  "lon": 9.139101,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 3,
+  "betweenness": 0.1017,
+  "closeness": 0.0424,
+  "eigenvector": 0.0,
+  "pagerank": 0.003825,
+  "community": 14,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "l.go mahler",
+  "lat": 45.446109,
+  "lon": 9.179443,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1891,
+  "closeness": 0.0581,
+  "eigenvector": 0.0001,
+  "pagerank": 0.002804,
+  "community": 0,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "l.go mattei",
+  "lat": 45.514047,
+  "lon": 9.221084,
+  "lines": [
+   "T7"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0816,
+  "closeness": 0.0382,
+  "eigenvector": 0.0,
+  "pagerank": 0.002808,
+  "community": 1,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "l.go quinto alpini",
+  "lat": 45.472094,
+  "lon": 9.167706,
+  "lines": [
+   "T1",
+   "T2",
+   "T10",
+   "T19"
+  ],
+  "n_lines": 4,
+  "is_interchange": true,
+  "degree": 4,
+  "betweenness": 0.3198,
+  "closeness": 0.0678,
+  "eigenvector": 0.027,
+  "pagerank": 0.004541,
+  "community": 2,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "lanza m2",
+  "lat": 45.471998,
+  "lon": 9.182049,
+  "lines": [
+   "T2",
+   "T4",
+   "T12",
+   "T14"
+  ],
+  "n_lines": 4,
+  "is_interchange": true,
+  "degree": 4,
+  "betweenness": 0.7673,
+  "closeness": 0.0763,
+  "eigenvector": 0.4422,
+  "pagerank": 0.00406,
+  "community": 6,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "liberta' (cinisello b.)",
+  "lat": 45.553273,
+  "lon": 9.21664,
+  "lines": [
+   "T31"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0816,
+  "closeness": 0.0315,
+  "eigenvector": 0.0,
+  "pagerank": 0.003074,
+  "community": 4,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "lorenteggio",
+  "lat": 45.441747,
+  "lon": 9.116992,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 1,
+  "betweenness": 0.0,
+  "closeness": 0.0351,
+  "eigenvector": 0.0,
+  "pagerank": 0.001897,
+  "community": 14,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "maciachini m3",
+  "lat": 45.497516,
+  "lon": 9.185687,
+  "lines": [
+   "T2",
+   "T4"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.4851,
+  "closeness": 0.0584,
+  "eigenvector": 0.0001,
+  "pagerank": 0.002831,
+  "community": 10,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "marche m5",
+  "lat": 45.49592,
+  "lon": 9.195016,
+  "lines": [
+   "T5",
+   "T7",
+   "T31"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.2171,
+  "closeness": 0.058,
+  "eigenvector": 0.0,
+  "pagerank": 0.003864,
+  "community": 3,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "medeghino",
+  "lat": 45.431424,
+  "lon": 9.180495,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.2903,
+  "closeness": 0.0474,
+  "eigenvector": 0.0,
+  "pagerank": 0.002825,
+  "community": 0,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "missori m3",
+  "lat": 45.460757,
+  "lon": 9.190403,
+  "lines": [
+   "T12",
+   "T16",
+   "T19",
+   "T24"
+  ],
+  "n_lines": 4,
+  "is_interchange": true,
+  "degree": 4,
+  "betweenness": 0.4816,
+  "closeness": 0.0752,
+  "eigenvector": 0.3233,
+  "pagerank": 0.003972,
+  "community": 7,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "monte ortigara (cinisello b.)",
+  "lat": 45.559814,
+  "lon": 9.21339,
+  "lines": [
+   "T31"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0206,
+  "closeness": 0.0288,
+  "eigenvector": 0.0,
+  "pagerank": 0.003468,
+  "community": 4,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "montenapoleone m3",
+  "lat": 45.470237,
+  "lon": 9.1929,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 3,
+  "betweenness": 0.3328,
+  "closeness": 0.0733,
+  "eigenvector": 0.1827,
+  "pagerank": 0.003242,
+  "community": 11,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "monumentale m5",
+  "lat": 45.484586,
+  "lon": 9.180423,
+  "lines": [
+   "T10"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1835,
+  "closeness": 0.0702,
+  "eigenvector": 0.0068,
+  "pagerank": 0.002272,
+  "community": 3,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "niguarda (ospedale)",
+  "lat": 45.508583,
+  "lon": 9.189416,
+  "lines": [
+   "T4",
+   "T5"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.4462,
+  "closeness": 0.0521,
+  "eigenvector": 0.0,
+  "pagerank": 0.003741,
+  "community": 10,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "nizza",
+  "lat": 45.503033,
+  "lon": 9.188963,
+  "lines": [
+   "T4"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.4556,
+  "closeness": 0.0539,
+  "eigenvector": 0.0,
+  "pagerank": 0.002699,
+  "community": 10,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "ortica",
+  "lat": 45.471408,
+  "lon": 9.237825,
+  "lines": [
+   "T5"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 1,
+  "betweenness": 0.0,
+  "closeness": 0.0412,
+  "eigenvector": 0.0,
+  "pagerank": 0.001916,
+  "community": 15,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "p.le accursio",
+  "lat": 45.492826,
+  "lon": 9.145373,
+  "lines": [
+   "T1",
+   "T14"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.1613,
+  "closeness": 0.0515,
+  "eigenvector": 0.0,
+  "pagerank": 0.003562,
+  "community": 16,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "p.le aquileia",
+  "lat": 45.461055,
+  "lon": 9.163318,
+  "lines": [
+   "T2",
+   "T10"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.3973,
+  "closeness": 0.0655,
+  "eigenvector": 0.0045,
+  "pagerank": 0.00261,
+  "community": 9,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "p.le baiamonti",
+  "lat": 45.483107,
+  "lon": 9.181527,
+  "lines": [
+   "T2",
+   "T4",
+   "T12",
+   "T14"
+  ],
+  "n_lines": 4,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.619,
+  "closeness": 0.0725,
+  "eigenvector": 0.0133,
+  "pagerank": 0.003196,
+  "community": 3,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "p.le baracca",
+  "lat": 45.466356,
+  "lon": 9.164838,
+  "lines": [
+   "T2",
+   "T10",
+   "T16"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 4,
+  "betweenness": 0.6411,
+  "closeness": 0.0704,
+  "eigenvector": 0.044,
+  "pagerank": 0.004692,
+  "community": 9,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "p.le brescia (osp. san luca)",
+  "lat": 45.470041,
+  "lon": 9.145883,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1416,
+  "closeness": 0.0504,
+  "eigenvector": 0.0,
+  "pagerank": 0.002956,
+  "community": 9,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "p.le cacciatori delle alpi",
+  "lat": 45.50436,
+  "lon": 9.136925,
+  "lines": [
+   "T19"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 1,
+  "betweenness": 0.0,
+  "closeness": 0.0417,
+  "eigenvector": 0.0,
+  "pagerank": 0.001456,
+  "community": 12,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "p.le cantore",
+  "lat": 45.45531,
+  "lon": 9.17208,
+  "lines": [
+   "T2",
+   "T3",
+   "T9",
+   "T10"
+  ],
+  "n_lines": 4,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.3027,
+  "closeness": 0.0613,
+  "eigenvector": 0.0005,
+  "pagerank": 0.003327,
+  "community": 5,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "p.le cim.monumentale via bramante",
+  "lat": 45.484317,
+  "lon": 9.178039,
+  "lines": [
+   "T10",
+   "T12",
+   "T14"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 5,
+  "betweenness": 0.6701,
+  "closeness": 0.0715,
+  "eigenvector": 0.0151,
+  "pagerank": 0.005326,
+  "community": 3,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "p.le cimitero maggiore",
+  "lat": 45.502928,
+  "lon": 9.121393,
+  "lines": [
+   "T14"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0,
+  "closeness": 0.0381,
+  "eigenvector": 0.0,
+  "pagerank": 0.002722,
+  "community": 16,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "p.le cuoco",
+  "lat": 45.451209,
+  "lon": 9.224645,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0614,
+  "closeness": 0.046,
+  "eigenvector": 0.0,
+  "pagerank": 0.002785,
+  "community": 17,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "p.le lagosta",
+  "lat": 45.489639,
+  "lon": 9.190827,
+  "lines": [
+   "T7",
+   "T31",
+   "T33"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.0908,
+  "closeness": 0.0615,
+  "eigenvector": 0.0003,
+  "pagerank": 0.002737,
+  "community": 3,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "p.le negrelli",
+  "lat": 45.444221,
+  "lon": 9.139287,
+  "lines": [
+   "T2"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 1,
+  "betweenness": 0.0,
+  "closeness": 0.0399,
+  "eigenvector": 0.0,
+  "pagerank": 0.001893,
+  "community": 5,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "p.le principessa clotilde (osp. fatebenefratelli)",
+  "lat": 45.48035,
+  "lon": 9.192565,
+  "lines": [
+   "T10",
+   "T33"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.2934,
+  "closeness": 0.0699,
+  "eigenvector": 0.0017,
+  "pagerank": 0.002352,
+  "community": 3,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "p.le santorre di santarosa",
+  "lat": 45.500305,
+  "lon": 9.140117,
+  "lines": [
+   "T1",
+   "T12",
+   "T19"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.1987,
+  "closeness": 0.0453,
+  "eigenvector": 0.0,
+  "pagerank": 0.003692,
+  "community": 12,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "p.ta genova m2",
+  "lat": 45.452415,
+  "lon": 9.169855,
+  "lines": [
+   "T2",
+   "T3",
+   "T9",
+   "T10"
+  ],
+  "n_lines": 4,
+  "is_interchange": true,
+  "degree": 4,
+  "betweenness": 0.189,
+  "closeness": 0.058,
+  "eigenvector": 0.0003,
+  "pagerank": 0.004418,
+  "community": 5,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "p.ta lodovica",
+  "lat": 45.451591,
+  "lon": 9.187489,
+  "lines": [
+   "T9",
+   "T15"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 4,
+  "betweenness": 0.7468,
+  "closeness": 0.0686,
+  "eigenvector": 0.0091,
+  "pagerank": 0.004809,
+  "community": 0,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "p.ta romana m3",
+  "lat": 45.451684,
+  "lon": 9.202599,
+  "lines": [
+   "T9"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1413,
+  "closeness": 0.0625,
+  "eigenvector": 0.0017,
+  "pagerank": 0.002608,
+  "community": 7,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "p.ta venezia m1",
+  "lat": 45.474445,
+  "lon": 9.205625,
+  "lines": [
+   "T9"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.3139,
+  "closeness": 0.0681,
+  "eigenvector": 0.0013,
+  "pagerank": 0.002476,
+  "community": 11,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "p.ta venezia v.le tunisia",
+  "lat": 45.476473,
+  "lon": 9.20739,
+  "lines": [
+   "T5",
+   "T33"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.1567,
+  "closeness": 0.064,
+  "eigenvector": 0.0004,
+  "pagerank": 0.002573,
+  "community": 11,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "p.za 5 giornate",
+  "lat": 45.461786,
+  "lon": 9.207715,
+  "lines": [
+   "T9",
+   "T12",
+   "T19",
+   "T27"
+  ],
+  "n_lines": 4,
+  "is_interchange": true,
+  "degree": 4,
+  "betweenness": 0.5868,
+  "closeness": 0.0659,
+  "eigenvector": 0.0063,
+  "pagerank": 0.0047,
+  "community": 7,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "p.za abbiategrasso m2",
+  "lat": 45.429426,
+  "lon": 9.177601,
+  "lines": [
+   "T3",
+   "T15"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.3753,
+  "closeness": 0.0463,
+  "eigenvector": 0.0,
+  "pagerank": 0.004045,
+  "community": 0,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "p.za adelaide di savoia",
+  "lat": 45.473032,
+  "lon": 9.215314,
+  "lines": [
+   "T5",
+   "T19",
+   "T33"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.34,
+  "closeness": 0.0606,
+  "eigenvector": 0.0001,
+  "pagerank": 0.003732,
+  "community": 11,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "p.za ascoli",
+  "lat": 45.473027,
+  "lon": 9.218065,
+  "lines": [
+   "T5",
+   "T19",
+   "T33"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.3185,
+  "closeness": 0.0575,
+  "eigenvector": 0.0,
+  "pagerank": 0.003863,
+  "community": 15,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "p.za aspari",
+  "lat": 45.471681,
+  "lon": 9.221845,
+  "lines": [
+   "T5"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1217,
+  "closeness": 0.0545,
+  "eigenvector": 0.0,
+  "pagerank": 0.002778,
+  "community": 15,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "p.za axum (stadio meazza)",
+  "lat": 45.476168,
+  "lon": 9.124527,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0,
+  "closeness": 0.0389,
+  "eigenvector": 0.0,
+  "pagerank": 0.002732,
+  "community": 9,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "p.za caneva",
+  "lat": 45.487711,
+  "lon": 9.161307,
+  "lines": [
+   "T14"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.3882,
+  "closeness": 0.0608,
+  "eigenvector": 0.0002,
+  "pagerank": 0.002519,
+  "community": 8,
+  "walkability_score": 2,
+  "is_articulation_point": false
+ },
+ {
+  "name": "p.za carbonari",
+  "lat": 45.494815,
+  "lon": 9.197476,
+  "lines": [
+   "T5"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1648,
+  "closeness": 0.0565,
+  "eigenvector": 0.0,
+  "pagerank": 0.002634,
+  "community": 3,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "p.za carlo erba",
+  "lat": 45.475311,
+  "lon": 9.221646,
+  "lines": [
+   "T19",
+   "T33"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.1613,
+  "closeness": 0.0545,
+  "eigenvector": 0.0,
+  "pagerank": 0.002767,
+  "community": 15,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "p.za castelli",
+  "lat": 45.498978,
+  "lon": 9.150042,
+  "lines": [
+   "T12",
+   "T19"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.047,
+  "closeness": 0.0478,
+  "eigenvector": 0.0,
+  "pagerank": 0.002836,
+  "community": 12,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "p.za castello (cairoli m1)",
+  "lat": 45.469372,
+  "lon": 9.181749,
+  "lines": [
+   "T4"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0033,
+  "closeness": 0.0709,
+  "eigenvector": 0.1815,
+  "pagerank": 0.002281,
+  "community": 6,
+  "walkability_score": 2,
+  "is_articulation_point": false
+ },
+ {
+  "name": "p.za cavour",
+  "lat": 45.472627,
+  "lon": 9.195106,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 3,
+  "betweenness": 0.3233,
+  "closeness": 0.072,
+  "eigenvector": 0.0835,
+  "pagerank": 0.003354,
+  "community": 11,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "p.za cincinnato",
+  "lat": 45.479902,
+  "lon": 9.20393,
+  "lines": [
+   "T1",
+   "T5"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.2195,
+  "closeness": 0.0649,
+  "eigenvector": 0.0004,
+  "pagerank": 0.002515,
+  "community": 11,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "p.za del rosario",
+  "lat": 45.455207,
+  "lon": 9.162554,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.2389,
+  "closeness": 0.0558,
+  "eigenvector": 0.0001,
+  "pagerank": 0.002753,
+  "community": 14,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "p.za diocleziano",
+  "lat": 45.488035,
+  "lon": 9.165525,
+  "lines": [
+   "T12",
+   "T14"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.5242,
+  "closeness": 0.0624,
+  "eigenvector": 0.0006,
+  "pagerank": 0.003738,
+  "community": 8,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "p.za emilia",
+  "lat": 45.462162,
+  "lon": 9.218543,
+  "lines": [
+   "T12",
+   "T27"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.3146,
+  "closeness": 0.056,
+  "eigenvector": 0.0002,
+  "pagerank": 0.002701,
+  "community": 7,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "p.za esquilino",
+  "lat": 45.476092,
+  "lon": 9.132414,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0614,
+  "closeness": 0.0422,
+  "eigenvector": 0.0,
+  "pagerank": 0.002795,
+  "community": 9,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "p.za ferravilla",
+  "lat": 45.47094,
+  "lon": 9.224281,
+  "lines": [
+   "T5"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1017,
+  "closeness": 0.0517,
+  "eigenvector": 0.0,
+  "pagerank": 0.002905,
+  "community": 15,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "p.za firenze",
+  "lat": 45.487858,
+  "lon": 9.156195,
+  "lines": [
+   "T1",
+   "T14",
+   "T19"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 4,
+  "betweenness": 0.5591,
+  "closeness": 0.0595,
+  "eigenvector": 0.0001,
+  "pagerank": 0.004757,
+  "community": 8,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "p.za fontana",
+  "lat": 45.463327,
+  "lon": 9.194029,
+  "lines": [
+   "T24",
+   "T27"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.0802,
+  "closeness": 0.0714,
+  "eigenvector": 0.1797,
+  "pagerank": 0.003076,
+  "community": 7,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "p.za gramsci",
+  "lat": 45.482031,
+  "lon": 9.168023,
+  "lines": [
+   "T10"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.075,
+  "closeness": 0.0632,
+  "eigenvector": 0.0006,
+  "pagerank": 0.002611,
+  "community": 2,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "p.za grandi",
+  "lat": 45.462166,
+  "lon": 9.221065,
+  "lines": [
+   "T12",
+   "T27"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.2959,
+  "closeness": 0.0533,
+  "eigenvector": 0.0001,
+  "pagerank": 0.002599,
+  "community": 7,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "p.za lega lombarda",
+  "lat": 45.478722,
+  "lon": 9.180744,
+  "lines": [
+   "T2",
+   "T4",
+   "T12",
+   "T14"
+  ],
+  "n_lines": 4,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.7438,
+  "closeness": 0.0735,
+  "eigenvector": 0.0478,
+  "pagerank": 0.002356,
+  "community": 3,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "p.za leonardo da vinci (politecnico)",
+  "lat": 45.479342,
+  "lon": 9.226743,
+  "lines": [
+   "T19",
+   "T33"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.1017,
+  "closeness": 0.0471,
+  "eigenvector": 0.0,
+  "pagerank": 0.003004,
+  "community": 15,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "p.za m.te falterona",
+  "lat": 45.473674,
+  "lon": 9.141084,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1017,
+  "closeness": 0.0459,
+  "eigenvector": 0.0,
+  "pagerank": 0.002927,
+  "community": 9,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "p.za morbegno",
+  "lat": 45.493367,
+  "lon": 9.216122,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0206,
+  "closeness": 0.0456,
+  "eigenvector": 0.0,
+  "pagerank": 0.003447,
+  "community": 11,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "p.za napoli",
+  "lat": 45.45216,
+  "lon": 9.153159,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.2004,
+  "closeness": 0.0506,
+  "eigenvector": 0.0,
+  "pagerank": 0.002849,
+  "community": 14,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "p.za otto novembre",
+  "lat": 45.474632,
+  "lon": 9.211402,
+  "lines": [
+   "T5",
+   "T33"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.1441,
+  "closeness": 0.0619,
+  "eigenvector": 0.0002,
+  "pagerank": 0.0026,
+  "community": 11,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "p.za ovidio",
+  "lat": 45.458146,
+  "lon": 9.240865,
+  "lines": [
+   "T12",
+   "T27"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.1613,
+  "closeness": 0.0427,
+  "eigenvector": 0.0,
+  "pagerank": 0.002792,
+  "community": 18,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "p.za piemonte",
+  "lat": 45.467066,
+  "lon": 9.153567,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.2004,
+  "closeness": 0.0589,
+  "eigenvector": 0.0014,
+  "pagerank": 0.002879,
+  "community": 9,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "p.za prealpi",
+  "lat": 45.494585,
+  "lon": 9.153461,
+  "lines": [
+   "T19"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0246,
+  "closeness": 0.0511,
+  "eigenvector": 0.0,
+  "pagerank": 0.002723,
+  "community": 8,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "p.za s. gioachimo",
+  "lat": 45.480823,
+  "lon": 9.197296,
+  "lines": [
+   "T9",
+   "T10"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.1725,
+  "closeness": 0.0683,
+  "eigenvector": 0.0016,
+  "pagerank": 0.00324,
+  "community": 3,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "p.za s.maria del suffragio",
+  "lat": 45.46219,
+  "lon": 9.211042,
+  "lines": [
+   "T12",
+   "T27"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.3517,
+  "closeness": 0.0623,
+  "eigenvector": 0.002,
+  "pagerank": 0.002596,
+  "community": 7,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "p.za salgari",
+  "lat": 45.45048,
+  "lon": 9.219959,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0816,
+  "closeness": 0.0482,
+  "eigenvector": 0.0,
+  "pagerank": 0.002862,
+  "community": 17,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "p.za sei febbraio",
+  "lat": 45.477721,
+  "lon": 9.160596,
+  "lines": [
+   "T19"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 3,
+  "betweenness": 0.2309,
+  "closeness": 0.0647,
+  "eigenvector": 0.0048,
+  "pagerank": 0.003497,
+  "community": 2,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "p.za ventiquattro maggio",
+  "lat": 45.451873,
+  "lon": 9.180139,
+  "lines": [
+   "T3",
+   "T9",
+   "T10"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.4346,
+  "closeness": 0.0643,
+  "eigenvector": 0.0011,
+  "pagerank": 0.003608,
+  "community": 0,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "p.za virgilio",
+  "lat": 45.468473,
+  "lon": 9.172465,
+  "lines": [
+   "T1",
+   "T2",
+   "T19"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 4,
+  "betweenness": 0.1382,
+  "closeness": 0.0723,
+  "eigenvector": 0.1834,
+  "pagerank": 0.004196,
+  "community": 6,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "palazzo di giustizia",
+  "lat": 45.462301,
+  "lon": 9.200777,
+  "lines": [
+   "T12",
+   "T19",
+   "T27"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.1414,
+  "closeness": 0.0664,
+  "eigenvector": 0.0372,
+  "pagerank": 0.002412,
+  "community": 7,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "parco nord (ist. tecnico)(cinisello b.)",
+  "lat": 45.53736,
+  "lon": 9.217607,
+  "lines": [
+   "T31"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1416,
+  "closeness": 0.0346,
+  "eigenvector": 0.0,
+  "pagerank": 0.003,
+  "community": 4,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "parco nord (osp.bassini)(cinisello b.)",
+  "lat": 45.545637,
+  "lon": 9.218007,
+  "lines": [
+   "T31"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1217,
+  "closeness": 0.0335,
+  "eigenvector": 0.0,
+  "pagerank": 0.003015,
+  "community": 4,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "parco nord (torretta)",
+  "lat": 45.529804,
+  "lon": 9.213351,
+  "lines": [
+   "T31"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1809,
+  "closeness": 0.0371,
+  "eigenvector": 0.0,
+  "pagerank": 0.002971,
+  "community": 4,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "parco nord clerici (sesto s.g.)",
+  "lat": 45.533697,
+  "lon": 9.21538,
+  "lines": [
+   "T31"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1613,
+  "closeness": 0.0358,
+  "eigenvector": 0.0,
+  "pagerank": 0.002987,
+  "community": 4,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "pezzotti",
+  "lat": 45.44122,
+  "lon": 9.18318,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.3561,
+  "closeness": 0.0559,
+  "eigenvector": 0.0001,
+  "pagerank": 0.002922,
+  "community": 0,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "ponale m5",
+  "lat": 45.522033,
+  "lon": 9.209168,
+  "lines": [
+   "T4",
+   "T31"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.2197,
+  "closeness": 0.0399,
+  "eigenvector": 0.0,
+  "pagerank": 0.002908,
+  "community": 4,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "ponte guido crepax",
+  "lat": 45.448158,
+  "lon": 9.15785,
+  "lines": [
+   "T2"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 3,
+  "betweenness": 0.1017,
+  "closeness": 0.0497,
+  "eigenvector": 0.0,
+  "pagerank": 0.00371,
+  "community": 5,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "precotto (interno deposito)",
+  "lat": 45.517863,
+  "lon": 9.232902,
+  "lines": [
+   "T7"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0,
+  "closeness": 0.0343,
+  "eigenvector": 0.0,
+  "pagerank": 0.002718,
+  "community": 1,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "precotto m1",
+  "lat": 45.513608,
+  "lon": 9.224656,
+  "lines": [
+   "T7"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0614,
+  "closeness": 0.0368,
+  "eigenvector": 0.0,
+  "pagerank": 0.002756,
+  "community": 1,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "repetti m4",
+  "lat": 45.46151,
+  "lon": 9.238068,
+  "lines": [
+   "T12",
+   "T27"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.1809,
+  "closeness": 0.0445,
+  "eigenvector": 0.0,
+  "pagerank": 0.002643,
+  "community": 18,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "repubblica m3",
+  "lat": 45.478121,
+  "lon": 9.197442,
+  "lines": [
+   "T1",
+   "T9",
+   "T33"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.5955,
+  "closeness": 0.0731,
+  "eigenvector": 0.0101,
+  "pagerank": 0.003378,
+  "community": 11,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "rimembranze di lambrate",
+  "lat": 45.482685,
+  "lon": 9.241403,
+  "lines": [
+   "T33"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 1,
+  "betweenness": 0.0,
+  "closeness": 0.0397,
+  "eigenvector": 0.0,
+  "pagerank": 0.001842,
+  "community": 15,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "ripa di p.ta ticinese via d'adda",
+  "lat": 45.448671,
+  "lon": 9.160379,
+  "lines": [
+   "T2"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0,
+  "closeness": 0.0497,
+  "eigenvector": 0.0,
+  "pagerank": 0.002518,
+  "community": 5,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "ripa di p.ta ticinese via lombardini",
+  "lat": 45.449488,
+  "lon": 9.164253,
+  "lines": [
+   "T2"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 3,
+  "betweenness": 0.1416,
+  "closeness": 0.0522,
+  "eigenvector": 0.0,
+  "pagerank": 0.003593,
+  "community": 5,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "roserio (ospedale sacco)",
+  "lat": 45.517672,
+  "lon": 9.119796,
+  "lines": [
+   "T1",
+   "T12"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 1,
+  "betweenness": 0.0,
+  "closeness": 0.0358,
+  "eigenvector": 0.0,
+  "pagerank": 0.001808,
+  "community": 12,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "rozzano (via cabrini)",
+  "lat": 45.382814,
+  "lon": 9.162014,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0816,
+  "closeness": 0.0289,
+  "eigenvector": 0.0,
+  "pagerank": 0.003039,
+  "community": 13,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "rozzano (via g.rossa)",
+  "lat": 45.376938,
+  "lon": 9.150015,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 1,
+  "betweenness": 0.0,
+  "closeness": 0.0259,
+  "eigenvector": 0.0,
+  "pagerank": 0.00192,
+  "community": 13,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "s. maria delle grazie (cenacolo vinciano)",
+  "lat": 45.465737,
+  "lon": 9.169801,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.3806,
+  "closeness": 0.0716,
+  "eigenvector": 0.1067,
+  "pagerank": 0.002297,
+  "community": 9,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "s.cristoforo m4",
+  "lat": 45.444699,
+  "lon": 9.130039,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0614,
+  "closeness": 0.0392,
+  "eigenvector": 0.0,
+  "pagerank": 0.002985,
+  "community": 14,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "s.sofia m4",
+  "lat": 45.455911,
+  "lon": 9.187459,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.453,
+  "closeness": 0.0723,
+  "eigenvector": 0.0668,
+  "pagerank": 0.002528,
+  "community": 0,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "san siro ippodromo m5",
+  "lat": 45.476128,
+  "lon": 9.128411,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 3,
+  "betweenness": 0.0411,
+  "closeness": 0.0405,
+  "eigenvector": 0.0,
+  "pagerank": 0.003959,
+  "community": 9,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "san siro stadio m5",
+  "lat": 45.476752,
+  "lon": 9.122095,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0,
+  "closeness": 0.0389,
+  "eigenvector": 0.0,
+  "pagerank": 0.002732,
+  "community": 9,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "segesta m5",
+  "lat": 45.475522,
+  "lon": 9.138659,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0816,
+  "closeness": 0.044,
+  "eigenvector": 0.0,
+  "pagerank": 0.002881,
+  "community": 9,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "sforza - policlinico m4",
+  "lat": 45.458208,
+  "lon": 9.192461,
+  "lines": [
+   "T16",
+   "T24"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.2838,
+  "closeness": 0.0716,
+  "eigenvector": 0.1054,
+  "pagerank": 0.002253,
+  "community": 7,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "stazione centrale m2 m3",
+  "lat": 45.486869,
+  "lon": 9.202076,
+  "lines": [
+   "T5",
+   "T9",
+   "T10"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 4,
+  "betweenness": 0.2387,
+  "closeness": 0.0631,
+  "eigenvector": 0.0005,
+  "pagerank": 0.004271,
+  "community": 3,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "stazione centrale p.za duca d'aosta m2 m3",
+  "lat": 45.484635,
+  "lon": 9.202596,
+  "lines": [
+   "T5"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1362,
+  "closeness": 0.0612,
+  "eigenvector": 0.0002,
+  "pagerank": 0.002403,
+  "community": 11,
+  "walkability_score": 3,
+  "is_articulation_point": false
+ },
+ {
+  "name": "stazione centrale via tonale",
+  "lat": 45.488202,
+  "lon": 9.203479,
+  "lines": [
+   "T5",
+   "T10"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.1947,
+  "closeness": 0.0603,
+  "eigenvector": 0.0002,
+  "pagerank": 0.003373,
+  "community": 3,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "stazione forlanini m4",
+  "lat": 45.46201,
+  "lon": 9.236149,
+  "lines": [
+   "T12",
+   "T27"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.2004,
+  "closeness": 0.0464,
+  "eigenvector": 0.0,
+  "pagerank": 0.003557,
+  "community": 18,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "stazione garibaldi m2 m5",
+  "lat": 45.483914,
+  "lon": 9.18625,
+  "lines": [
+   "T10",
+   "T33"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.2925,
+  "closeness": 0.0689,
+  "eigenvector": 0.0035,
+  "pagerank": 0.003328,
+  "community": 3,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "stazione greco pirelli",
+  "lat": 45.513368,
+  "lon": 9.213885,
+  "lines": [
+   "T7"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1217,
+  "closeness": 0.0413,
+  "eigenvector": 0.0,
+  "pagerank": 0.002708,
+  "community": 1,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "stazione lambrate m2",
+  "lat": 45.484567,
+  "lon": 9.235869,
+  "lines": [
+   "T19"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 1,
+  "betweenness": 0.0,
+  "closeness": 0.0397,
+  "eigenvector": 0.0,
+  "pagerank": 0.001842,
+  "community": 15,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "teatro alla scala",
+  "lat": 45.467577,
+  "lon": 9.190047,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 3,
+  "betweenness": 0.343,
+  "closeness": 0.0762,
+  "eigenvector": 0.4677,
+  "pagerank": 0.003025,
+  "community": 6,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "tibaldi",
+  "lat": 45.444415,
+  "lon": 9.183424,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.3732,
+  "closeness": 0.0586,
+  "eigenvector": 0.0003,
+  "pagerank": 0.002884,
+  "community": 0,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "tremelloni",
+  "lat": 45.513947,
+  "lon": 9.227522,
+  "lines": [
+   "T7"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 3,
+  "betweenness": 0.0411,
+  "closeness": 0.0355,
+  "eigenvector": 0.0,
+  "pagerank": 0.003931,
+  "community": 1,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "tricolore m4",
+  "lat": 45.467508,
+  "lon": 9.207124,
+  "lines": [
+   "T9",
+   "T19"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.3508,
+  "closeness": 0.0653,
+  "eigenvector": 0.0008,
+  "pagerank": 0.002571,
+  "community": 11,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "turati m3",
+  "lat": 45.476039,
+  "lon": 9.194703,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.3238,
+  "closeness": 0.0724,
+  "eigenvector": 0.0272,
+  "pagerank": 0.002356,
+  "community": 11,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "universitÃ  bicocca scienza",
+  "lat": 45.513733,
+  "lon": 9.211276,
+  "lines": [
+   "T7"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 3,
+  "betweenness": 0.1416,
+  "closeness": 0.043,
+  "eigenvector": 0.0,
+  "pagerank": 0.003783,
+  "community": 1,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "v.le bligny",
+  "lat": 45.450906,
+  "lon": 9.193742,
+  "lines": [
+   "T9"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.2917,
+  "closeness": 0.0641,
+  "eigenvector": 0.0027,
+  "pagerank": 0.002554,
+  "community": 7,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "v.le boezio",
+  "lat": 45.480041,
+  "lon": 9.160296,
+  "lines": [
+   "T19"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.2264,
+  "closeness": 0.0635,
+  "eigenvector": 0.0016,
+  "pagerank": 0.002473,
+  "community": 2,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "v.le brianza",
+  "lat": 45.488181,
+  "lon": 9.212651,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0816,
+  "closeness": 0.0527,
+  "eigenvector": 0.0,
+  "pagerank": 0.002981,
+  "community": 11,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "v.le ca' granda v.le suzzani",
+  "lat": 45.507037,
+  "lon": 9.19831,
+  "lines": [
+   "T5"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0047,
+  "closeness": 0.0482,
+  "eigenvector": 0.0,
+  "pagerank": 0.002609,
+  "community": 10,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "v.le ca' granda via cherasco",
+  "lat": 45.508485,
+  "lon": 9.192262,
+  "lines": [
+   "T5"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0158,
+  "closeness": 0.0495,
+  "eigenvector": 0.0,
+  "pagerank": 0.00265,
+  "community": 10,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "v.le ca' granda via val furva",
+  "lat": 45.507749,
+  "lon": 9.195426,
+  "lines": [
+   "T5"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0001,
+  "closeness": 0.0477,
+  "eigenvector": 0.0,
+  "pagerank": 0.002684,
+  "community": 10,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "v.le campania v.le corsica",
+  "lat": 45.462135,
+  "lon": 9.223465,
+  "lines": [
+   "T12",
+   "T27"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.277,
+  "closeness": 0.0508,
+  "eigenvector": 0.0,
+  "pagerank": 0.003536,
+  "community": 18,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "v.le certosa (cimitero  maggiore)",
+  "lat": 45.503368,
+  "lon": 9.122135,
+  "lines": [
+   "T14"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0,
+  "closeness": 0.0381,
+  "eigenvector": 0.0,
+  "pagerank": 0.002722,
+  "community": 16,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "v.le certosa v.le serra",
+  "lat": 45.489902,
+  "lon": 9.151783,
+  "lines": [
+   "T1",
+   "T14"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.4466,
+  "closeness": 0.0566,
+  "eigenvector": 0.0,
+  "pagerank": 0.002452,
+  "community": 8,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "v.le certosa via casella",
+  "lat": 45.494389,
+  "lon": 9.141683,
+  "lines": [
+   "T14"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1416,
+  "closeness": 0.0491,
+  "eigenvector": 0.0,
+  "pagerank": 0.002636,
+  "community": 16,
+  "walkability_score": 2,
+  "is_articulation_point": true
+ },
+ {
+  "name": "v.le certosa via cormons",
+  "lat": 45.501356,
+  "lon": 9.126304,
+  "lines": [
+   "T14"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0614,
+  "closeness": 0.0413,
+  "eigenvector": 0.0,
+  "pagerank": 0.002766,
+  "community": 16,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "v.le certosa via giannini",
+  "lat": 45.496293,
+  "lon": 9.137517,
+  "lines": [
+   "T14"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1217,
+  "closeness": 0.0469,
+  "eigenvector": 0.0,
+  "pagerank": 0.002772,
+  "community": 16,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "v.le certosa via giorgini",
+  "lat": 45.502384,
+  "lon": 9.124067,
+  "lines": [
+   "T14"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 3,
+  "betweenness": 0.0411,
+  "closeness": 0.0396,
+  "eigenvector": 0.0,
+  "pagerank": 0.003938,
+  "community": 16,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "v.le certosa via gradisca",
+  "lat": 45.499677,
+  "lon": 9.130052,
+  "lines": [
+   "T14"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0816,
+  "closeness": 0.043,
+  "eigenvector": 0.0,
+  "pagerank": 0.002827,
+  "community": 16,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "v.le certosa via grosotto",
+  "lat": 45.491627,
+  "lon": 9.147979,
+  "lines": [
+   "T1",
+   "T14"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.4291,
+  "closeness": 0.054,
+  "eigenvector": 0.0,
+  "pagerank": 0.003501,
+  "community": 16,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "v.le certosa via tibullo",
+  "lat": 45.497972,
+  "lon": 9.133787,
+  "lines": [
+   "T14"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1017,
+  "closeness": 0.0449,
+  "eigenvector": 0.0,
+  "pagerank": 0.002829,
+  "community": 16,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "v.le col di lana",
+  "lat": 45.451997,
+  "lon": 9.183913,
+  "lines": [
+   "T9"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.3102,
+  "closeness": 0.0659,
+  "eigenvector": 0.003,
+  "pagerank": 0.002493,
+  "community": 0,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "v.le coni zugna via solari",
+  "lat": 45.457212,
+  "lon": 9.169227,
+  "lines": [
+   "T2",
+   "T3",
+   "T10"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 4,
+  "betweenness": 0.4815,
+  "closeness": 0.0622,
+  "eigenvector": 0.0007,
+  "pagerank": 0.00457,
+  "community": 5,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "v.le corsica via battistotti sassi",
+  "lat": 45.462319,
+  "lon": 9.22826,
+  "lines": [
+   "T12",
+   "T27"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.0,
+  "closeness": 0.0485,
+  "eigenvector": 0.0,
+  "pagerank": 0.002409,
+  "community": 18,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "v.le corsica via lomellina",
+  "lat": 45.462235,
+  "lon": 9.229487,
+  "lines": [
+   "T12",
+   "T27"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 4,
+  "betweenness": 0.2389,
+  "closeness": 0.0486,
+  "eigenvector": 0.0,
+  "pagerank": 0.004509,
+  "community": 18,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "v.le corsica via negroli",
+  "lat": 45.462183,
+  "lon": 9.231963,
+  "lines": [
+   "T12",
+   "T27"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.0,
+  "closeness": 0.0464,
+  "eigenvector": 0.0,
+  "pagerank": 0.002415,
+  "community": 18,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "v.le don lonni (rozzano)",
+  "lat": 45.381862,
+  "lon": 9.159105,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0614,
+  "closeness": 0.0281,
+  "eigenvector": 0.0,
+  "pagerank": 0.00312,
+  "community": 13,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "v.le espinasse p.le accursio",
+  "lat": 45.494134,
+  "lon": 9.144484,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 3,
+  "betweenness": 0.2486,
+  "closeness": 0.0516,
+  "eigenvector": 0.0,
+  "pagerank": 0.003532,
+  "community": 16,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "v.le espinasse via casella",
+  "lat": 45.495615,
+  "lon": 9.14342,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.23,
+  "closeness": 0.0493,
+  "eigenvector": 0.0,
+  "pagerank": 0.002545,
+  "community": 12,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "v.le espinasse via nuvolone",
+  "lat": 45.497859,
+  "lon": 9.141827,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.2115,
+  "closeness": 0.0472,
+  "eigenvector": 0.0,
+  "pagerank": 0.002577,
+  "community": 12,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "v.le espinasse via palizzi",
+  "lat": 45.502888,
+  "lon": 9.138904,
+  "lines": [
+   "T1",
+   "T12",
+   "T19"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 4,
+  "betweenness": 0.1617,
+  "closeness": 0.0435,
+  "eigenvector": 0.0,
+  "pagerank": 0.004738,
+  "community": 12,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "v.le isonzo via ripamonti",
+  "lat": 45.446745,
+  "lon": 9.197977,
+  "lines": [
+   "T24"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1613,
+  "closeness": 0.0591,
+  "eigenvector": 0.0006,
+  "pagerank": 0.002816,
+  "community": 19,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "v.le liguria via delle mimose (rozzano)",
+  "lat": 45.380621,
+  "lon": 9.155162,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0411,
+  "closeness": 0.0273,
+  "eigenvector": 0.0,
+  "pagerank": 0.003246,
+  "community": 13,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "v.le liguria via g.rossa (rozzano)",
+  "lat": 45.378599,
+  "lon": 9.149241,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0206,
+  "closeness": 0.0266,
+  "eigenvector": 0.0,
+  "pagerank": 0.00346,
+  "community": 13,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "v.le lunigiana",
+  "lat": 45.491448,
+  "lon": 9.205534,
+  "lines": [
+   "T5",
+   "T10"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.1727,
+  "closeness": 0.0585,
+  "eigenvector": 0.0001,
+  "pagerank": 0.003515,
+  "community": 3,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "v.le lunigiana via gioia",
+  "lat": 45.492414,
+  "lon": 9.20358,
+  "lines": [
+   "T5"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1661,
+  "closeness": 0.0574,
+  "eigenvector": 0.0,
+  "pagerank": 0.002564,
+  "community": 3,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "v.le m.te grappa via gioia",
+  "lat": 45.480846,
+  "lon": 9.188484,
+  "lines": [
+   "T10",
+   "T33"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.2875,
+  "closeness": 0.0685,
+  "eigenvector": 0.002,
+  "pagerank": 0.003391,
+  "community": 3,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "v.le monte nero via bergamo",
+  "lat": 45.457509,
+  "lon": 9.205608,
+  "lines": [
+   "T9",
+   "T16"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 5,
+  "betweenness": 0.462,
+  "closeness": 0.0666,
+  "eigenvector": 0.0107,
+  "pagerank": 0.005566,
+  "community": 7,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "v.le monte nero via pier lombardo",
+  "lat": 45.45495,
+  "lon": 9.204231,
+  "lines": [
+   "T9"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1471,
+  "closeness": 0.0645,
+  "eigenvector": 0.0036,
+  "pagerank": 0.002504,
+  "community": 7,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "v.le monte nero via spartaco",
+  "lat": 45.459597,
+  "lon": 9.207113,
+  "lines": [
+   "T9"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.3073,
+  "closeness": 0.0655,
+  "eigenvector": 0.0049,
+  "pagerank": 0.002394,
+  "community": 7,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "v.le monte santo",
+  "lat": 45.479347,
+  "lon": 9.194915,
+  "lines": [
+   "T9",
+   "T10",
+   "T33"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.4395,
+  "closeness": 0.0716,
+  "eigenvector": 0.0039,
+  "pagerank": 0.003324,
+  "community": 3,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "v.le montello",
+  "lat": 45.480247,
+  "lon": 9.18104,
+  "lines": [
+   "T2",
+   "T4",
+   "T12",
+   "T14"
+  ],
+  "n_lines": 4,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.7428,
+  "closeness": 0.0733,
+  "eigenvector": 0.0222,
+  "pagerank": 0.003262,
+  "community": 3,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "v.le piave",
+  "lat": 45.471688,
+  "lon": 9.206719,
+  "lines": [
+   "T9",
+   "T19"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.4466,
+  "closeness": 0.0664,
+  "eigenvector": 0.0007,
+  "pagerank": 0.003677,
+  "community": 11,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "v.le premuda",
+  "lat": 45.465328,
+  "lon": 9.207314,
+  "lines": [
+   "T9",
+   "T19"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.3512,
+  "closeness": 0.0656,
+  "eigenvector": 0.0021,
+  "pagerank": 0.00254,
+  "community": 11,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "v.le rodi (bicocca m5)",
+  "lat": 45.515017,
+  "lon": 9.206697,
+  "lines": [
+   "T7"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0074,
+  "closeness": 0.043,
+  "eigenvector": 0.0,
+  "pagerank": 0.00258,
+  "community": 1,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "v.le romagna (rozzano)",
+  "lat": 45.38345,
+  "lon": 9.167271,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1017,
+  "closeness": 0.0297,
+  "eigenvector": 0.0,
+  "pagerank": 0.002974,
+  "community": 13,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "v.le romagna via pascoli",
+  "lat": 45.476359,
+  "lon": 9.224206,
+  "lines": [
+   "T19",
+   "T33"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.1416,
+  "closeness": 0.0518,
+  "eigenvector": 0.0,
+  "pagerank": 0.002878,
+  "community": 15,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "v.le s. michele del carso p.za de meis",
+  "lat": 45.463923,
+  "lon": 9.164121,
+  "lines": [
+   "T2",
+   "T10"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.4078,
+  "closeness": 0.0677,
+  "eigenvector": 0.0141,
+  "pagerank": 0.002556,
+  "community": 9,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "v.le sabotino",
+  "lat": 45.450885,
+  "lon": 9.200341,
+  "lines": [
+   "T9"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1453,
+  "closeness": 0.0643,
+  "eigenvector": 0.0022,
+  "pagerank": 0.002576,
+  "community": 7,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "v.le testi via dolcebuono",
+  "lat": 45.504041,
+  "lon": 9.199609,
+  "lines": [
+   "T5",
+   "T7",
+   "T31"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.1445,
+  "closeness": 0.0511,
+  "eigenvector": 0.0,
+  "pagerank": 0.002619,
+  "community": 10,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "v.le testi via la farina",
+  "lat": 45.516705,
+  "lon": 9.206147,
+  "lines": [
+   "T4",
+   "T31"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.2581,
+  "closeness": 0.0431,
+  "eigenvector": 0.0,
+  "pagerank": 0.002714,
+  "community": 4,
+  "walkability_score": 2,
+  "is_articulation_point": true
+ },
+ {
+  "name": "v.le testi via pianell",
+  "lat": 45.50878,
+  "lon": 9.20165,
+  "lines": [
+   "T4",
+   "T7",
+   "T31"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.4951,
+  "closeness": 0.0486,
+  "eigenvector": 0.0,
+  "pagerank": 0.002505,
+  "community": 1,
+  "walkability_score": 1,
+  "is_articulation_point": true
+ },
+ {
+  "name": "v.le testi via s. glicerio",
+  "lat": 45.518766,
+  "lon": 9.207305,
+  "lines": [
+   "T4",
+   "T31"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.2389,
+  "closeness": 0.0414,
+  "eigenvector": 0.0,
+  "pagerank": 0.002839,
+  "community": 4,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "v.le testi via s. marcellina",
+  "lat": 45.511638,
+  "lon": 9.203263,
+  "lines": [
+   "T4",
+   "T7",
+   "T31"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.4786,
+  "closeness": 0.0467,
+  "eigenvector": 0.0,
+  "pagerank": 0.003659,
+  "community": 1,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "v.le tibaldi via meda",
+  "lat": 45.443296,
+  "lon": 9.179039,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.172,
+  "closeness": 0.0554,
+  "eigenvector": 0.0,
+  "pagerank": 0.002877,
+  "community": 0,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "v.le tunisia",
+  "lat": 45.478851,
+  "lon": 9.202921,
+  "lines": [
+   "T1",
+   "T5",
+   "T33"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.3395,
+  "closeness": 0.0678,
+  "eigenvector": 0.0013,
+  "pagerank": 0.003597,
+  "community": 11,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "v.le umbria via comelico",
+  "lat": 45.453718,
+  "lon": 9.215353,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1217,
+  "closeness": 0.0531,
+  "eigenvector": 0.0001,
+  "pagerank": 0.002887,
+  "community": 17,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "v.le ungheria",
+  "lat": 45.445815,
+  "lon": 9.245317,
+  "lines": [
+   "T27"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0,
+  "closeness": 0.0331,
+  "eigenvector": 0.0,
+  "pagerank": 0.002729,
+  "community": 18,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "v.le ungheria l.go gonzaga ice hockey arena",
+  "lat": 45.446071,
+  "lon": 9.250716,
+  "lines": [
+   "T27"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 3,
+  "betweenness": 0.0411,
+  "closeness": 0.0342,
+  "eigenvector": 0.0,
+  "pagerank": 0.003954,
+  "community": 18,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "v.le ungheria via mecenate",
+  "lat": 45.446818,
+  "lon": 9.254698,
+  "lines": [
+   "T27"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0614,
+  "closeness": 0.0354,
+  "eigenvector": 0.0,
+  "pagerank": 0.002787,
+  "community": 18,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "v.le ungheria, 20",
+  "lat": 45.445808,
+  "lon": 9.246283,
+  "lines": [
+   "T27"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0,
+  "closeness": 0.0331,
+  "eigenvector": 0.0,
+  "pagerank": 0.002729,
+  "community": 18,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "v.le vittorio veneto",
+  "lat": 45.47691,
+  "lon": 9.201131,
+  "lines": [
+   "T1",
+   "T9",
+   "T33"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.5354,
+  "closeness": 0.0706,
+  "eigenvector": 0.0037,
+  "pagerank": 0.003478,
+  "community": 11,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "v.le zara via laurana",
+  "lat": 45.498943,
+  "lon": 9.196755,
+  "lines": [
+   "T5",
+   "T7",
+   "T31"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.1764,
+  "closeness": 0.0555,
+  "eigenvector": 0.0,
+  "pagerank": 0.002695,
+  "community": 10,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "valassina",
+  "lat": 45.501038,
+  "lon": 9.188105,
+  "lines": [
+   "T4"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.4699,
+  "closeness": 0.056,
+  "eigenvector": 0.0,
+  "pagerank": 0.002799,
+  "community": 10,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via amadeo via paladini",
+  "lat": 45.471011,
+  "lon": 9.233669,
+  "lines": [
+   "T5"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0411,
+  "closeness": 0.0449,
+  "eigenvector": 0.0,
+  "pagerank": 0.003233,
+  "community": 15,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via amadeo via s. benigno",
+  "lat": 45.47114,
+  "lon": 9.236612,
+  "lines": [
+   "T5"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0206,
+  "closeness": 0.043,
+  "eigenvector": 0.0,
+  "pagerank": 0.003452,
+  "community": 15,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via ariosto",
+  "lat": 45.469954,
+  "lon": 9.165919,
+  "lines": [
+   "T2",
+   "T10"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.2114,
+  "closeness": 0.0654,
+  "eigenvector": 0.0126,
+  "pagerank": 0.002476,
+  "community": 9,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via b. angelico via aselli",
+  "lat": 45.470981,
+  "lon": 9.23068,
+  "lines": [
+   "T5"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0614,
+  "closeness": 0.047,
+  "eigenvector": 0.0,
+  "pagerank": 0.003098,
+  "community": 15,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via b. angelico via colombo",
+  "lat": 45.470957,
+  "lon": 9.226847,
+  "lines": [
+   "T5"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0816,
+  "closeness": 0.0493,
+  "eigenvector": 0.0,
+  "pagerank": 0.003001,
+  "community": 15,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via bartolini v.le m.te ceneri",
+  "lat": 45.491075,
+  "lon": 9.153606,
+  "lines": [
+   "T19"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0558,
+  "closeness": 0.0563,
+  "eigenvector": 0.0,
+  "pagerank": 0.002615,
+  "community": 8,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via bassini via golgi",
+  "lat": 45.480553,
+  "lon": 9.234519,
+  "lines": [
+   "T19",
+   "T33"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.0614,
+  "closeness": 0.0431,
+  "eigenvector": 0.0,
+  "pagerank": 0.003143,
+  "community": 15,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via bassini via ponzio",
+  "lat": 45.479369,
+  "lon": 9.23027,
+  "lines": [
+   "T19",
+   "T33"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.0816,
+  "closeness": 0.045,
+  "eigenvector": 0.0,
+  "pagerank": 0.003061,
+  "community": 15,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via bergamo",
+  "lat": 45.456405,
+  "lon": 9.209272,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1809,
+  "closeness": 0.0627,
+  "eigenvector": 0.0034,
+  "pagerank": 0.002563,
+  "community": 17,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via bixio",
+  "lat": 45.472472,
+  "lon": 9.211295,
+  "lines": [
+   "T19"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.215,
+  "closeness": 0.0628,
+  "eigenvector": 0.0002,
+  "pagerank": 0.002548,
+  "community": 11,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via bocconi",
+  "lat": 45.450943,
+  "lon": 9.190078,
+  "lines": [
+   "T9"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.2967,
+  "closeness": 0.0661,
+  "eigenvector": 0.0034,
+  "pagerank": 0.002557,
+  "community": 0,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via brunelleschi",
+  "lat": 45.449337,
+  "lon": 9.144383,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 3,
+  "betweenness": 0.1416,
+  "closeness": 0.0442,
+  "eigenvector": 0.0,
+  "pagerank": 0.003799,
+  "community": 14,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via c. marcello (villapizzone)",
+  "lat": 45.500914,
+  "lon": 9.145953,
+  "lines": [
+   "T12",
+   "T19"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.0142,
+  "closeness": 0.0442,
+  "eigenvector": 0.0,
+  "pagerank": 0.002799,
+  "community": 12,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via c. marcello via ferrario",
+  "lat": 45.500071,
+  "lon": 9.147677,
+  "lines": [
+   "T12",
+   "T19"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.0295,
+  "closeness": 0.046,
+  "eigenvector": 0.0,
+  "pagerank": 0.002844,
+  "community": 12,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via c. marcello via m.te altissimo",
+  "lat": 45.502,
+  "lon": 9.142692,
+  "lines": [
+   "T12",
+   "T19"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.0106,
+  "closeness": 0.0435,
+  "eigenvector": 0.0,
+  "pagerank": 0.002685,
+  "community": 12,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via cadore c.so ventidue marzo",
+  "lat": 45.462188,
+  "lon": 9.214277,
+  "lines": [
+   "T12",
+   "T27"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.3332,
+  "closeness": 0.059,
+  "eigenvector": 0.0006,
+  "pagerank": 0.0027,
+  "community": 7,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via cadore via bergamo",
+  "lat": 45.455514,
+  "lon": 9.211505,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1613,
+  "closeness": 0.0591,
+  "eigenvector": 0.0011,
+  "pagerank": 0.002747,
+  "community": 17,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via cenisio via induno",
+  "lat": 45.487521,
+  "lon": 9.168322,
+  "lines": [
+   "T12",
+   "T14"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.5232,
+  "closeness": 0.0647,
+  "eigenvector": 0.0016,
+  "pagerank": 0.002543,
+  "community": 8,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via comelico",
+  "lat": 45.4546,
+  "lon": 9.213802,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1416,
+  "closeness": 0.056,
+  "eigenvector": 0.0004,
+  "pagerank": 0.002843,
+  "community": 17,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via curiel via lambro (rozzano)",
+  "lat": 45.394261,
+  "lon": 9.173022,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1613,
+  "closeness": 0.0325,
+  "eigenvector": 0.0,
+  "pagerank": 0.002622,
+  "community": 13,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via curiel via maggi (rozzano)",
+  "lat": 45.398221,
+  "lon": 9.173456,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 3,
+  "betweenness": 0.1809,
+  "closeness": 0.0335,
+  "eigenvector": 0.0,
+  "pagerank": 0.003474,
+  "community": 13,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via curiel viale isonzo (rozzano)",
+  "lat": 45.389107,
+  "lon": 9.17209,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1416,
+  "closeness": 0.0315,
+  "eigenvector": 0.0,
+  "pagerank": 0.002796,
+  "community": 13,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via cusani",
+  "lat": 45.468864,
+  "lon": 9.184555,
+  "lines": [
+   "T1",
+   "T12",
+   "T14"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 4,
+  "betweenness": 0.7711,
+  "closeness": 0.0781,
+  "eigenvector": 0.7515,
+  "pagerank": 0.003752,
+  "community": 6,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via da panicale",
+  "lat": 45.493247,
+  "lon": 9.151385,
+  "lines": [
+   "T19"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0366,
+  "closeness": 0.0535,
+  "eigenvector": 0.0,
+  "pagerank": 0.002718,
+  "community": 8,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via dei missaglia (isola anita)",
+  "lat": 45.422777,
+  "lon": 9.176948,
+  "lines": [
+   "T3",
+   "T15"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.3146,
+  "closeness": 0.0412,
+  "eigenvector": 0.0,
+  "pagerank": 0.00288,
+  "community": 0,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via dei missaglia (scuola santarosa)",
+  "lat": 45.406603,
+  "lon": 9.17477,
+  "lines": [
+   "T3",
+   "T15"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.2389,
+  "closeness": 0.0358,
+  "eigenvector": 0.0,
+  "pagerank": 0.003468,
+  "community": 13,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via dei missaglia via baroni",
+  "lat": 45.40384,
+  "lon": 9.174638,
+  "lines": [
+   "T3",
+   "T15"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.0999,
+  "closeness": 0.0346,
+  "eigenvector": 0.0,
+  "pagerank": 0.003371,
+  "community": 13,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via dei missaglia via boifava",
+  "lat": 45.426654,
+  "lon": 9.177286,
+  "lines": [
+   "T3",
+   "T15"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.3517,
+  "closeness": 0.0445,
+  "eigenvector": 0.0,
+  "pagerank": 0.002815,
+  "community": 0,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via dei missaglia via de ruggiero",
+  "lat": 45.41825,
+  "lon": 9.175478,
+  "lines": [
+   "T3",
+   "T15"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.2959,
+  "closeness": 0.0397,
+  "eigenvector": 0.0,
+  "pagerank": 0.00285,
+  "community": 0,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via dei missaglia via feraboli",
+  "lat": 45.414192,
+  "lon": 9.174866,
+  "lines": [
+   "T3",
+   "T15"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.277,
+  "closeness": 0.0383,
+  "eigenvector": 0.0,
+  "pagerank": 0.002769,
+  "community": 0,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via dei missaglia via s. abbondio",
+  "lat": 45.424496,
+  "lon": 9.177092,
+  "lines": [
+   "T3",
+   "T15"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.3332,
+  "closeness": 0.0428,
+  "eigenvector": 0.0,
+  "pagerank": 0.002869,
+  "community": 0,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via dei missaglia via saponaro",
+  "lat": 45.410191,
+  "lon": 9.174412,
+  "lines": [
+   "T3",
+   "T15"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.2581,
+  "closeness": 0.037,
+  "eigenvector": 0.0,
+  "pagerank": 0.002608,
+  "community": 0,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via del turchino via maspero",
+  "lat": 45.451879,
+  "lon": 9.227249,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 3,
+  "betweenness": 0.0411,
+  "closeness": 0.044,
+  "eigenvector": 0.0,
+  "pagerank": 0.003952,
+  "community": 17,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via dolci via ricciarelli",
+  "lat": 45.472254,
+  "lon": 9.142964,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1217,
+  "closeness": 0.0481,
+  "eigenvector": 0.0,
+  "pagerank": 0.002949,
+  "community": 9,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via farini v.le stelvio",
+  "lat": 45.494831,
+  "lon": 9.185363,
+  "lines": [
+   "T2",
+   "T4"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.5007,
+  "closeness": 0.0611,
+  "eigenvector": 0.0003,
+  "pagerank": 0.002805,
+  "community": 10,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via farini via alserio",
+  "lat": 45.491602,
+  "lon": 9.183988,
+  "lines": [
+   "T2",
+   "T4"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.5167,
+  "closeness": 0.0641,
+  "eigenvector": 0.0009,
+  "pagerank": 0.002712,
+  "community": 10,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via farini via ferrari",
+  "lat": 45.48515,
+  "lon": 9.181852,
+  "lines": [
+   "T2",
+   "T4",
+   "T10",
+   "T33"
+  ],
+  "n_lines": 4,
+  "is_interchange": true,
+  "degree": 5,
+  "betweenness": 0.8965,
+  "closeness": 0.0712,
+  "eigenvector": 0.0084,
+  "pagerank": 0.005398,
+  "community": 3,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via farini via valtellina",
+  "lat": 45.489054,
+  "lon": 9.182911,
+  "lines": [
+   "T2",
+   "T4"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.5326,
+  "closeness": 0.0675,
+  "eigenvector": 0.0027,
+  "pagerank": 0.002519,
+  "community": 10,
+  "walkability_score": 2,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via faruffini via correggio",
+  "lat": 45.468197,
+  "lon": 9.148316,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1613,
+  "closeness": 0.053,
+  "eigenvector": 0.0001,
+  "pagerank": 0.002949,
+  "community": 9,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via filzi via adda",
+  "lat": 45.483115,
+  "lon": 9.199411,
+  "lines": [
+   "T9",
+   "T10"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.0,
+  "closeness": 0.0646,
+  "eigenvector": 0.0008,
+  "pagerank": 0.002257,
+  "community": 3,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via filzi via galvani",
+  "lat": 45.484814,
+  "lon": 9.200634,
+  "lines": [
+   "T9",
+   "T10"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.0,
+  "closeness": 0.0622,
+  "eigenvector": 0.0004,
+  "pagerank": 0.002247,
+  "community": 3,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via filzi via pirelli",
+  "lat": 45.483551,
+  "lon": 9.199835,
+  "lines": [
+   "T9",
+   "T10"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 4,
+  "betweenness": 0.1454,
+  "closeness": 0.0653,
+  "eigenvector": 0.001,
+  "pagerank": 0.004189,
+  "community": 3,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via giambellino via curio dentato",
+  "lat": 45.448699,
+  "lon": 9.142379,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0,
+  "closeness": 0.0424,
+  "eigenvector": 0.0,
+  "pagerank": 0.002609,
+  "community": 14,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via giambellino via odazio",
+  "lat": 45.446345,
+  "lon": 9.135142,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0816,
+  "closeness": 0.0407,
+  "eigenvector": 0.0,
+  "pagerank": 0.002802,
+  "community": 14,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via giambellino via tolstoj",
+  "lat": 45.451469,
+  "lon": 9.151034,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1809,
+  "closeness": 0.0483,
+  "eigenvector": 0.0,
+  "pagerank": 0.002817,
+  "community": 14,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via giambellino via vignoli",
+  "lat": 45.450497,
+  "lon": 9.147983,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1613,
+  "closeness": 0.0461,
+  "eigenvector": 0.0,
+  "pagerank": 0.002723,
+  "community": 14,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via gonin via giordani",
+  "lat": 45.44269,
+  "lon": 9.123835,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0411,
+  "closeness": 0.0377,
+  "eigenvector": 0.0,
+  "pagerank": 0.003166,
+  "community": 14,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via gonin via m di lorenteggio",
+  "lat": 45.441064,
+  "lon": 9.118842,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0206,
+  "closeness": 0.0363,
+  "eigenvector": 0.0,
+  "pagerank": 0.003407,
+  "community": 14,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via grandi via buozzi (rozzano)",
+  "lat": 45.383937,
+  "lon": 9.17061,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1217,
+  "closeness": 0.0306,
+  "eigenvector": 0.0,
+  "pagerank": 0.002901,
+  "community": 13,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via grassi",
+  "lat": 45.513809,
+  "lon": 9.125705,
+  "lines": [
+   "T1",
+   "T12"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.0206,
+  "closeness": 0.0371,
+  "eigenvector": 0.0,
+  "pagerank": 0.003198,
+  "community": 12,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via grossi",
+  "lat": 45.465578,
+  "lon": 9.187838,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0,
+  "closeness": 0.0752,
+  "eigenvector": 0.4266,
+  "pagerank": 0.00208,
+  "community": 6,
+  "walkability_score": 2,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via l. il moro cavalcavia don milani",
+  "lat": 45.445589,
+  "lon": 9.145871,
+  "lines": [
+   "T2"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0411,
+  "closeness": 0.0434,
+  "eigenvector": 0.0,
+  "pagerank": 0.003151,
+  "community": 5,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via l. il moro via guintellino",
+  "lat": 45.444905,
+  "lon": 9.142691,
+  "lines": [
+   "T2"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0206,
+  "closeness": 0.0416,
+  "eigenvector": 0.0,
+  "pagerank": 0.003398,
+  "community": 5,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via l. il moro via pestalozzi",
+  "lat": 45.447344,
+  "lon": 9.15414,
+  "lines": [
+   "T2"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0816,
+  "closeness": 0.0474,
+  "eigenvector": 0.0,
+  "pagerank": 0.002759,
+  "community": 5,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via l. il moro, 25",
+  "lat": 45.446427,
+  "lon": 9.149708,
+  "lines": [
+   "T2"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0614,
+  "closeness": 0.0453,
+  "eigenvector": 0.0,
+  "pagerank": 0.002961,
+  "community": 5,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via lamarmora",
+  "lat": 45.457302,
+  "lon": 9.202998,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0,
+  "closeness": 0.0653,
+  "eigenvector": 0.008,
+  "pagerank": 0.002345,
+  "community": 7,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via lamarmora via commenda",
+  "lat": 45.456698,
+  "lon": 9.199343,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 3,
+  "betweenness": 0.2648,
+  "closeness": 0.0686,
+  "eigenvector": 0.0169,
+  "pagerank": 0.003352,
+  "community": 7,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via larga",
+  "lat": 45.462373,
+  "lon": 9.193723,
+  "lines": [
+   "T12",
+   "T19",
+   "T24"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.0802,
+  "closeness": 0.0714,
+  "eigenvector": 0.1797,
+  "pagerank": 0.003076,
+  "community": 7,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via mac mahon v.le m.te ceneri",
+  "lat": 45.494275,
+  "lon": 9.157343,
+  "lines": [
+   "T12"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.086,
+  "closeness": 0.0534,
+  "eigenvector": 0.0,
+  "pagerank": 0.002736,
+  "community": 8,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via mac mahon via artieri",
+  "lat": 45.496297,
+  "lon": 9.1547,
+  "lines": [
+   "T12",
+   "T19"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.093,
+  "closeness": 0.0523,
+  "eigenvector": 0.0,
+  "pagerank": 0.003948,
+  "community": 8,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via mac mahon via bramantino",
+  "lat": 45.497822,
+  "lon": 9.152679,
+  "lines": [
+   "T12",
+   "T19"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.0651,
+  "closeness": 0.0499,
+  "eigenvector": 0.0,
+  "pagerank": 0.002773,
+  "community": 12,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via mac mahon via caracciolo",
+  "lat": 45.491105,
+  "lon": 9.16148,
+  "lines": [
+   "T12"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1018,
+  "closeness": 0.056,
+  "eigenvector": 0.0001,
+  "pagerank": 0.00275,
+  "community": 8,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via mac mahon via p. eugenio",
+  "lat": 45.48942,
+  "lon": 9.163728,
+  "lines": [
+   "T12"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1203,
+  "closeness": 0.0589,
+  "eigenvector": 0.0002,
+  "pagerank": 0.002677,
+  "community": 8,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via mambretti",
+  "lat": 45.509306,
+  "lon": 9.132039,
+  "lines": [
+   "T1",
+   "T12"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.0614,
+  "closeness": 0.0401,
+  "eigenvector": 0.0,
+  "pagerank": 0.003682,
+  "community": 12,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via manzoni via pisoni",
+  "lat": 45.471035,
+  "lon": 9.193787,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0,
+  "closeness": 0.0701,
+  "eigenvector": 0.0774,
+  "pagerank": 0.002318,
+  "community": 11,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via mecenate via fantoli",
+  "lat": 45.451088,
+  "lon": 9.250476,
+  "lines": [
+   "T27"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1017,
+  "closeness": 0.038,
+  "eigenvector": 0.0,
+  "pagerank": 0.0029,
+  "community": 18,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via mecenate via maderna",
+  "lat": 45.455646,
+  "lon": 9.244273,
+  "lines": [
+   "T27"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1416,
+  "closeness": 0.041,
+  "eigenvector": 0.0,
+  "pagerank": 0.002868,
+  "community": 18,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via mecenate via quintiliano",
+  "lat": 45.44935,
+  "lon": 9.252842,
+  "lines": [
+   "T27"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0816,
+  "closeness": 0.0367,
+  "eigenvector": 0.0,
+  "pagerank": 0.002866,
+  "community": 18,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via mecenate via zante",
+  "lat": 45.454198,
+  "lon": 9.246253,
+  "lines": [
+   "T27"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1217,
+  "closeness": 0.0395,
+  "eigenvector": 0.0,
+  "pagerank": 0.002901,
+  "community": 18,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via meda via spaventa",
+  "lat": 45.440133,
+  "lon": 9.178618,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1548,
+  "closeness": 0.053,
+  "eigenvector": 0.0,
+  "pagerank": 0.00291,
+  "community": 0,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via meravigli",
+  "lat": 45.46571,
+  "lon": 9.181045,
+  "lines": [
+   "T16",
+   "T19"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.515,
+  "closeness": 0.077,
+  "eigenvector": 0.4499,
+  "pagerank": 0.002986,
+  "community": 6,
+  "walkability_score": 3,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via monte velino",
+  "lat": 45.453063,
+  "lon": 9.228924,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0,
+  "closeness": 0.0422,
+  "eigenvector": 0.0,
+  "pagerank": 0.002728,
+  "community": 17,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via montegani v.le da cermenate",
+  "lat": 45.437249,
+  "lon": 9.178304,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1376,
+  "closeness": 0.0507,
+  "eigenvector": 0.0,
+  "pagerank": 0.002912,
+  "community": 0,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via montegani via neera",
+  "lat": 45.432907,
+  "lon": 9.177755,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1032,
+  "closeness": 0.0468,
+  "eigenvector": 0.0,
+  "pagerank": 0.002822,
+  "community": 0,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via montegani via palmieri",
+  "lat": 45.434833,
+  "lon": 9.178009,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1204,
+  "closeness": 0.0487,
+  "eigenvector": 0.0,
+  "pagerank": 0.002886,
+  "community": 0,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via montevideo",
+  "lat": 45.456255,
+  "lon": 9.165811,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.2581,
+  "closeness": 0.0589,
+  "eigenvector": 0.0002,
+  "pagerank": 0.00259,
+  "community": 14,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via monti p.za virgilio",
+  "lat": 45.467544,
+  "lon": 9.173684,
+  "lines": [
+   "T19"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0,
+  "closeness": 0.0704,
+  "eigenvector": 0.1472,
+  "pagerank": 0.002192,
+  "community": 6,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via monti via comerio",
+  "lat": 45.476189,
+  "lon": 9.162317,
+  "lines": [
+   "T19"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0,
+  "closeness": 0.0633,
+  "eigenvector": 0.0045,
+  "pagerank": 0.002412,
+  "community": 2,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via monti via savoia cavalleria",
+  "lat": 45.474358,
+  "lon": 9.1647,
+  "lines": [
+   "T19"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 3,
+  "betweenness": 0.2448,
+  "closeness": 0.0662,
+  "eigenvector": 0.0106,
+  "pagerank": 0.00343,
+  "community": 2,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via orefici p.za cordusio",
+  "lat": 45.464569,
+  "lon": 9.187227,
+  "lines": [
+   "T12",
+   "T16",
+   "T19"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.2829,
+  "closeness": 0.0782,
+  "eigenvector": 0.6973,
+  "pagerank": 0.002842,
+  "community": 6,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via pagano via canova",
+  "lat": 45.473612,
+  "lon": 9.169327,
+  "lines": [
+   "T1",
+   "T10"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.0467,
+  "closeness": 0.0651,
+  "eigenvector": 0.0087,
+  "pagerank": 0.00256,
+  "community": 2,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via palizzi via mambretti",
+  "lat": 45.508414,
+  "lon": 9.134942,
+  "lines": [
+   "T1",
+   "T12"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.0,
+  "closeness": 0.0401,
+  "eigenvector": 0.0,
+  "pagerank": 0.002465,
+  "community": 12,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via pascoli p.za l. da vinci",
+  "lat": 45.477126,
+  "lon": 9.225596,
+  "lines": [
+   "T19",
+   "T33"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.1217,
+  "closeness": 0.0493,
+  "eigenvector": 0.0,
+  "pagerank": 0.002949,
+  "community": 15,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via porro lambertenghi",
+  "lat": 45.489094,
+  "lon": 9.186979,
+  "lines": [
+   "T33"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1046,
+  "closeness": 0.0641,
+  "eigenvector": 0.0009,
+  "pagerank": 0.002677,
+  "community": 3,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via procaccini via lomazzo",
+  "lat": 45.483723,
+  "lon": 9.171043,
+  "lines": [
+   "T10"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0831,
+  "closeness": 0.0648,
+  "eigenvector": 0.0016,
+  "pagerank": 0.002605,
+  "community": 2,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via procaccini via nono",
+  "lat": 45.484032,
+  "lon": 9.175677,
+  "lines": [
+   "T10"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0952,
+  "closeness": 0.0672,
+  "eigenvector": 0.0049,
+  "pagerank": 0.002462,
+  "community": 2,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via pulci v.le sarca",
+  "lat": 45.514286,
+  "lon": 9.207518,
+  "lines": [
+   "T7"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1533,
+  "closeness": 0.0447,
+  "eigenvector": 0.0,
+  "pagerank": 0.002558,
+  "community": 1,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via ricasoli",
+  "lat": 45.46812,
+  "lon": 9.179439,
+  "lines": [
+   "T4"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0005,
+  "closeness": 0.0696,
+  "eigenvector": 0.1824,
+  "pagerank": 0.00228,
+  "community": 6,
+  "walkability_score": 4,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via ripamonti v.le sabotino",
+  "lat": 45.450901,
+  "lon": 9.196299,
+  "lines": [
+   "T9",
+   "T24"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 4,
+  "betweenness": 0.4665,
+  "closeness": 0.0665,
+  "eigenvector": 0.0057,
+  "pagerank": 0.004794,
+  "community": 7,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via ripamonti via bellezza",
+  "lat": 45.448311,
+  "lon": 9.197564,
+  "lines": [
+   "T24"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1809,
+  "closeness": 0.0626,
+  "eigenvector": 0.0018,
+  "pagerank": 0.002665,
+  "community": 19,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via ripamonti via chopin",
+  "lat": 45.425522,
+  "lon": 9.203409,
+  "lines": [
+   "T24"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0206,
+  "closeness": 0.0421,
+  "eigenvector": 0.0,
+  "pagerank": 0.003465,
+  "community": 19,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via ripamonti via dell'assunta",
+  "lat": 45.433802,
+  "lon": 9.201088,
+  "lines": [
+   "T24"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0816,
+  "closeness": 0.0481,
+  "eigenvector": 0.0,
+  "pagerank": 0.003058,
+  "community": 19,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via ripamonti via lorenzini",
+  "lat": 45.44348,
+  "lon": 9.198896,
+  "lines": [
+   "T24"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1416,
+  "closeness": 0.0559,
+  "eigenvector": 0.0002,
+  "pagerank": 0.002905,
+  "community": 19,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via ripamonti via noto",
+  "lat": 45.431436,
+  "lon": 9.201783,
+  "lines": [
+   "T24"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0614,
+  "closeness": 0.0459,
+  "eigenvector": 0.0,
+  "pagerank": 0.003131,
+  "community": 19,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via ripamonti via quaranta",
+  "lat": 45.436146,
+  "lon": 9.200649,
+  "lines": [
+   "T24"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1017,
+  "closeness": 0.0505,
+  "eigenvector": 0.0,
+  "pagerank": 0.003007,
+  "community": 19,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via ripamonti via rutilia",
+  "lat": 45.440287,
+  "lon": 9.199824,
+  "lines": [
+   "T24"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1217,
+  "closeness": 0.0531,
+  "eigenvector": 0.0001,
+  "pagerank": 0.002962,
+  "community": 19,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via ripamonti via val di sole",
+  "lat": 45.429144,
+  "lon": 9.202439,
+  "lines": [
+   "T24"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0411,
+  "closeness": 0.044,
+  "eigenvector": 0.0,
+  "pagerank": 0.003252,
+  "community": 19,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via rosales",
+  "lat": 45.481261,
+  "lon": 9.188255,
+  "lines": [
+   "T10",
+   "T33"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.0,
+  "closeness": 0.0657,
+  "eigenvector": 0.0016,
+  "pagerank": 0.002353,
+  "community": 3,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via schiaparelli via p.te seveso",
+  "lat": 45.489707,
+  "lon": 9.204764,
+  "lines": [
+   "T10"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0,
+  "closeness": 0.0574,
+  "eigenvector": 0.0001,
+  "pagerank": 0.002401,
+  "community": 3,
+  "walkability_score": 1,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via settembrini",
+  "lat": 45.48377,
+  "lon": 9.208033,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1217,
+  "closeness": 0.0587,
+  "eigenvector": 0.0001,
+  "pagerank": 0.002715,
+  "community": 11,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via solari via stendhal",
+  "lat": 45.454073,
+  "lon": 9.159071,
+  "lines": [
+   "T3"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.2197,
+  "closeness": 0.0531,
+  "eigenvector": 0.0,
+  "pagerank": 0.00283,
+  "community": 14,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via tito livio",
+  "lat": 45.4519,
+  "lon": 9.216449,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1017,
+  "closeness": 0.0505,
+  "eigenvector": 0.0,
+  "pagerank": 0.002892,
+  "community": 17,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via tremelloni via anassagora",
+  "lat": 45.514298,
+  "lon": 9.231083,
+  "lines": [
+   "T7"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0,
+  "closeness": 0.0343,
+  "eigenvector": 0.0,
+  "pagerank": 0.002718,
+  "community": 1,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via ugo bassi",
+  "lat": 45.488802,
+  "lon": 9.184027,
+  "lines": [
+   "T33"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1194,
+  "closeness": 0.0672,
+  "eigenvector": 0.0027,
+  "pagerank": 0.002505,
+  "community": 3,
+  "walkability_score": 2,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via valenza alzaia nav. grande",
+  "lat": 45.450682,
+  "lon": 9.168099,
+  "lines": [
+   "T2"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.1613,
+  "closeness": 0.055,
+  "eigenvector": 0.0001,
+  "pagerank": 0.002406,
+  "community": 5,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via valvassori peroni",
+  "lat": 45.481459,
+  "lon": 9.236783,
+  "lines": [
+   "T19",
+   "T33"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.0411,
+  "closeness": 0.0414,
+  "eigenvector": 0.0,
+  "pagerank": 0.004917,
+  "community": 15,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via varsavia via m.te velino",
+  "lat": 45.452605,
+  "lon": 9.229216,
+  "lines": [
+   "T16"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0,
+  "closeness": 0.0422,
+  "eigenvector": 0.0,
+  "pagerank": 0.002728,
+  "community": 17,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via venini via battaglia",
+  "lat": 45.489758,
+  "lon": 9.214314,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0614,
+  "closeness": 0.0501,
+  "eigenvector": 0.0,
+  "pagerank": 0.003087,
+  "community": 11,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via venini via sauli",
+  "lat": 45.491334,
+  "lon": 9.215848,
+  "lines": [
+   "T1"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0411,
+  "closeness": 0.0478,
+  "eigenvector": 0.0,
+  "pagerank": 0.003226,
+  "community": 11,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "via venti settembre",
+  "lat": 45.469858,
+  "lon": 9.170649,
+  "lines": [
+   "T1",
+   "T2",
+   "T19"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.1114,
+  "closeness": 0.069,
+  "eigenvector": 0.0612,
+  "pagerank": 0.002306,
+  "community": 2,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via vigevano v.le gorizia",
+  "lat": 45.452751,
+  "lon": 9.176249,
+  "lines": [
+   "T3",
+   "T9",
+   "T10"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.337,
+  "closeness": 0.0627,
+  "eigenvector": 0.0005,
+  "pagerank": 0.003415,
+  "community": 5,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via vigevano via corsico",
+  "lat": 45.453062,
+  "lon": 9.173441,
+  "lines": [
+   "T3",
+   "T9",
+   "T10"
+  ],
+  "n_lines": 3,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.0593,
+  "closeness": 0.0592,
+  "eigenvector": 0.0003,
+  "pagerank": 0.002355,
+  "community": 5,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "via vitruvio",
+  "lat": 45.482539,
+  "lon": 9.206704,
+  "lines": [
+   "T1",
+   "T5"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 3,
+  "betweenness": 0.245,
+  "closeness": 0.0623,
+  "eigenvector": 0.0002,
+  "pagerank": 0.003693,
+  "community": 11,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "vigentino",
+  "lat": 45.421887,
+  "lon": 9.203394,
+  "lines": [
+   "T24"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 1,
+  "betweenness": 0.0,
+  "closeness": 0.0404,
+  "eigenvector": 0.0,
+  "pagerank": 0.001922,
+  "community": 19,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "villa ghirlanda (cinisello b.)",
+  "lat": 45.557912,
+  "lon": 9.214617,
+  "lines": [
+   "T31"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.0411,
+  "closeness": 0.0296,
+  "eigenvector": 0.0,
+  "pagerank": 0.003258,
+  "community": 4,
+  "walkability_score": 0,
+  "is_articulation_point": true
+ },
+ {
+  "name": "volvinio",
+  "lat": 45.434626,
+  "lon": 9.18371,
+  "lines": [
+   "T15"
+  ],
+  "n_lines": 1,
+  "is_interchange": false,
+  "degree": 2,
+  "betweenness": 0.3217,
+  "closeness": 0.0511,
+  "eigenvector": 0.0,
+  "pagerank": 0.002926,
+  "community": 0,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ },
+ {
+  "name": "zara m3 m5",
+  "lat": 45.492033,
+  "lon": 9.192173,
+  "lines": [
+   "T7",
+   "T31"
+  ],
+  "n_lines": 2,
+  "is_interchange": true,
+  "degree": 2,
+  "betweenness": 0.0786,
+  "closeness": 0.0593,
+  "eigenvector": 0.0001,
+  "pagerank": 0.002707,
+  "community": 3,
+  "walkability_score": 0,
+  "is_articulation_point": false
+ }
+]

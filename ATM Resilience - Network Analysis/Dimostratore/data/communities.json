@@ -1,0 +1,569 @@
+[
+ {
+  "id": 0,
+  "size": 29,
+  "stops": [
+   "agrippa",
+   "c.so italia (missori m3)",
+   "c.so italia via lusardi",
+   "c.so s. gottardo via lagrange",
+   "castelbarco",
+   "g. da cermenate",
+   "giambologna",
+   "l.go mahler",
+   "medeghino",
+   "p.ta lodovica",
+   "p.za abbiategrasso m2",
+   "p.za ventiquattro maggio",
+   "pezzotti",
+   "s.sofia m4",
+   "tibaldi",
+   "v.le col di lana",
+   "v.le tibaldi via meda",
+   "via bocconi",
+   "via dei missaglia (isola anita)",
+   "via dei missaglia via boifava",
+   "via dei missaglia via de ruggiero",
+   "via dei missaglia via feraboli",
+   "via dei missaglia via s. abbondio",
+   "via dei missaglia via saponaro",
+   "via meda via spaventa",
+   "via montegani v.le da cermenate",
+   "via montegani via neera",
+   "via montegani via palmieri",
+   "volvinio"
+  ],
+  "lines": [
+   "T3",
+   "T9",
+   "T10",
+   "T15"
+  ]
+ },
+ {
+  "id": 1,
+  "size": 13,
+  "stops": [
+   "arcimboldi ateneo nuovo",
+   "bicocca m5",
+   "l.go mattei",
+   "precotto (interno deposito)",
+   "precotto m1",
+   "stazione greco pirelli",
+   "tremelloni",
+   "universitÃ  bicocca scienza",
+   "v.le rodi (bicocca m5)",
+   "v.le testi via pianell",
+   "v.le testi via s. marcellina",
+   "via pulci v.le sarca",
+   "via tremelloni via anassagora"
+  ],
+  "lines": [
+   "T4",
+   "T7",
+   "T31"
+  ]
+ },
+ {
+  "id": 2,
+  "size": 15,
+  "stops": [
+   "arco della pace",
+   "c.so sempione via canova",
+   "c.so sempione via procaccini",
+   "c.so sempione via villasanta",
+   "domodossola fn m5",
+   "l.go quinto alpini",
+   "p.za gramsci",
+   "p.za sei febbraio",
+   "v.le boezio",
+   "via monti via comerio",
+   "via monti via savoia cavalleria",
+   "via pagano via canova",
+   "via procaccini via lomazzo",
+   "via procaccini via nono",
+   "via venti settembre"
+  ],
+  "lines": [
+   "T1",
+   "T2",
+   "T10",
+   "T19"
+  ]
+ },
+ {
+  "id": 3,
+  "size": 27,
+  "stops": [
+   "arena",
+   "marche m5",
+   "monumentale m5",
+   "p.le baiamonti",
+   "p.le cim.monumentale via bramante",
+   "p.le lagosta",
+   "p.le principessa clotilde (osp. fatebenefratelli)",
+   "p.za carbonari",
+   "p.za lega lombarda",
+   "p.za s. gioachimo",
+   "stazione centrale m2 m3",
+   "stazione centrale via tonale",
+   "stazione garibaldi m2 m5",
+   "v.le lunigiana",
+   "v.le lunigiana via gioia",
+   "v.le m.te grappa via gioia",
+   "v.le monte santo",
+   "v.le montello",
+   "via farini via ferrari",
+   "via filzi via adda",
+   "via filzi via galvani",
+   "via filzi via pirelli",
+   "via porro lambertenghi",
+   "via rosales",
+   "via schiaparelli via p.te seveso",
+   "via ugo bassi",
+   "zara m3 m5"
+  ],
+  "lines": [
+   "T2",
+   "T4",
+   "T5",
+   "T7",
+   "T9",
+   "T10",
+   "T12",
+   "T14",
+   "T31",
+   "T33"
+  ]
+ },
+ {
+  "id": 4,
+  "size": 14,
+  "stops": [
+   "bignami m5",
+   "cinisello (primo maggio)",
+   "gorky monfalcone (cinisello b.)",
+   "gramsci (cinisello b.)",
+   "liberta' (cinisello b.)",
+   "monte ortigara (cinisello b.)",
+   "parco nord (ist. tecnico)(cinisello b.)",
+   "parco nord (osp.bassini)(cinisello b.)",
+   "parco nord (torretta)",
+   "parco nord clerici (sesto s.g.)",
+   "ponale m5",
+   "v.le testi via la farina",
+   "v.le testi via s. glicerio",
+   "villa ghirlanda (cinisello b.)"
+  ],
+  "lines": [
+   "T4",
+   "T31"
+  ]
+ },
+ {
+  "id": 5,
+  "size": 15,
+  "stops": [
+   "c.so colombo p.le cantore",
+   "p.le cantore",
+   "p.le negrelli",
+   "p.ta genova m2",
+   "ponte guido crepax",
+   "ripa di p.ta ticinese via d'adda",
+   "ripa di p.ta ticinese via lombardini",
+   "v.le coni zugna via solari",
+   "via l. il moro cavalcavia don milani",
+   "via l. il moro via guintellino",
+   "via l. il moro via pestalozzi",
+   "via l. il moro, 25",
+   "via valenza alzaia nav. grande",
+   "via vigevano v.le gorizia",
+   "via vigevano via corsico"
+  ],
+  "lines": [
+   "T2",
+   "T3",
+   "T9",
+   "T10"
+  ]
+ },
+ {
+  "id": 6,
+  "size": 17,
+  "stops": [
+   "c.so magenta via nirone",
+   "cadorna m1 m2",
+   "cairoli m1",
+   "cordusio m1",
+   "duomo m1 m3",
+   "foro buonaparte via ricasoli",
+   "l.go d'ancona",
+   "lanza m2",
+   "p.za castello (cairoli m1)",
+   "p.za virgilio",
+   "teatro alla scala",
+   "via cusani",
+   "via grossi",
+   "via meravigli",
+   "via monti p.za virgilio",
+   "via orefici p.za cordusio",
+   "via ricasoli"
+  ],
+  "lines": [
+   "T1",
+   "T2",
+   "T4",
+   "T12",
+   "T14",
+   "T15",
+   "T16",
+   "T19"
+  ]
+ },
+ {
+  "id": 7,
+  "size": 23,
+  "stops": [
+   "c.so p.ta vigentina",
+   "c.so p.ta vittoria (camera del lavoro)",
+   "crocetta m3",
+   "l.go augusto",
+   "missori m3",
+   "p.ta romana m3",
+   "p.za 5 giornate",
+   "p.za emilia",
+   "p.za fontana",
+   "p.za grandi",
+   "p.za s.maria del suffragio",
+   "palazzo di giustizia",
+   "sforza - policlinico m4",
+   "v.le bligny",
+   "v.le monte nero via bergamo",
+   "v.le monte nero via pier lombardo",
+   "v.le monte nero via spartaco",
+   "v.le sabotino",
+   "via cadore c.so ventidue marzo",
+   "via lamarmora",
+   "via lamarmora via commenda",
+   "via larga",
+   "via ripamonti v.le sabotino"
+  ],
+  "lines": [
+   "T9",
+   "T12",
+   "T16",
+   "T19",
+   "T24",
+   "T27"
+  ]
+ },
+ {
+  "id": 8,
+  "size": 15,
+  "stops": [
+   "c.so sempione via arona",
+   "c.so sempione via e. filiberto",
+   "cenisio m5",
+   "p.za caneva",
+   "p.za diocleziano",
+   "p.za firenze",
+   "p.za prealpi",
+   "v.le certosa v.le serra",
+   "via bartolini v.le m.te ceneri",
+   "via cenisio via induno",
+   "via da panicale",
+   "via mac mahon v.le m.te ceneri",
+   "via mac mahon via artieri",
+   "via mac mahon via caracciolo",
+   "via mac mahon via p. eugenio"
+  ],
+  "lines": [
+   "T1",
+   "T12",
+   "T14",
+   "T19"
+  ]
+ },
+ {
+  "id": 9,
+  "size": 20,
+  "stops": [
+   "c.so vercelli l.go settimio severo",
+   "c.so vercelli via cherubini",
+   "conciliazione m1",
+   "coni zugna m4",
+   "de angeli m1",
+   "p.le aquileia",
+   "p.le baracca",
+   "p.le brescia (osp. san luca)",
+   "p.za axum (stadio meazza)",
+   "p.za esquilino",
+   "p.za m.te falterona",
+   "p.za piemonte",
+   "s. maria delle grazie (cenacolo vinciano)",
+   "san siro ippodromo m5",
+   "san siro stadio m5",
+   "segesta m5",
+   "v.le s. michele del carso p.za de meis",
+   "via ariosto",
+   "via dolci via ricciarelli",
+   "via faruffini via correggio"
+  ],
+  "lines": [
+   "T2",
+   "T10",
+   "T16"
+  ]
+ },
+ {
+  "id": 10,
+  "size": 14,
+  "stops": [
+   "ca' granda m5",
+   "istria m5",
+   "maciachini m3",
+   "niguarda (ospedale)",
+   "nizza",
+   "v.le ca' granda v.le suzzani",
+   "v.le ca' granda via cherasco",
+   "v.le ca' granda via val furva",
+   "v.le testi via dolcebuono",
+   "v.le zara via laurana",
+   "valassina",
+   "via farini v.le stelvio",
+   "via farini via alserio",
+   "via farini via valtellina"
+  ],
+  "lines": [
+   "T2",
+   "T4",
+   "T5",
+   "T7",
+   "T31"
+  ]
+ },
+ {
+  "id": 11,
+  "size": 25,
+  "stops": [
+   "caiazzo m2",
+   "greco rovereto",
+   "montenapoleone m3",
+   "p.ta venezia m1",
+   "p.ta venezia v.le tunisia",
+   "p.za adelaide di savoia",
+   "p.za cavour",
+   "p.za cincinnato",
+   "p.za morbegno",
+   "p.za otto novembre",
+   "repubblica m3",
+   "stazione centrale p.za duca d'aosta m2 m3",
+   "tricolore m4",
+   "turati m3",
+   "v.le brianza",
+   "v.le piave",
+   "v.le premuda",
+   "v.le tunisia",
+   "v.le vittorio veneto",
+   "via bixio",
+   "via manzoni via pisoni",
+   "via settembrini",
+   "via venini via battaglia",
+   "via venini via sauli",
+   "via vitruvio"
+  ],
+  "lines": [
+   "T1",
+   "T5",
+   "T9",
+   "T19",
+   "T33"
+  ]
+ },
+ {
+  "id": 12,
+  "size": 17,
+  "stops": [
+   "certosa",
+   "certosa fs",
+   "l.go boccioni",
+   "p.le cacciatori delle alpi",
+   "p.le santorre di santarosa",
+   "p.za castelli",
+   "roserio (ospedale sacco)",
+   "v.le espinasse via casella",
+   "v.le espinasse via nuvolone",
+   "v.le espinasse via palizzi",
+   "via c. marcello (villapizzone)",
+   "via c. marcello via ferrario",
+   "via c. marcello via m.te altissimo",
+   "via grassi",
+   "via mac mahon via bramantino",
+   "via mambretti",
+   "via palizzi via mambretti"
+  ],
+  "lines": [
+   "T1",
+   "T12",
+   "T19"
+  ]
+ },
+ {
+  "id": 13,
+  "size": 13,
+  "stops": [
+   "gratosoglio",
+   "rozzano (via cabrini)",
+   "rozzano (via g.rossa)",
+   "v.le don lonni (rozzano)",
+   "v.le liguria via delle mimose (rozzano)",
+   "v.le liguria via g.rossa (rozzano)",
+   "v.le romagna (rozzano)",
+   "via curiel via lambro (rozzano)",
+   "via curiel via maggi (rozzano)",
+   "via curiel viale isonzo (rozzano)",
+   "via dei missaglia (scuola santarosa)",
+   "via dei missaglia via baroni",
+   "via grandi via buozzi (rozzano)"
+  ],
+  "lines": [
+   "T3",
+   "T15"
+  ]
+ },
+ {
+  "id": 14,
+  "size": 14,
+  "stops": [
+   "l.go gelsomini l.go giambellino",
+   "lorenteggio",
+   "p.za del rosario",
+   "p.za napoli",
+   "s.cristoforo m4",
+   "via brunelleschi",
+   "via giambellino via curio dentato",
+   "via giambellino via odazio",
+   "via giambellino via tolstoj",
+   "via giambellino via vignoli",
+   "via gonin via giordani",
+   "via gonin via m di lorenteggio",
+   "via montevideo",
+   "via solari via stendhal"
+  ],
+  "lines": [
+   "T3"
+  ]
+ },
+ {
+  "id": 15,
+  "size": 17,
+  "stops": [
+   "ortica",
+   "p.za ascoli",
+   "p.za aspari",
+   "p.za carlo erba",
+   "p.za ferravilla",
+   "p.za leonardo da vinci (politecnico)",
+   "rimembranze di lambrate",
+   "stazione lambrate m2",
+   "v.le romagna via pascoli",
+   "via amadeo via paladini",
+   "via amadeo via s. benigno",
+   "via b. angelico via aselli",
+   "via b. angelico via colombo",
+   "via bassini via golgi",
+   "via bassini via ponzio",
+   "via pascoli p.za l. da vinci",
+   "via valvassori peroni"
+  ],
+  "lines": [
+   "T5",
+   "T19",
+   "T33"
+  ]
+ },
+ {
+  "id": 16,
+  "size": 11,
+  "stops": [
+   "p.le accursio",
+   "p.le cimitero maggiore",
+   "v.le certosa (cimitero  maggiore)",
+   "v.le certosa via casella",
+   "v.le certosa via cormons",
+   "v.le certosa via giannini",
+   "v.le certosa via giorgini",
+   "v.le certosa via gradisca",
+   "v.le certosa via grosotto",
+   "v.le certosa via tibullo",
+   "v.le espinasse p.le accursio"
+  ],
+  "lines": [
+   "T1",
+   "T14"
+  ]
+ },
+ {
+  "id": 17,
+  "size": 10,
+  "stops": [
+   "p.le cuoco",
+   "p.za salgari",
+   "v.le umbria via comelico",
+   "via bergamo",
+   "via cadore via bergamo",
+   "via comelico",
+   "via del turchino via maspero",
+   "via monte velino",
+   "via tito livio",
+   "via varsavia via m.te velino"
+  ],
+  "lines": [
+   "T16"
+  ]
+ },
+ {
+  "id": 18,
+  "size": 15,
+  "stops": [
+   "p.za ovidio",
+   "repetti m4",
+   "stazione forlanini m4",
+   "v.le campania v.le corsica",
+   "v.le corsica via battistotti sassi",
+   "v.le corsica via lomellina",
+   "v.le corsica via negroli",
+   "v.le ungheria",
+   "v.le ungheria l.go gonzaga ice hockey arena",
+   "v.le ungheria via mecenate",
+   "v.le ungheria, 20",
+   "via mecenate via fantoli",
+   "via mecenate via maderna",
+   "via mecenate via quintiliano",
+   "via mecenate via zante"
+  ],
+  "lines": [
+   "T12",
+   "T27"
+  ]
+ },
+ {
+  "id": 19,
+  "size": 10,
+  "stops": [
+   "v.le isonzo via ripamonti",
+   "via ripamonti via bellezza",
+   "via ripamonti via chopin",
+   "via ripamonti via dell'assunta",
+   "via ripamonti via lorenzini",
+   "via ripamonti via noto",
+   "via ripamonti via quaranta",
+   "via ripamonti via rutilia",
+   "via ripamonti via val di sole",
+   "vigentino"
+  ],
+  "lines": [
+   "T24"
+  ]
+ }
+]

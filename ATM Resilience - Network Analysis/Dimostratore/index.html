@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ATM Milano — Rete Tram Network Analysis</title>
+  <meta name="description"
+    content="Dashboard interattiva per l'analisi della rete tramviaria ATM di Milano. Esplora fermate, linee, centralità, comunità e simula la resilienza della rete.">
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <!-- App CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Loading Overlay -->
+  <div class="loading-overlay" id="loading-overlay">
+    <div class="loading-spinner"></div>
+    <div class="loading-text">Caricamento rete tramviaria...</div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header__brand">
+      <div class="header__logo">ATM</div>
+      <div>
+        <div class="header__title">Rete Tram Milano</div>
+        <div class="header__subtitle">Network Analysis Dashboard</div>
+      </div>
+    </div>
+
+    <nav class="header__nav">
+      <button class="nav-tab active" data-tab="explore">
+        <span class="nav-tab__icon"></span>Esplora la Rete
+      </button>
+      <button class="nav-tab" data-tab="resilience">
+        <span class="nav-tab__icon"></span>Simulazione Resilienza
+      </button>
+      <button class="nav-tab" data-tab="stats">
+        <span class="nav-tab__icon"></span>Statistiche
+      </button>
+    </nav>
+
+    <div class="header__info">
+      <div class="info-badge">
+        <div class="info-badge__dot"></div>
+        <span id="node-count">334 fermate</span>
+      </div>
+      <div class="info-badge">
+        <span id="edge-count">387 connessioni</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main">
+
+    <!-- ========== TAB 1: EXPLORE ========== -->
+    <div class="tab-content active" id="tab-explore">
+      <div id="map"></div>
+
+      <!-- Sidebar open button (when collapsed) -->
+      <button class="sidebar-open-btn" id="sidebar-open-btn" title="Apri pannello">☰</button>
+
+      <!-- Sidebar -->
+      <div class="sidebar" id="sidebar">
+        <div class="sidebar__header">
+          <span class="sidebar__title">Filtri & Layer</span>
+          <button class="sidebar__toggle" id="sidebar-close-btn" title="Chiudi pannello">✕</button>
+        </div>
+        <div class="sidebar__body">
+
+          <!-- Line Filters -->
+          <div class="sidebar-section">
+            <div class="sidebar-section__title">Filtra per Linea</div>
+            <div class="filter-actions">
+              <button class="filter-btn" id="filter-all">Tutte</button>
+              <button class="filter-btn" id="filter-none">Nessuna</button>
+            </div>
+            <div class="line-filter-list" id="line-filter-list">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <!-- Layer Selection -->
+          <div class="sidebar-section">
+            <div class="sidebar-section__title">Visualizzazione</div>
+            <div class="layer-list" id="layer-list">
+              <label class="layer-item">
+                <input type="radio" name="layer" value="standard" checked>
+                <span class="layer-item__radio"></span>
+                <span class="layer-item__icon">🔵</span>
+                <span class="layer-item__label">Standard (colore per linea)</span>
+              </label>
+              <label class="layer-item">
+                <input type="radio" name="layer" value="betweenness">
+                <span class="layer-item__radio"></span>
+                <span class="layer-item__icon">🟠</span>
+                <span class="layer-item__label">Centralità Betweenness</span>
+              </label>
+              <label class="layer-item">
+                <input type="radio" name="layer" value="communities">
+                <span class="layer-item__radio"></span>
+                <span class="layer-item__icon">🟣</span>
+                <span class="layer-item__label">Comunità Louvain</span>
+              </label>
+              <label class="layer-item">
+                <input type="radio" name="layer" value="corridors">
+                <span class="layer-item__radio"></span>
+                <span class="layer-item__icon">🔴</span>
+                <span class="layer-item__label">Corridoi Condivisi</span>
+              </label>
+              <label class="layer-item">
+                <input type="radio" name="layer" value="vulnerability">
+                <span class="layer-item__radio"></span>
+                <span class="layer-item__icon">⚠️</span>
+                <span class="layer-item__label">Vulnerabilità Strutturale</span>
+              </label>
+              <label class="layer-item">
+                <input type="radio" name="layer" value="walkability">
+                <span class="layer-item__radio"></span>
+                <span class="layer-item__icon">🚶</span>
+                <span class="layer-item__label">Walkability Buffer</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Legend (dynamic) -->
+          <div class="sidebar-section" id="legend-section" style="display:none;">
+            <div class="sidebar-section__title">Legenda</div>
+            <div id="legend-content"></div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- ========== TAB 2: RESILIENCE ========== -->
+    <div class="tab-content" id="tab-resilience">
+      <!-- Controls bar -->
+      <div class="resilience-controls">
+        <div class="control-group">
+          <span class="control-group__label">Strategia:</span>
+          <button class="strategy-btn active" data-strategy="betweenness">Betweenness</button>
+          <button class="strategy-btn" data-strategy="degree">Degree</button>
+          <button class="strategy-btn" data-strategy="random">Random</button>
+        </div>
+
+        <div class="slider-group">
+          <span class="control-group__label">Rimossi:</span>
+          <input type="range" id="resilience-slider" min="0" max="30" value="0" step="1">
+          <span class="slider-value" id="slider-value">0</span>
+        </div>
+
+        <button class="play-btn" id="play-btn" title="Play/Pausa">▶</button>
+
+        <div class="walk-toggle">
+          <span class="walk-toggle__label">Walkability Buffer</span>
+          <div class="toggle-switch" id="walk-toggle">
+            <div class="toggle-switch__thumb"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Body: Map + Charts -->
+      <div class="resilience-body">
+        <div id="resilience-map"></div>
+        <div class="resilience-charts">
+          <!-- Stats -->
+          <div class="resilience-stats" id="resilience-stats">
+            <div class="stat-card stat-card--blue">
+              <div class="stat-card__value" id="stat-efficiency">100%</div>
+              <div class="stat-card__label">Efficienza Residua</div>
+            </div>
+            <div class="stat-card stat-card--orange">
+              <div class="stat-card__value" id="stat-components">1</div>
+              <div class="stat-card__label">Componenti</div>
+            </div>
+            <div class="stat-card stat-card--red">
+              <div class="stat-card__value" id="stat-lcc">100%</div>
+              <div class="stat-card__label">LCC</div>
+            </div>
+            <div class="stat-card stat-card--green">
+              <div class="stat-card__value" id="stat-rebound">—</div>
+              <div class="stat-card__label">Rebound Walk.</div>
+            </div>
+          </div>
+
+          <!-- Efficiency Chart -->
+          <div class="chart-container">
+            <div class="chart-container__title">Efficienza Globale Normalizzata</div>
+            <canvas id="chart-efficiency"></canvas>
+          </div>
+
+          <!-- LCC Chart -->
+          <div class="chart-container">
+            <div class="chart-container__title">Dimensione Componente Principale (LCC)</div>
+            <canvas id="chart-lcc"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========== TAB 3: STATISTICS ========== -->
+    <div class="tab-content" id="tab-stats">
+
+      <!-- Global Properties -->
+      <div class="stats-section">
+        <div class="stats-section__title">Proprietà Globali della Rete</div>
+        <div class="property-grid" id="property-grid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- Small-World -->
+      <div class="stats-section">
+        <div class="stats-section__title">Test Small-World</div>
+        <div class="property-grid" id="smallworld-grid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- Degree Distribution -->
+      <div class="stats-section">
+        <div class="stats-section__title">Distribuzione dei Gradi</div>
+        <div class="stats-chart-container">
+          <canvas id="chart-degree"></canvas>
+        </div>
+      </div>
+
+      <!-- Top Centrality -->
+      <div class="stats-section">
+        <div class="stats-section__title">Top 15 Fermate per Centralità</div>
+        <div class="data-table-container">
+          <table class="data-table" id="centrality-table">
+            <thead>
+              <tr>
+                <th data-sort="name">Fermata</th>
+                <th data-sort="degree">Grado</th>
+                <th data-sort="n_lines">Linee</th>
+                <th data-sort="betweenness">Betweenness</th>
+                <th data-sort="closeness">Closeness</th>
+                <th data-sort="eigenvector">Eigenvector</th>
+                <th data-sort="pagerank">PageRank</th>
+              </tr>
+            </thead>
+            <tbody id="centrality-tbody">
+              <!-- Populated by JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Critical Corridors -->
+      <div class="stats-section">
+        <div class="stats-section__title">Top 20 Corridoi Critici</div>
+        <div class="data-table-container">
+          <table class="data-table" id="corridors-table">
+            <thead>
+              <tr>
+                <th>Da</th>
+                <th>A</th>
+                <th data-sort="edge_betweenness">Edge Betweenness</th>
+                <th>Linee</th>
+                <th>Bridge</th>
+              </tr>
+            </thead>
+            <tbody id="corridors-tbody">
+              <!-- Populated by JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- App JS -->
+  <script src="line-colors.js"></script>
+  <script src="app.js"></script>
+
+</body>
+
+</html>
