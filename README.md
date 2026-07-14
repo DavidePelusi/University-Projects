@@ -12,7 +12,7 @@ This repository contains a collection of academic projects developed during the 
 | [Bioinformatics](file:///Users/davidepelusi/Desktop/MAGISTRALE/Full%20Projects/Bioinformatics) | Genomics, Phylogeny, Sequence Analysis | Galaxy Platform, Algorithm Design | Exercise & Lab Reports (PDF) |
 | [DCT - DCT2 Implementation and Testing](file:///Users/davidepelusi/Desktop/MAGISTRALE/Full%20Projects/DCT%20-%20DCT2%20Implementation%20and%20Testing) *(Linear Systems)* | Numerical Linear Algebra, Iterative Solvers | Python (`numpy`, `scipy.sparse`) | Sparse Matrix Solver, Project Report |
 | [Stationary iterative methods for solving linear systems](file:///Users/davidepelusi/Desktop/MAGISTRALE/Full%20Projects/Stationary%20iterative%20methods%20for%20solving%20linear%20systems) *(Image Compression)* | Image Processing, Discrete Cosine Transform (DCT) | Python (`tkinter`, `scipy`, `Pillow`) | Manual DCT/DCT2, Tkinter Compression GUI |
-| [Flowers102 - Convolutional Network Evolutionary Training](file:///Users/davidepelusi/Desktop/MAGISTRALE/Full%20Projects/Flowers102%20-%20Convolutional%20Network%20Evolutionary%20Training%20Approach) | Computer Vision, CNN Regularization, Deep Learning | PyTorch, Jupyter Notebooks | ResNet-18 Pipeline, Training Reports |
+| [Oxford Flowers102 - Convolutional Network Evolutionary Training](file:///Users/davidepelusi/Desktop/MAGISTRALE/Full%20Projects/Oxford%20Flowers102%20-%20Convolutional%20Network%20Evolutionary%20Training%20Approach) | Computer Vision, CNN Regularization, Deep Learning | PyTorch, Jupyter Notebooks | ResNet-18 Pipeline, Training Reports |
 | [FlowFinder Report](file:///Users/davidepelusi/Desktop/MAGISTRALE/Full%20Projects/FlowFinder%20Report) | Traffic & Flow Analysis | Report Analysis | Project Report (PDF) |
 | [Risk Analysis - Software Process and Development](file:///Users/davidepelusi/Desktop/MAGISTRALE/Full%20Projects/Risk%20Analyis%20-%20Software%20Process%20and%20Development) | Software Engineering, Risk Management | Software Process Planning | Risk Management & Contingency Plan (PDF) |
 
@@ -60,7 +60,9 @@ An exploration of the Discrete Cosine Transform (DCT) and its applications in lo
 
 ---
 
-### 5. Flowers102 - Convolutional Network Training
+### 5. Oxford Flowers102 - Convolutional Network Training
+*Located in:* `[Oxford Flowers102 - Convolutional Network Evolutionary Training Approach](file:///Users/davidepelusi/Desktop/MAGISTRALE/Full%20Projects/Oxford%20Flowers102%20-%20Convolutional%20Network%20Evolutionary%20Training%20Approach)`
+
 
 An experimental evaluation of a custom ResNet-18 architecture on the Oxford Flowers 102 dataset.
 - **Experimental Setup:** Divided into 5 distinct Jupyter Notebooks to isolate the effect of different optimization techniques:
