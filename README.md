@@ -22,7 +22,6 @@ This repository contains a collection of academic projects developed during the 
 ## 🔍 Project Details
 
 ### 1. ATM Resilience - Network Analysis
-*Located in:* `[ATM Resilience - Network Analysis](file:///Users/davidepelusi/Desktop/MAGISTRALE/Full%20Projects/ATM%20Resilience%20-%20Network%20Analysis)`
 
 An in-depth study of Milan's tramway network (ATM) from a graph theory perspective.
 - **Analysis Notebook:** Models 334 stops and 387 connections. Performs centrality analysis (betweenness, degree, pagerank), community detection (Louvain algorithm), and simulates network attacks (random vs. targeted) under standard conditions and with walkability buffers.
@@ -33,7 +32,6 @@ An in-depth study of Milan's tramway network (ATM) from a graph theory perspecti
 ---
 
 ### 2. Bioinformatics
-*Located in:* `[Bioinformatics](file:///Users/davidepelusi/Desktop/MAGISTRALE/Full%20Projects/Bioinformatics)`
 
 A series of reports detailing computational solutions to bioinformatics problems:
 - **Galaxy Platform Exercise:** Practical pipeline executions on the Galaxy framework.
