@@ -4,7 +4,7 @@ This repository contains a collection of academic projects developed during the 
 
 ---
 
-## 📋 Table of Contents & Overview
+## Table of Contents & Overview
 
 | Project / Folder | Core Topics | Technologies | Key Deliverables |
 | :--- | :--- | :--- | :--- |
@@ -19,7 +19,7 @@ This repository contains a collection of academic projects developed during the 
 
 ---
 
-## 🔍 Project Details
+## Project Details
 
 ### 1. ATM Resilience - Network Analysis
 
